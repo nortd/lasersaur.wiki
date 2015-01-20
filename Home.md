@@ -20,6 +20,8 @@ bit for the hole in the equipment bay wall).
 * (optionally) filtering system.
 * 6" or 8" ducting, elbow connectors, panel connectors.
 * air-assist pump (suggest Airbrush compressor)
+  * Steve Baker uses http://www.harborfreight.com/16-hp-58-psi-oilless-airbrush-compressor-60329.html
+  * EU alternative?
 * sturdy/heavy table (we should add instructions for building one yourself - it's easy!)
 * (optional) rubber floor decoupling mat 1800x1200x20mm (for sound dampening)
 
