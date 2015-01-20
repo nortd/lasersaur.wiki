@@ -21,7 +21,11 @@ bit for the hole in the equipment bay wall).
 * 6" or 8" ducting, elbow connectors, panel connectors.
 * air-assist pump (suggest Airbrush compressor)
   * Steve Baker uses http://www.harborfreight.com/16-hp-58-psi-oilless-airbrush-compressor-60329.html
-  * EU alternative?
+  * EU alternative:
+    * Thomas Vakuumpumpe/Kompressor Typ 2660
+    * with a muffler on the vacuum side: https://www.landefeld.de/gruppe/de/schalldaempfer-mit-stecknippel-/IQSSD40
+    * inside an open wooden box like https://groups.google.com/group/lasersaur/attach/a0b100d3abedac4e/IMG_4384.jpg?part=0.1.1&authuser=0
+    * directly connected to the air assist, without any air assist valve in between
 * sturdy/heavy table (we should add instructions for building one yourself - it's easy!)
 * (optional) rubber floor decoupling mat 1800x1200x20mm (for sound dampening)
 
