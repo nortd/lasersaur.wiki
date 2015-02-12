@@ -1,3 +1,5 @@
+Suggested tool (requires 3d printing): http://www.thingiverse.com/thing:639069
+
 Even though it's possible to get the laser to exit the nozzle everywhere
 when the laser isn't hitting the center of the mirror...if it's not going
 vertically down the laser tube (ie if it's not hitting the exact center of
