@@ -1,6 +1,8 @@
-## Tools
+## Using a red dot laser pointer
+### cheap 3d printed solution 
 http://tvslasercutter.blogspot.com/2015/01/aligning-laser-beam-in-order-to-to.html
 http://www.thingiverse.com/thing:639069
+### CO2 & red laser beam combiner
 https://groups.google.com/forum/#!msg/lasersaur/e3qxp0fGYKQ/ODp2jYuSlUkJ
 
 ## Manually
