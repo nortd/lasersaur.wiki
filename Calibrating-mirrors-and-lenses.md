@@ -1,9 +1,9 @@
-== Tools ==
+## Tools
 http://tvslasercutter.blogspot.com/2015/01/aligning-laser-beam-in-order-to-to.html
 http://www.thingiverse.com/thing:639069
 https://groups.google.com/forum/#!msg/lasersaur/e3qxp0fGYKQ/ODp2jYuSlUkJ
 
-== Manually ==
+## Manually
 Even though it's possible to get the laser to exit the nozzle everywhere
 when the laser isn't hitting the center of the mirror...if it's not going
 vertically down the laser tube (ie if it's not hitting the exact center of
