@@ -3,10 +3,12 @@
 
 ## Paper tape procedure
 Use these steps to 
-* >25mm paper tape over mirror or lens (30mm is ideal)
+* >25mm paper tape over mirror holder or lens holder (30mm is ideal).
+  * ** DO NOT ** stick to mirror or lens itself, only to holder!!!
 * trace circle around edge of mirror holder onto paper tape using pencil
 * burn at 15%, 2000mm/min (start with 8mm, burn longer if needed to see anything)
-* remove tape, paste onto paper and document
+* remove tape
+* (optional) paste onto paper and document
 * turn top mirror holder knob left for higher, right for lower
 * turn bottom mirror holder knob left for left, right for right
 * repeat until correct
