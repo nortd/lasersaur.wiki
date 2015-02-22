@@ -3,7 +3,7 @@
 
 ## Paper tape procedure
 Use these steps to 
-* 25mm paper tape over mirror or lens
+* >25mm paper tape over mirror or lens (30mm is ideal)
 * trace circle around edge of mirror holder onto paper tape using pencil
 * burn at 15%, 2000mm/min (start with 8mm, burn longer if needed to see anything)
 * remove tape, paste onto paper and document
@@ -38,8 +38,9 @@ Use these steps to
 * tape M3, lens to (0,0), lens to (1200,0), document
 
 ## Document dimensions
-* document (0,0)->(0,600)
-* document (0,0)->(1200,0)
-* document (0,600)->(1200,600)
-* document (1200,0)->(1200,600)
-* think what might be wrong
+* document burns at (0,0) and (0,600) on one piece of paper tape
+* document burns at (0,0) and (1200,0) on one piece of paper tape
+* document burns at (0,600)->(1200,600) on one piece of paper tape
+* document burns at (1200,0)->(1200,600) on one piece of paper tape
+* you might see some obviously wrong things comparing these. if so, fix them.
+
