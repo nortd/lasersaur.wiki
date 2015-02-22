@@ -5,17 +5,41 @@
 Use these steps to 
 * 25mm paper tape over mirror or lens
 * trace circle around edge of mirror holder onto paper tape using pencil
-* burn at 15%, 2000mm/min (start with 8mm, burn longer if needed)
+* burn at 15%, 2000mm/min (start with 8mm, burn longer if needed to see anything)
 * remove tape, paste onto paper and document
 * turn top mirror holder knob left for higher, right for lower
 * turn bottom mirror holder knob left for left, right for right
+* repeat until correct
 
-## Calibrate M1 using paper tape procedure
+## Calibrate M1 position using paper tape procedure
 * tape over M1
-* check if burn is 3.5mm right of center horizontally
+* check if burn is 3.5mm right of center horizontally (=~depth of mirror in holder, think of Pythagoras)
 * adjust t-slot position of M1 holder accordingly
 * check if burn is +-3mm above center vertically
 * adjust laser tube position (more or less rubber wrapping tape in holder?)
 
-## Calibrate M2 using paper tape procedure
-* lens to (0,0)
+## Calibrate M1 angle on x0 using paper tape procedure
+* M2 hole needs to be +- 3.5mm right of and 3mm above center
+* tape M2, lens to (0,0), adjust M1
+* tape M2, lens to (0,200), adjust M1
+* tape M2, lens to (0,400), adjust M1
+* tape M2, lens to (0,600), adjust M1
+* tape M2, lens to (0,0), lens to (0,600), document
+
+## Calibrate M2 angle on y0 using paper tape procedure
+* m# hole needs to be +-3.5mm above center
+* tape M3, lens to (0,0), adjust M2
+* tape M3, lens to (200,0), adjust M2
+* tape M3, lens to (400,0), adjust M2
+* tape M3, lens to (600,0), adjust M2
+* tape M3, lens to (800,0), adjust M2
+* tape M3, lens to (1000,0), adjust M2
+* tape M3, lens to (1200,0), adjust M2
+* tape M3, lens to (0,0), lens to (1200,0), document
+
+## Document dimensions
+* document (0,0)->(0,600)
+* document (0,0)->(1200,0)
+* document (0,600)->(1200,600)
+* document (1200,0)->(1200,600)
+* think what might be wrong
