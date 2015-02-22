@@ -40,10 +40,10 @@ Use these steps to
 * tape M3, lens to (0,0), lens to (1200,0), document
 
 ## Document dimensions 1
-* document burns at (0,0) and (0,600) on one piece of paper tape
-* document burns at (0,0) and (1200,0) on one piece of paper tape
-* document burns at (0,600)->(1200,600) on one piece of paper tape
-* document burns at (1200,0)->(1200,600) on one piece of paper tape
+* document burns at (0,0) and (0,600) on one piece of paper tape, paste tape onto paper
+* document burns at (0,0) and (1200,0) on one piece of paper tape, paste tape onto paper
+* document burns at (0,600)->(1200,600) on one piece of paper tape, paste tape onto paper
+* document burns at (1200,0)->(1200,600) on one piece of paper tape, paste tape onto paper
 * you might see some obviously wrong things comparing these. if so, fix them.
 
 ## Calibrate M2 angle on y600 using paper tape procedure
@@ -58,9 +58,11 @@ Use these steps to
 * tape M3, lens to (0,600), lens to (1200,600), document
 
 ## Document dimensions 2
-* document burns at (0,0) and (0,600) on one piece of paper tape
-* document burns at (0,0) and (1200,0) on one piece of paper tape
-* document burns at (0,600)->(1200,600) on one piece of paper tape
-* document burns at (1200,0)->(1200,600) on one piece of paper tape
+* document burns at (0,0) and (0,600) on one piece of paper tape, paste tape onto paper
+* document burns at (0,0) and (1200,0) on one piece of paper tape, paste tape onto paper
+* document burns at (0,600)->(1200,600) on one piece of paper tape, paste tape onto paper
+* document burns at (1200,0)->(1200,600) on one piece of paper tape, paste tape onto paper
 * compare to document dimensions 1
 * you might see some obviously wrong things comparing these. if so, fix them.
+
+## 
