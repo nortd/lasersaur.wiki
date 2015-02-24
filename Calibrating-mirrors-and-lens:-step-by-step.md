@@ -2,13 +2,19 @@
 * check if machine is perfectly level
 
 ## Paper tape procedure
-Use these steps to 
+
 * >25mm paper tape over mirror holder or lens holder (30mm is ideal).
   * **DO NOT** stick to mirror or lens itself, only to holder!!!
 * trace circle around edge of mirror holder onto paper tape using pencil
 * burn at 15%, 2000mm/min (start with 8mm, burn longer if needed to see anything)
 * remove tape
-* (optional) paste onto paper and document
+* paste onto paper, document and measure. Some hints:
+  * divide A4 sheets into 24 squares (4 horizontal x6 vertical)
+  * paste in the direction of tape from mirrors (horizontal or vertical)
+  * document:
+    * (x0,y0) and (xmax, ymax) direction on tape from lens
+    * beam intensity (x mm at 15% & 2000mm/min)
+    * adjustments made (example: "1/4 turn left, 1/2 turn up")  
 * turn top mirror holder knob left for higher, right for lower
 * turn bottom mirror holder knob left for left, right for right
 * repeat until correct
