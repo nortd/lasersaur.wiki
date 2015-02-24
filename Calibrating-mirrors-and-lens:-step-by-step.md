@@ -19,22 +19,22 @@
 * turn bottom mirror holder knob left for left, right for right
 * repeat until correct
 
-## Calibrate M1 position using paper tape procedure
+## Calibrate M1 position
 * tape over M1
 * check if burn is 3.5mm right of center horizontally (=~depth of mirror in holder, think of Pythagoras)
 * adjust t-slot position of M1 holder accordingly
 * check if burn is +-3mm above center vertically
-* adjust laser tube position (more or less rubber wrapping tape in holder?)
+* adjust laser tube position (TODO: how? more or less rubber wrapping tape in holder?)
 
-## Calibrate M1 angle on x0 using paper tape procedure
+## Calibrate M1 angle on x0 side
 * M2 hole needs to be +- 3.5mm right of and 3mm above center
 * tape M2, burn at  (0,0), adjust M1
 * tape M2, burn at (0,200), adjust M1
 * tape M2, burn at (0,400), adjust M1
 * tape M2, burn at (0,600), adjust M1
-* tape M2, burn at (0,0), move to (0,600), document
+* tape M2, burn at (0,0) and (0,600)
 
-## Calibrate M2 angle on y0 using paper tape procedure
+## Calibrate M2 angle on y0 side
 * M3 hole needs to be +-3.5mm above center
 * tape M3, burn at  (0,0), adjust M2
 * tape M3, burn at  (200,0), adjust M2
@@ -59,7 +59,7 @@ This will help you see more clearly.
 * Draw the vertical deviation in perspective for the y0 and the ymax side of the cutting area. Is it going up or down? On both sides?
 * Draw the vertical deviation in perspective for the y0 and the ymax side of the cutting area. Is it going up or down? On both sides?
 
-## Calibrate M2 angle on y600 using paper tape procedure
+## Calibrate M2 angle on y600 side
 * M3 hole needs to be +-3.5mm above center
 * tape M3, burn at (0,600), adjust M2
 * tape M3, burn at (200,600), adjust M2
@@ -79,4 +79,16 @@ This will help you see more clearly.
 * compare to first comparison run
 * you might see some obviously wrong things comparing these. if so, fix them.
 
-## 
+This will help you see more clearly.
+* Draw the vertical deviation in perspective for the x0 and the xmax side of the cutting area. Is it going up or down? On both sides?
+* Draw the horizontal deviation in perspective for the x0 and the xmax side of the cutting area. Is it going left or right? On both sides?
+* Draw the vertical deviation in perspective for the y0 and the ymax side of the cutting area. Is it going up or down? On both sides?
+* Draw the vertical deviation in perspective for the y0 and the ymax side of the cutting area. Is it going up or down? On both sides?
+
+## Calibrate M1 angle on x1200 side using paper tape procedure
+* M2 hole needs to be +- 3.5mm right of and 3mm above center
+* tape M2, burn at  (1200,0), adjust M1
+* tape M2, burn at (1200,200), adjust M1
+* tape M2, burn at (1200,400), adjust M1
+* tape M2, burn at (1200,600), adjust M1
+* tape M2, burn at (1200,0) and (1200,600)
