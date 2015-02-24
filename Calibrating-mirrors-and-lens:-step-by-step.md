@@ -28,47 +28,55 @@
 
 ## Calibrate M1 angle on x0 using paper tape procedure
 * M2 hole needs to be +- 3.5mm right of and 3mm above center
-* tape M2, lens to (0,0), adjust M1
-* tape M2, lens to (0,200), adjust M1
-* tape M2, lens to (0,400), adjust M1
-* tape M2, lens to (0,600), adjust M1
-* tape M2, lens to (0,0), lens to (0,600), document
+* tape M2, burn at  (0,0), adjust M1
+* tape M2, burn at (0,200), adjust M1
+* tape M2, burn at (0,400), adjust M1
+* tape M2, burn at (0,600), adjust M1
+* tape M2, burn at (0,0), move to (0,600), document
 
 ## Calibrate M2 angle on y0 using paper tape procedure
 * M3 hole needs to be +-3.5mm above center
-* tape M3, lens to (0,0), adjust M2
-* tape M3, lens to (200,0), adjust M2
-* tape M3, lens to (400,0), adjust M2
-* tape M3, lens to (600,0), adjust M2
-* tape M3, lens to (800,0), adjust M2
-* tape M3, lens to (1000,0), adjust M2
-* tape M3, lens to (1200,0), adjust M2
-* tape M3, lens to (0,0), lens to (1200,0), document
+* tape M3, burn at  (0,0), adjust M2
+* tape M3, burn at  (200,0), adjust M2
+* tape M3, burn at (400,0), adjust M2
+* tape M3, burn at (600,0), adjust M2
+* tape M3, burn at (800,0), adjust M2
+* tape M3, burn at (1000,0), adjust M2
+* tape M3, burn at (1200,0), adjust M2
+* tape M3, burn at (0,0) and (1200,0)
 
-## Document dimensions 1
-* document burns at (0,0) and (0,600) on one piece of paper tape, paste tape onto paper
-* document burns at (0,0) and (1200,0) on one piece of paper tape, paste tape onto paper
-* document burns at (0,600)->(1200,600) on one piece of paper tape, paste tape onto paper
-* document burns at (1200,0)->(1200,600) on one piece of paper tape, paste tape onto paper
-* you might see some obviously wrong things comparing these. if so, fix them.
+## First comparison run: compare burns at compare cutting area corners
+The idea is to compare corners of the cutting area: first by side (x0, xmax, y0, ymax), then all four: 
+* tape M3, burn at (0,0) and (0,600)
+* tape M3, burn at (0,0) and (1200,0)
+* tape M3, burn at (0,600) and (1200,600)
+* tape M3, burn at (1200,0) and (1200,600)
+* tape M3, burn at (0,0), (0,600), (1200,0) and (1200,600)
+
+This will help you see more clearly.
+* Draw the vertical deviation in perspective for the x0 and the xmax side of the cutting area. Is it going up or down? On both sides?
+* Draw the horizontal deviation in perspective for the x0 and the xmax side of the cutting area. Is it going left or right? On both sides?
+* Draw the vertical deviation in perspective for the y0 and the ymax side of the cutting area. Is it going up or down? On both sides?
+* Draw the vertical deviation in perspective for the y0 and the ymax side of the cutting area. Is it going up or down? On both sides?
 
 ## Calibrate M2 angle on y600 using paper tape procedure
 * M3 hole needs to be +-3.5mm above center
-* tape M3, lens to (0,600), adjust M2
-* tape M3, lens to (200,600), adjust M2
-* tape M3, lens to (400,600), adjust M2
-* tape M3, lens to (600,600), adjust M2
-* tape M3, lens to (800,600), adjust M2
-* tape M3, lens to (1000,600), adjust M2
-* tape M3, lens to (1200,600), adjust M2
-* tape M3, lens to (0,600), lens to (1200,600), document
+* tape M3, burn at (0,600), adjust M2
+* tape M3, burn at (200,600), adjust M2
+* tape M3, burn at (400,600), adjust M2
+* tape M3, burn at (600,600), adjust M2
+* tape M3, burn at (800,600), adjust M2
+* tape M3, burn at (1000,600), adjust M2
+* tape M3, burn at (1200,600), adjust M2
+* tape M3, burn at (0,600) and (1200,600)
 
-## Document dimensions 2
-* document burns at (0,0) and (0,600) on one piece of paper tape, paste tape onto paper
-* document burns at (0,0) and (1200,0) on one piece of paper tape, paste tape onto paper
-* document burns at (0,600)->(1200,600) on one piece of paper tape, paste tape onto paper
-* document burns at (1200,0)->(1200,600) on one piece of paper tape, paste tape onto paper
-* compare to document dimensions 1
+## Second comparison run: compare burns at cutting area corners
+* tape M3, burn at (0,0) and (0,600)
+* tape M3, burn at (0,0) and (1200,0)
+* tape M3, burn at (0,600) and (1200,600)
+* tape M3, burn at (1200,0) and (1200,600)
+* tape M3, burn at (0,0), (0,600), (1200,0) and (1200,600)
+* compare to first comparison run
 * you might see some obviously wrong things comparing these. if so, fix them.
 
 ## 
