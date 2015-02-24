@@ -1,3 +1,5 @@
+**Warning: this is a draft document. You're probably better off using https://github.com/nortd/lasersaur/wiki/Calibrating-mirrors-and-lenses for now.**
+
 ## Spirit level
 * check if machine is perfectly level
 
