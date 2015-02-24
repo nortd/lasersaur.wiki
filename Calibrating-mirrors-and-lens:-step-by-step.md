@@ -92,3 +92,32 @@ This will help you see more clearly.
 * tape M2, burn at (1200,400), adjust M1
 * tape M2, burn at (1200,600), adjust M1
 * tape M2, burn at (1200,0) and (1200,600)
+
+**Note** It is important to do this optimisation last, as the (1200,600) spot will always be the weakest point of the laser cutter. You want to optimise for correctness in this corner!
+
+## Third comparison run: compare burns at cutting area corners
+* tape M3, burn at (0,0) and (0,600)
+* tape M3, burn at (0,0) and (1200,0)
+* tape M3, burn at (0,600) and (1200,600)
+* tape M3, burn at (1200,0) and (1200,600)
+* tape M3, burn at (0,0), (0,600), (1200,0) and (1200,600)
+* compare to first comparison run
+* you might see some obviously wrong things comparing these. if so, fix them.
+
+Draw the deviations out again as before.
+
+## Calibrate lens on y0 side
+
+## Calibrate lens on x0 side
+
+## Fourth comparison run: compare burns at cutting area corners
+
+## Calibrate lens on ymax side
+
+## Fifth comparison run: compare burns at cutting area corners
+
+## Calibrate lens on xmax side
+
+## Sixth comparison run: compare burns at cutting area corners
+
+**Note** It is important to optimise for (1200,600) last and most, as the (1200,600) spot will always be the weakest point of the laser cutter. You want to optimise for correctness in this corner!
