@@ -8,7 +8,7 @@
 * >25mm paper tape over mirror holder or lens holder (30mm is ideal).
   * **DO NOT** stick to mirror or lens itself, only to holder!!!
 * trace circle around edge of mirror holder onto paper tape using pencil
-* burn at 15%, 2000mm/min (start with 8mm, burn longer if needed to see anything)
+* burn at 15%, 2000mm/min (start with 6mm, burn longer if needed to see anything)
 * remove tape
 * paste onto paper, document and measure. Some hints:
   * divide A4 sheets into 24 squares (4 horizontal x6 vertical)
