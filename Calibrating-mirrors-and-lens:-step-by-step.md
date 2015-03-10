@@ -29,23 +29,27 @@
 * adjust laser tube position (TODO: how? more or less rubber wrapping tape in holder?)
 
 ## Calibrate M1 angle on x0 side
-* M2 hole needs to be +- 3.5mm right of and 3mm above center
+* tape panel and target laser beam through the hole
+* M2 hole needs to be +- 3.5mm right of center
 * tape M2, burn at  (0,0), adjust M1
-* tape M2, burn at (0,200), adjust M1
-* tape M2, burn at (0,400), adjust M1
-* tape M2, burn at (0,600), adjust M1
 * tape M2, burn at (0,0) and (0,600)
+* change angle of M1 or horizontal and vertical position of M1 or M2
+* laser beam has to be parallel to y axis
 
-## Calibrate M2 angle on y0 side
+## Calibrate M2 angle
 * M3 hole needs to be +-3.5mm above center
-* tape M3, burn at  (0,0), adjust M2
-* tape M3, burn at  (200,0), adjust M2
-* tape M3, burn at (400,0), adjust M2
-* tape M3, burn at (600,0), adjust M2
-* tape M3, burn at (800,0), adjust M2
-* tape M3, burn at (1000,0), adjust M2
-* tape M3, burn at (1200,0), adjust M2
-* tape M3, burn at (0,0) and (1200,0)
+* tape M3, burn at  (0,0) and  (1200,0), 
+* adjust M2 angle or vertical position of M3 
+* tape M3, burn at (0,600) and (1200,600)
+* compare it to (0,0) and (1200,0)
+
+## Calibrate lens
+* take out lens from nozzle
+* put round cardboard at the bottom inside of nozzle
+* lower nozzle as low as possible
+* burn at (1200,600)
+* adjust M3 angle
+
 
 ## First comparison run: compare burns at compare cutting area corners
 The idea is to compare corners of the cutting area: first by side (x0, xmax, y0, ymax), then all four: 
