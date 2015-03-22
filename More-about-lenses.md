@@ -1,3 +1,5 @@
+See also http://lasersaur.com/manual/operation => Consumables => Lens
+
 ## Buying lenses
 
 For the 14.03 lasersaur, you need a 25 or 25.4mm (~1") diameter ZnSe CO2 (10.6 um wavelength) laser lens with a 73.3mm (~3") [back focal length](http://en.wikipedia.org/wiki/Focal_length).
