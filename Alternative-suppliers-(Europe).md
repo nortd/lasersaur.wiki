@@ -8,6 +8,13 @@ Beware that if you use these suppliers, you must be careful to ensure that the p
 
 [Motedis](motedis.com) offers extrusions cut to length. Use the _I-type slot 5_ version.
 
+Note that:
+* Motedis only does straight cuts. You will have to make a few 45 degree cuts yourself.
+* Likewise, you will have to drill holes and tap a few pieces.
+* Motedis does not stock black extrusions and brackets. You will have to paint them yourself.
+
+A detailed BOM will be available later.
+
 # Optics
 
 http://www.sdzlaser.com/
