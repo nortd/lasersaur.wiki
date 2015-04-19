@@ -11,7 +11,8 @@ Beware that if you use these suppliers, you must be careful to ensure that the p
 Note that:
 * Motedis only does straight cuts. You will have to make a few 45 degree cuts yourself.
 * Likewise, you will have to drill holes and tap a few pieces.
-* Motedis does not stock black extrusions and brackets. You will have to paint them yourself.
+* Motedis does not stock black extrusions and brackets. You will have to paint them yourself (powdercoating).
+* M5 x 10 screws are too long for the Motedis slots. Use M5 x 8 instead.
 
 A detailed BOM will be available later.
 
