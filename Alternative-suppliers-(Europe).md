@@ -6,7 +6,7 @@ Beware that if you use these suppliers, you must be careful to ensure that the p
 
 # Extrusions
 
-[Motedis](motedis.com) offers extrusions cut to length. Use the _I-type slot 5_ version.
+[Motedis](motedis.com) offers extrusions cut to length, and have excellent service. Use the _I-type slot 5_ version.
 
 Note that:
 * Motedis only does straight cuts. You will have to make a few 45 degree cuts yourself.
