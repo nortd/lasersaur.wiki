@@ -142,6 +142,8 @@ are two or more holes(!) then you're not done yet.  An oval hole or
 multiple holes means that the laser is actually hitting the side of the
 nozzle and bouncing off the side!
 
+![Beam exiting the nozzle perfectly?](http://imgur.com/85SKYbB)
+
 When the beam exits the center of the nozzle in all four corners of the
 bed, you now have to focus the beam.  First measure the height of the
 laser tube to the bed of the lasersaur (the top of the grid if you're
