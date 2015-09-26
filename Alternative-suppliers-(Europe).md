@@ -18,6 +18,10 @@ Caveats:
 
 A detailed BOM will be available later.
 
+# Electronic
+
+When ordering limit switches from alternate suppliers (e.g. AliExpress), note that NO and NC can be defined in two different ways: Either as when the magnet is near the switch, or when it is not. Most two-wire switches listed on AliExpress (regardless of whether they are listed as "NO" or "NC") are "NC" as defined in the Lasersaur BOM, i.e. they form a connection when the magnet is NOT near the switch. This type is not usable for the door switches. To be safe, order a type with three wires.
+
 # Optics
 
 http://www.sdzlaser.com/
