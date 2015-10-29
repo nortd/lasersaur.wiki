@@ -12,6 +12,7 @@
   * MUF (melamine-urea-formaldehyde):
     * quite ok
     * limited outdoor use depending on the mix
+    * often referred to as BS 1203 H2 compliant
 * phenoplast type glues are NOT recommended. Cutting them is quite problematic
   * PF (phenol formaldehyde)
   * RF (resorcinol formaldehyde)
