@@ -1,14 +1,24 @@
 ## Types of glues
 * aminoplast types are ok, and mostly colorless:
- * MF (melamine formaldehyde): recommended, usually more expensive ([according to Ondrej](https://groups.google.com/d/msgid/lasersaur/2fbfdcc8-db03-4684-a423-27d6b34a3338%40googlegroups.com?utm_medium=email&utm_source=footer))
- * UF (urea-formaldehyde): quite ok, interior use only
- * MUF (melamine-urea-formaldehyde): quite ok
-* phenoplast type glues are not recommended:
- * PF (phenol formaldehyde): not recommended
- * RF (resorcinol formaldehyde): not recommended
+ * MF (melamine formaldehyde)
+  * recommended
+  * usually more expensive([according to Ondrej](https://groups.google.com/d/msgid/lasersaur/2fbfdcc8-db03-4684-a423-27d6b34a3338%40googlegroups.com?utm_medium=email&utm_source=footer))
+  * https://en.wikipedia.org/wiki/Melamine_resin
+  * more limited offgassing of formaldehyde than UF
+ * UF (urea-formaldehyde):
+  * quite ok
+  * interior use only
+  * https://en.wikipedia.org/wiki/Urea-formaldehyde
+ * MUF (melamine-urea-formaldehyde):
+  * quite ok
+  * limited outdoor use depending on the mix
+* phenoplast type glues are NOT recommended. Cutting them is quite problematic
+ * PF (phenol formaldehyde)
+ * RF (resorcinol formaldehyde)
 * vinyl based: quite ok
  * usually white color
  * PVA (polyvinyl acetate, "white glue")
+ * produced no harmful chlore based gases
 * soy based (very uncommon in Europe)
 
 ## Panel surface quality
