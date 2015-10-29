@@ -5,7 +5,7 @@
     * usually more expensive([according to Ondrej](https://groups.google.com/d/msgid/lasersaur/2fbfdcc8-db03-4684-a423-27d6b34a3338%40googlegroups.com?utm_medium=email&utm_source=footer))
     * https://en.wikipedia.org/wiki/Melamine_resin
     * more limited offgassing of formaldehyde than UF
-  * UF (urea-formaldehyde):
+  * UF (urea-formaldehyde, DE: Harnstoff Formalehyde):
     * quite ok
     * interior use only
     * https://en.wikipedia.org/wiki/Urea-formaldehyde
