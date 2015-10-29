@@ -13,6 +13,7 @@
     * quite ok
     * limited outdoor use depending on the mix
     * often referred to as BS 1203 H2 compliant
+  * Beware of MPF (melamine-phenol-formaldehyde). These are a mix of aminoplastics and phenoplastics. NOT recommended!
 * phenoplast type glues are NOT recommended. Cutting them is quite problematic
   * PF (phenol formaldehyde)
   * RF (resorcinol formaldehyde)
