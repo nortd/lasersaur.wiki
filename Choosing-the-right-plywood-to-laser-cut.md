@@ -35,4 +35,5 @@
 
 ## See also
 * http://n-e-r-v-o-u-s.com/blog/?p=6042
+* https://en.wikipedia.org/wiki/Wood_glue
 * https://groups.google.com/d/msgid/lasersaur/2fbfdcc8-db03-4684-a423-27d6b34a3338%40googlegroups.com?utm_medium=email&utm_source=footer
