@@ -1,0 +1,1 @@
+http://www.parallax-tech.com/faq.htm
