@@ -1,4 +1,4 @@
 LasaurApp
 =========
 
-**OLD PAGE**, see [LasaurApp](software.md#lasaurapp)
+**OLD PAGE**, see [LasaurApp](software#lasaurapp)

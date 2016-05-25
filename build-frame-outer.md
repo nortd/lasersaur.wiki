@@ -1,14 +1,14 @@
 build <span style="background-color:#546883;color:#ffffff">frame-outer</span>
 ============================
 
-[&#xAB; frame-table](build-frame-table.md) | [overview](assembly.md) | [frame-door &#xBB;](build-frame-door.md)
+[&#xAB; frame-table](build-frame-table) | [overview](assembly) | [frame-door &#xBB;](build-frame-door)
 
 ![frame-outer](http://farm9.staticflickr.com/8254/8694635309_e8eed0ecba_z.jpg)
 
 
 ### Steps
 
-1. Prepare parts for this subsystem (See [BOM](bom.md) by subsystem)
+1. Prepare parts for this subsystem (See [BOM](bom) by subsystem)
 2. Start with the base frame and lower columns.
   - Avoid any gaps, overhanging edges, and non-aligned angle brackets.
   - Take note of thick (4040) and thin (2040) columns and when to use single or double angle brackets.

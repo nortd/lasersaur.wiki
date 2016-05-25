@@ -1,4 +1,4 @@
-[Index](index.md) -- [bom](bom.md) | revisions
+[Index](index) -- [bom](bom) | revisions
 
 This is the place to keep track of all the revisions and future plans to hardware, software, BOM, and documentation. Version numbers also mean the following: `v[year].[month]`. For further details also check out the [LasaurApp Commit Log](https://github.com/stefanix/LasaurApp/commits/master). For even more details strike up a conversation on the mailing list.
 
@@ -131,7 +131,7 @@ bearings on M5 screws for all the cart rollers.
 - improved drive system for higher precision and easier maintenance
 - magnetic limit switches for easier cleaning
 
-For details see [revision v14.01 plans](rev14.01.md).
+For details see [revision v14.01 plans](rev14.01).
 
 ### v13.06
 - BeagleBone Black in BOM, preconfigured option
@@ -147,7 +147,7 @@ For details see [revision v14.01 plans](rev14.01.md).
 - magnetic limit switch mount screws (optional)
 
 ### v13.04 - Driveboard Image
-- New Linux image for the Driveboard, see [BeagleBone Setup](beaglebone_setup.md)
+- New Linux image for the Driveboard, see [BeagleBone Setup](beaglebone_setup)
 
 ### v13.02 - BOM update
 - switched back to higher-amp motors (low-amp motors were a bit noisy)
@@ -189,7 +189,7 @@ For details see [revision v14.01 plans](rev14.01.md).
   - LasaurShield v13.01 firmware (need testers!)
   - LasaurShield v12.08f firmware (for easy downgrading after testing)
 - LaserTags - save cutting parameters in SVG files
-  - see: [LaserTags](lasertags.md)
+  - see: [LaserTags](lasertags)
 - Up to 32 passes
 - Generates air assist control gcode (M80/M81).
 - Control buttons for air assist.

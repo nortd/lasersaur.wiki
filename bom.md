@@ -3,13 +3,13 @@
 Bill of Materials
 ==========
 
-[Index](index.md) -- bom | [revisions](revisions.md)
+[Index](index) -- bom | [revisions](revisions)
 
 We provide material lists with suppliers for Europe and North America. This should make it very straight forward to order all the components needed. Since we designed the Lasersaur around mostly standard parts, building a system outside of these areas is still possible.
 
 Please note the parts can be sorted (1) by subsystem and (2) by supplier. As you might have guessed (1) is best suited for ordering all the parts and (2) is good to understand the CAD model and the various subassemblies.
 
-Also see the [revisions/roadmap page](revisions.md) for upcoming upgrades.
+Also see the [revisions/roadmap page](revisions) for upcoming upgrades.
 
 ### Current BOMs:
 

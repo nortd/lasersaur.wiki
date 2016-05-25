@@ -1,7 +1,7 @@
 BeagleBone Setup
 =================
 
-[Index](index.md) -- [Lasersaur Software](software.md) | BeagleBone Setup | [LasaurApp Setup](lasaurapp_setup.md) | [Firmware Setup](firmware_setup.md)
+[Index](index) -- [Lasersaur Software](software) | BeagleBone Setup | [LasaurApp Setup](lasaurapp_setup) | [Firmware Setup](firmware_setup)
 
 
 To setup the BeagleBone Black (BBB) **install the following disk image on the EMMC**. If you know how to do this go ahead and skip the rest of this document. Otherwise find detailed instruction below.
@@ -17,7 +17,7 @@ To setup the BeagleBone Black (BBB) **install the following disk image on the EM
 Looking for older files:
 [lasersaur-BBB-image-v13.06.img.xz](http://file.lasersaur.com/driveboard/lasersaur-BBB-image-v13.06.img.xz)
 
-This image is a modified <a href"http://elinux.org/Beagleboard:Ubuntu_On_BeagleBone_Black">elinux.com image</a> based on Ubuntu 14.04 LTS. It has UART1, WiFi, and GPIOs enabled as needed. For details how to roll one from scratch see [Howto Create LasaurBBB Image](bbb_ubuntu.md).
+This image is a modified <a href"http://elinux.org/Beagleboard:Ubuntu_On_BeagleBone_Black">elinux.com image</a> based on Ubuntu 14.04 LTS. It has UART1, WiFi, and GPIOs enabled as needed. For details how to roll one from scratch see [Howto Create LasaurBBB Image](bbb_ubuntu).
 
 
 Detailed Setup Instructions
@@ -33,7 +33,7 @@ The following steps are quite Linux-specific but should work on OSX too. In eith
   - Also, you can drop the `| pv -s 2G -peta` if you don't have it on your system. You won't get a progress indicator so give it some 30min at least.
   - Mount the sd-card and copy the same `lasersaur-BBB-image-v15.01.img.xz` to `/root` on the system partition.
     - Make sure to unmount cleanly. For good measure you can call `sync` before unmounting.
-- [Connect BBB to your local network.](networking.md)
+- [Connect BBB to your local network.](networking)
 - Boot BBB from this card.
   - The BBB should automatically boot from the sd-card if inserted. (If not, hold S2 button when connecting power until the four blue LEDs illuminate.)
 - At this point you should already have a usable BBB. Continue to install the image on the EMMC (internal flash memory). This will make it boot faster.
@@ -62,5 +62,5 @@ We had to make a minor change to the DriveBoard v13.06 and later after we realiz
 Deprecated Guides
 -----------------
 
-- [BeagleBone](beaglebone_setup.md)
-- [RaspberryPi](raspberrypi_setup.md)
+- [BeagleBone](beaglebone_setup)
+- [RaspberryPi](raspberrypi_setup)

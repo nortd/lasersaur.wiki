@@ -1,14 +1,14 @@
 build <span style="background-color:#83bbff">frame-gantry</span>
 ============================
 
-[&#xAB; overview](assembly.md) | [frame-table &#xBB;](build-frame-table.md)
+[&#xAB; overview](assembly) | [frame-table &#xBB;](build-frame-table)
 
 ![frame-gantry](http://farm8.staticflickr.com/7038/6793462726_83109b3634_z.jpg)
 
 
 ### Steps
 
-1. Prepare parts for this subsystem (See [BOM](bom.md) by subsystem)
+1. Prepare parts for this subsystem (See [BOM](bom) by subsystem)
 2. Start with the outer frame.
   - For each corner attach the angle brackets with M5x10 screws. Mount short ends first.
   - Aim for tolerances of less than 0.5mm (0.02") basically making sure there are no gaps or overhanging edges.

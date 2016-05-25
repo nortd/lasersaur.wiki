@@ -1,7 +1,7 @@
 Laser System
 ===========
 
-[Index](index.md) --
+[Index](index) --
 
 ### Laser Tube S4 (previously W4)
 

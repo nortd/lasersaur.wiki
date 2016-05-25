@@ -1,9 +1,9 @@
 Accessories
 ===========
 
-[Index](index.md) -- 
+[Index](index) --
 
-The Lasersaur [BOM](bom.md) comprises everything to make laser cutting possible. Still, for production use the system needs to be complemented with a few more accessories:
+The Lasersaur [BOM](bom) comprises everything to make laser cutting possible. Still, for production use the system needs to be complemented with a few more accessories:
 
 - Fire Extinguisher
 - Work Surface
@@ -16,7 +16,7 @@ Fire Extinguisher
 
 Fire extinguishers come with different agents. You can choose between effective, clean but expansive (Novec 1230), ozone depleting and deprecated (Halotron), effective and messy (powder), clean but less effective (CO2).
 
-We recommend having both a CO2 and powder extinguisher next to the Lasersaur. For small fires  the CO2 will work sufficiently well while the powder one will be effective with more serious fires (when messing up the machine with powder is not the primary concern anymore). 
+We recommend having both a CO2 and powder extinguisher next to the Lasersaur. For small fires  the CO2 will work sufficiently well while the powder one will be effective with more serious fires (when messing up the machine with powder is not the primary concern anymore).
 
 
 <a name="surface"></a>
@@ -38,7 +38,7 @@ The table surface has the function to support the sheet material both before and
 
 Air Assist
 ----------
-The air assist is typically compressed air run to a coaxial nozzle (see [Thingiverse](http://www.thingiverse.com/search?q=lasersaur&sa=Search)) in front of the lens. Alternatively nitrogen can be used when fire hazard or charring is of concern. Starting with v12.08 the air assist is fully integrated in the reference design. 
+The air assist is typically compressed air run to a coaxial nozzle (see [Thingiverse](http://www.thingiverse.com/search?q=lasersaur&sa=Search)) in front of the lens. Alternatively nitrogen can be used when fire hazard or charring is of concern. Starting with v12.08 the air assist is fully integrated in the reference design.
 
 ![air assist](http://farm8.staticflickr.com/7054/6857621606_fa6354dca8_m.jpg)
 ![air assist](http://farm8.staticflickr.com/7054/6973307346_0674b570aa_m.jpg)
@@ -76,5 +76,3 @@ Please see the [list archive](https://groups.google.com/forum/#!forum/lasersaur)
 - [McMaster (US)](http://www.mcmaster.com/)
 - Ebay, search for "hydroponics centrifugal fan"
 - [Maschinengrosshandel.de (EU)](http://www.maschinengrosshandel.de) ("Radialventilator")
-
-

@@ -1,11 +1,11 @@
 build <span style="background-color:#b72e22;color:#ffffff">y-drive</span>
 ============================
 
-[&#xAB; y-cart](build-y-cart.md) | [overview](assembly.md) | [x-cart &#xBB;](build-x-cart.md)
+[&#xAB; y-cart](build-y-cart) | [overview](assembly) | [x-cart &#xBB;](build-x-cart)
 
 ![y-drive](http://farm8.staticflickr.com/7044/6939597227_45a923993c_z.jpg)
 
-1. Prepare parts for this subsystem (See [BOM](bom.md) by subsystem)
+1. Prepare parts for this subsystem (See [BOM](bom) by subsystem)
 2. Start by assembling the motor and pulley mounts.
 3. Attach mounts to the frame loosely, mount drive shafts and idlers, then tighten.
   - Pulley mounts are offset inwards by 22mm.   

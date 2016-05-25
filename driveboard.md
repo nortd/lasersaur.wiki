@@ -1,11 +1,11 @@
 DriveBoard
 ==========
 
-[Index](index.md) -- Driveboard | [Wiring Guide](wiring.md)
+[Index](index) -- Driveboard | [Wiring Guide](wiring)
 
-**NOTE**: We have detailed instructions and schematics on the [Wiring Guide](wiring.md) page.
+**NOTE**: We have detailed instructions and schematics on the [Wiring Guide](wiring) page.
 
-The DriveBoard is the main electronics board of the Lasersaur (successor of [LasaurShield](LasaurShield.md)). It interfaces all the electronics components and runs the [Lasersaur software](software.md). This makes the Lasersaur fully controllable from any modern web browser over the local network (ethernet, wifi). The software is modular (firmware, backend, frontend) and allows for simple hacking and modding. The board is z-axis ready but is typically only operated with the x- and y-axis stepper drivers and motors.
+The DriveBoard is the main electronics board of the Lasersaur (successor of [LasaurShield](LasaurShield)). It interfaces all the electronics components and runs the [Lasersaur software](software). This makes the Lasersaur fully controllable from any modern web browser over the local network (ethernet, wifi). The software is modular (firmware, backend, frontend) and allows for simple hacking and modding. The board is z-axis ready but is typically only operated with the x- and y-axis stepper drivers and motors.
 
 Features
 --------
@@ -116,7 +116,7 @@ Most of the sensor and control wiring is done with shielded [Cat5 patch cables](
   - wgr,wor -> not used (=vcc 1,3)
   - wbl     -> not used (=aux2 5)
   - Also on the laser PSU connector: 5V(pin1) -> IN(pin6)
-  - See [Laser Adjustment](laser_adjustments.md) page for output calibration.
+  - See [Laser Adjustment](laser_adjustments) page for output calibration.
 - chiller
   - cable length: 3m
   - wgr,wor -> H3 (=vcc 1,3)
@@ -148,7 +148,7 @@ Alternatively you can also remove these resistors and use the dip switches of th
 Software Installation
 ---------------------
 
-See [Lasersaur Software](software.md).
+See [Lasersaur Software](software).
 
 
 Safety Systems

@@ -1,7 +1,7 @@
 Revision 14.01 (testing)
 =======================
 
-[Index](index.md) -- [bom](bom.md) | [revisions](revisions.md)
+[Index](index) -- [bom](bom) | [revisions](revisions)
 
 This revision features an improved drive system with the following features/changes:
 

@@ -2,7 +2,7 @@
 Howto Create the LasaurBBB Image
 ================================
 
-[Index](index.md) -- 
+[Index](index) -- 
 
 ### Create SD Card
 - Get BBB ubuntu Image from elinux.org and follow instructions.

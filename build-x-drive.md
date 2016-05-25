@@ -1,11 +1,11 @@
 build <span style="background-color:#bc652e;color:#ffffff">x-drive</span>
 ============================
 
-[&#xAB; x-cart](build-x-cart.md) | [overview](assembly.md) | [electronics &#xBB;](build-electronics.md)
+[&#xAB; x-cart](build-x-cart) | [overview](assembly) | [electronics &#xBB;](build-electronics)
 
 ![x-drive](http://farm8.staticflickr.com/7201/6939597335_ba0a9b768d_z.jpg)
 
-1. Prepare parts for this subsystem (See [BOM](bom.md) by subsystem)
+1. Prepare parts for this subsystem (See [BOM](bom) by subsystem)
 2. Mount limit switches on y-cart.
   - Use M2.5x12 screws to mount switches onto aluminum custom parts.
   - Use M5x12 screws to mount aluminum custom parts.

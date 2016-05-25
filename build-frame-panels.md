@@ -1,14 +1,14 @@
 build <span style="background-color:#431424;color:#ffffff">frame-panels</span>
 ============================
 
-[&#xAB; optics-laser](build-optics-laser.md) | [overview &#xBB;](assembly.md)
+[&#xAB; optics-laser](build-optics-laser) | [overview &#xBB;](assembly)
 
 ![frame-panels](http://farm8.staticflickr.com/7058/6906452935_b5a2a8dc11_z.jpg)
 
 
 ### Steps
 
-1. Prepare parts for this subsystem (See [BOM](bom.md) by subsystem)
+1. Prepare parts for this subsystem (See [BOM](bom) by subsystem)
 2. All the panels are pre-cut and partially pre-drilled. Add additional mount holes according to CAD model or drill pattern (effectively keeping mount hole distances under 250mm (10")).
 4. Mount emergency stop switch. For this drill a 16mm hole in the right side panel. Offset is about 68mm from front and 88mm from top.
 

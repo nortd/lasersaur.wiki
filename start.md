@@ -1,7 +1,7 @@
 How to get a Lasersaur
 ===============
 
-[Index](index.md) -- Intro | [Build Guide](build) | [Software](software.md)
+[Index](index) -- Intro | [Build Guide](build) | [Software](software)
 
 Welcome to the Lasersaur project!
 
@@ -37,7 +37,7 @@ Understand Risks
 
 The primary risks come from operating a CO2 laser tube. Please operate your first system with a laser source within your level of expertise, even if this is a laser pointer. From there work yourself up until you can safely run a high-powered system.
 
-CO2 lasers involve high-energy infrared beams that may be reflected or scattered and can cause fire on many materials. Most importantly **lasers may cause permanent damage to the eye**. The best way to manage these kinds of risk is wearing protection glasses certified for CO2 wavelength and having proper fire extinguishers available at all times (see [Accessories](accessories.md)).
+CO2 lasers involve high-energy infrared beams that may be reflected or scattered and can cause fire on many materials. Most importantly **lasers may cause permanent damage to the eye**. The best way to manage these kinds of risk is wearing protection glasses certified for CO2 wavelength and having proper fire extinguishers available at all times (see [Accessories](accessories)).
 
 The second danger is high-voltage power. Depending on the tube, **the laser power supply delivers 25000-40000 volts**. At 50mA this makes them **potentially lethal**. One might be able to survive such a shock but depending on physical condition, length of shock, and the fact the power supply may actually supply more amps temporarily makes this power source very dangerous. Also note electricity at these voltages jumps through the air for several inches and be aware that the **power supplies stay charged after disconnecting** them from the outlet for quite some time.
 
@@ -51,7 +51,7 @@ Sourcing all components is straight forward if you are located in North America 
 
 The budget you need to allocate if using our suggested suppliers is around USD 7000 for the 100W system (same for EUR as sourcing in Europe is a bit more expensive). Please refer to the part lists for exact numbers. These lists are optimized for hassle-free ordering rather then cheapest option. There is plenty of opportunities to push the costs further down. For example, cutting the case panels yourself and sourcing the polycarbonate sheets locally would save you up to USD 800. Many standardized parts can also be sourced cheaper, like ball bearings, fasteners, and tubing.
 
-* [Bill of Materials](bom.md)
+* [Bill of Materials](bom)
 
 
 Assemble the System
@@ -62,7 +62,7 @@ We have a comprehensive step-by-step build guide. It makes for a fun assembly pr
 Not everybody is fluent in navigating CAD models. For this case the mailing list represents a valuable resource to get build questions answered. Simple questions usually get answered within the day.
 
 * [Step-by-step Build Guide](build)
-* [CAD model](model.md)
+* [CAD model](model)
 * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur)
 
 
@@ -77,5 +77,5 @@ Soon after assembly you will be cutting and engraving away. At this point you ca
 
 You can depend on the rich knowledge of the Lasersaur community and not have to worry too much about a service company trying to sell you expensive replacement parts and servicing contracts. Ask your peers to get honest answers.
 
-* [Maintenance Guide](operation.md)
+* [Maintenance Guide](operation)
 * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur)

@@ -54,6 +54,6 @@ Exporting to other Formats
 ---------------------------
 FreeCAD's OpenCascade kernel has great support for [IGES](http://en.wikipedia.org/wiki/IGES) and [STEP](http://en.wikipedia.org/wiki/ISO_10303) file formats. It can also export to [STL](http://en.wikipedia.org/wiki/STL_%28file_format%29) and [VRML](en.wikipedia.org/wiki/Vrml). In the Tree View simply select the geometry to export then click on File/Export (or `ctrl-E`). Then simply choose a filename with .igs, .step,  .stl, or .vrml extension. All selected geometry will be exported.
 
-To preserve the various colors of the subsystems I usually export each subsystem separately. Then I assign colors (rgb or hex) accordingly (see [colors page](colors.md)).
+To preserve the various colors of the subsystems I usually export each subsystem separately. Then I assign colors (rgb or hex) accordingly (see [colors page](colors)).
 
 

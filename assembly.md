@@ -3,17 +3,17 @@ Build Instructions v13.04
 
 **DEPRECATED!**
 
-[Index](index.md) -- [Intro](start.md) | Building | [LasaurApp](lasaurapp.md)
+[Index](index) -- [Intro](start) | Building | [LasaurApp](lasaurapp)
 
 ![frame](http://farm9.staticflickr.com/8142/7139599325_1b7036b97e_z.jpg)
 
-Before starting a build make sure to read the [System Overview](overview.md) and [Getting Started](start.md) guide. Also  familiarize yourself with the [BOM](bom.md). After ordering and receiving the parts it's build time!
+Before starting a build make sure to read the [System Overview](overview) and [Getting Started](start) guide. Also  familiarize yourself with the [BOM](bom). After ordering and receiving the parts it's build time!
 
 
 Resources
 -----------
 - CAD model (exclusive to beta supporters)
-- [BOM](bom.md) (by subsystem view)
+- [BOM](bom) (by subsystem view)
 - [Lasersaur mailing list](https://groups.google.com/forum/#!forum/lasersaur)
   (both for questions and searching previous discussions)
 
@@ -40,7 +40,7 @@ General Tips
 -------------
 
 - Follow the CAD model. It's most up-to-date. Images have a tendancy to be outdated.
-- In the CAD model use the Distance/Measurement tool to get all the positional specs you need. If you are using FreeCAD here is brief [starter guide](freecad_guide.md).
+- In the CAD model use the Distance/Measurement tool to get all the positional specs you need. If you are using FreeCAD here is brief [starter guide](freecad_guide).
 - Use the BOM's by-subsystem view to get details on the parts.
 - Think ahead when planing the next steps and familiarize yourself with all the parts (esp. screw sizes).
 - Try to keep frame tolerances under 0.5mm (0.02") and build on a flat surface.
@@ -55,34 +55,34 @@ Assembly Steps
 ---------------
 
 ### 1. frame-gantry
-[![frame-gantry](http://farm8.staticflickr.com/7038/6793462726_83109b3634_m.jpg)](build-frame-gantry.md)
+[![frame-gantry](http://farm8.staticflickr.com/7038/6793462726_83109b3634_m.jpg)](build-frame-gantry)
 
 ### 2. frame-table
-[![frame-table](http://farm9.staticflickr.com/8122/8694553215_dbda3b8470_m.jpg)](build-frame-table.md)
+[![frame-table](http://farm9.staticflickr.com/8122/8694553215_dbda3b8470_m.jpg)](build-frame-table)
 
 ### 3. frame-outer
-[![frame-outer](http://farm9.staticflickr.com/8254/8694635309_e8eed0ecba_m.jpg)](build-frame-outer.md)
+[![frame-outer](http://farm9.staticflickr.com/8254/8694635309_e8eed0ecba_m.jpg)](build-frame-outer)
 
 ### 4. frame-door
-[![frame-door](http://farm9.staticflickr.com/8541/8700215126_31c712c214_m.jpg)](build-frame-door.md)
+[![frame-door](http://farm9.staticflickr.com/8541/8700215126_31c712c214_m.jpg)](build-frame-door)
 
 ### 5. y-cart
-[![y-cart](http://farm8.staticflickr.com/7047/6939597291_8c6dd94305_m.jpg)](build-y-cart.md)
+[![y-cart](http://farm8.staticflickr.com/7047/6939597291_8c6dd94305_m.jpg)](build-y-cart)
 
 ### 6. y-drive
-[![y-drive](http://farm8.staticflickr.com/7044/6939597227_45a923993c_m.jpg)](build-y-drive.md)
+[![y-drive](http://farm8.staticflickr.com/7044/6939597227_45a923993c_m.jpg)](build-y-drive)
 
 ### 7. x-cart
-[![x-cart](http://farm8.staticflickr.com/7181/6793485136_0177cbde72_m.jpg)](build-x-cart.md)
+[![x-cart](http://farm8.staticflickr.com/7181/6793485136_0177cbde72_m.jpg)](build-x-cart)
 
 ### 8. x-drive
-[![x-drive](http://farm8.staticflickr.com/7201/6939597335_ba0a9b768d_m.jpg)](build-x-drive.md)
+[![x-drive](http://farm8.staticflickr.com/7201/6939597335_ba0a9b768d_m.jpg)](build-x-drive)
 
 ### 9. electronics
-[![electronics](http://farm9.staticflickr.com/8397/8700215178_6b84d671e4_m.jpg)](build-electronics.md)
+[![electronics](http://farm9.staticflickr.com/8397/8700215178_6b84d671e4_m.jpg)](build-electronics)
 
 ### 10. optics-laser
-[![optics-laser](http://farm9.staticflickr.com/8124/8699091873_38b84576d5_m.jpg)](build-optics-laser.md)
+[![optics-laser](http://farm9.staticflickr.com/8124/8699091873_38b84576d5_m.jpg)](build-optics-laser)
 
 ### 11. frame panels
-[![frame-panels](http://farm8.staticflickr.com/7058/6906452935_b5a2a8dc11_m.jpg)](build-frame-panels.md)
+[![frame-panels](http://farm8.staticflickr.com/7058/6906452935_b5a2a8dc11_m.jpg)](build-frame-panels)

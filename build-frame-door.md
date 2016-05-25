@@ -1,14 +1,14 @@
 build <span style="background-color:#828ca3;color:#ffffff">frame-door</span>
 ============================
 
-[&#xAB; frame-outer](build-frame-outer.md) | [overview](assembly.md) | [y-cart &#xBB;](build-y-cart.md)
+[&#xAB; frame-outer](build-frame-outer) | [overview](assembly) | [y-cart &#xBB;](build-y-cart)
 
 ![frame-door](http://farm9.staticflickr.com/8541/8700215126_31c712c214_z.jpg)
 
 
 ### Steps
 
-1. Prepare parts for this subsystem (See [BOM](bom.md) by subsystem)
+1. Prepare parts for this subsystem (See [BOM](bom) by subsystem)
 2. Assemble door without rear extrusion.
   - Take note of the orientation of the middle strut. Unlike all other extrusions it lays flat.
 3. Mount the door's rear extrusion to frame using the three hinges.
