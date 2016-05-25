@@ -1,9 +1,7 @@
 Lasersaur Manual
 ===============
 
-This manual is the main resource for both **building and maintaining** a Lasersaur laser cutter. The basic idea is, when you build it you can easily maintain it. The other idea is that an open source design can improve over time through the collaboration of many people. We hope in three years it will have evolved to the point where it has multiple robotic arms sticking out capable of building space stations :)
-
-The [previous wiki index page](HomeOld) before moving the manual into the wiki.
+This manual is the main resource for both **building and maintaining** a Lasersaur laser cutter. The basic idea is, when you build it you can easily maintain it. The other idea is that an open source design can improve over time through the collaboration of many people. (The [previous wiki index page](HomeOld) before moving the manual into the wiki.)
 
 ![Lasersaur](http://farm9.staticflickr.com/8142/7139599325_1b7036b97e_n.jpg)![Lasersaur](http://farm9.staticflickr.com/8156/7139609703_b8134916f2_n.jpg)
 
