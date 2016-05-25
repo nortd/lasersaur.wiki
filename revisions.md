@@ -130,8 +130,18 @@ bearings on M5 screws for all the cart rollers.
 
 - improved drive system for higher precision and easier maintenance
 - magnetic limit switches for easier cleaning
+- gear reduction
+  - ~2.7 on x-drive
+  - ~2.8 on y-drive
+- more rigid y-drive coupling, 12mm shafts
+- GT (or HTD) 3M belts, 9mm wide
+- compatible with a wider selection of stepper motors
+  - no rear shaft required
+  - no motor length restriction
+  - space for optional encoder
+- magnetic limit switches
+- full width cable carrier base
 
-For details see [revision v14.01 plans](rev14.01).
 
 ### v13.06
 - BeagleBone Black in BOM, preconfigured option
@@ -237,7 +247,7 @@ This revision is primarily about the new DriveBoard. This replaces the LasaurShi
 
 
 ### v12.08
-This revision introduces a new improved gantry, a simplified frame, and many small optimizations. It was made possible through generous support by Hyperwerk.ch and Studio for Creative Inquiry at Carnegie Mellon University. For details on changes see the CAD models and [BOM](/lasersaur/manual/bom).
+This revision introduces a new improved gantry, a simplified frame, and many small optimizations. It was made possible through generous support by Hyperwerk.ch and Studio for Creative Inquiry at Carnegie Mellon University.
 
   - simplified frame
     - larger door, better access to work area

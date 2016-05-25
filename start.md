@@ -1,7 +1,7 @@
 How to get a Lasersaur
 ===============
 
-[Index](index) -- Intro | [Build Guide](build) | [Software](software)
+[Index](index) -- Intro | [Build Guide](http://lasersaur.com/manual/build/) | [Software](software)
 
 Welcome to the Lasersaur project!
 
@@ -61,7 +61,7 @@ We have a comprehensive step-by-step build guide. It makes for a fun assembly pr
 
 Not everybody is fluent in navigating CAD models. For this case the mailing list represents a valuable resource to get build questions answered. Simple questions usually get answered within the day.
 
-* [Step-by-step Build Guide](build)
+* [Step-by-step Build Guide](http://lasersaur.com/manual/build/)
 * [CAD model](model)
 * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur)
 

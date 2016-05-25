@@ -1,57 +1,56 @@
-(TODO: quite a bit of this is already in the manual. clean that up and "manualise" the rest -- Mark)
+Lasersaur Manual
+===============
 
-## tools needed for assembling the lasersaur
-* M3, M4, M5 hex screwdriver bit
-* multimeter
-* soldering iron
-* hot glue gun (for sticking wiring into T-slots)
-* heat gun (for heat-shrink tubing)
-* wire cutter/stripper.
-* metric wrenches (not sure what sizes).
-* steel ruler with metric scale.
-* drill, drill bits (for drilling the panelling mount holes and a large
-bit for the hole in the equipment bay wall).
-* tin-snips (for making holes in the case for the smoke extraction system)
+This manual is the main resource for both **building and maintaining** a Lasersaur laser cutter. The basic idea is, when you build it you can easily maintain it. The other idea is that an open source design can improve over time through the collaboration of many people. We hope in three years it will have evolved to the point where it has multiple robotic arms sticking out capable of building space stations :)
 
-## parts not included in the BOM that should really be
-* aluminium honeycomb
-  * specifications? I've seen http://www.plascore.com/aluminum-honeycomb-pcga-xr-3003.php and http://www.plascore.com/aluminum-honeycomb-pamg-xr-5052.php
-* extraction fan(s).
-* (optionally) filtering system.
-* 6" or 8" ducting, elbow connectors, panel connectors.
-* air-assist pump (suggest Airbrush compressor)
-  * Steve Baker uses http://www.harborfreight.com/16-hp-58-psi-oilless-airbrush-compressor-60329.html
-  * EU alternative:
-    * Thomas Vakuumpumpe/Kompressor Typ 2660
-    * with a muffler on the vacuum side: https://www.landefeld.de/gruppe/de/schalldaempfer-mit-stecknippel-/IQSSD40
-    * inside an open wooden box like https://groups.google.com/group/lasersaur/attach/a0b100d3abedac4e/IMG_4384.jpg?part=0.1.1&authuser=0
-    * directly connected to the air assist, without any air assist valve in between
-* sturdy/heavy table (we should add instructions for building one yourself - it's easy!)
-* (optional) rubber floor decoupling mat 1800x1200x20mm (for sound dampening)
+The [previous wiki index page](HomeOld) before moving the manual into the wiki.
 
-## tools to help safely operate the lasersaur
-* (optional, not really needed) laser safety glasses
-* (optional, handy) internal webcam (might require internal LED lighting; ideally IP cam)
-* (optional) thermometer temperature gun
-* CO2 fire extinguisher (*NOT* dry powder which will wreck your lasersaur!)
-* nomex fire blanket.
-* squirt bottles with water (for very small fires!).
-* large-hose shop-vac for vacuuming little plywood 'chads' out of the bed of the machine
+![Lasersaur](http://farm9.staticflickr.com/8142/7139599325_1b7036b97e_n.jpg)![Lasersaur](http://farm9.staticflickr.com/8156/7139609703_b8134916f2_n.jpg)
 
-## set of spare parts and a cleaning kit
-* cotton buds and 90% alcohol for cleaning lens and mirrors.
-* canned air for a quick blast on lens and mirrors between cuts.
-* moist "bathroom wipes" (*NOT* baby wipes!) for cleaning the rails.
-* pressure washer and industrial degreaser for cleaning the grid.
-* make-it-yourself focus gauge and alignment targets.
+* Specifications
+  * [System Overview](overview)
+  * [Bill of Materials](bom)
+  * [CAD Model Files](model)
+  * [DriveBoard Electronics](driveboard)
+  * [Software Components](software)
+  * [G-code Communication](gcode)
+  * [Revisions and Roadmap](revisions)
+  * [Licensing Information](license)
+* Building Process
+  * [Getting Started](start)
+  * [Step-by-Step Build Instructions](http://lasersaur.com/manual/build/)
+  * [Wiring Guide](wiring)
+  * [Troubleshooting](troubleshooting)
+  * [Accessories](accessories)
+* Operation
+  * [Maintenance Guide](operation)
+  * [Adjusting the Optics](optics_setup)
+  * [Laser Adjustments](laser_adjustments)
+  * [Timing Belt Adjustments](timing_belts)
+  * [LaserTags](lasertags)
+  * [Inkscape Template](inkscape)
+* Community
+  * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur) - join the discourse!
+  * [Map of Builders](http://maps.google.com/maps/ms?msid=212793647571970047289.0004a1eb83351b9926511&msa=0) - add yourself!
+  * [Flickr Group](http://www.flickr.com/groups/lasersaur/) - add your images!
+  * [Vimeo Videos](https://vimeo.com/search/sort:date/format:thumbnail?q=lasersaur) - tag your videos "lasersaur"
+  * [Materials List](https://sites.google.com/site/lasersaurmaterialswiki) - add your materials!
+  * +++
+  * [ITP's photo documentation](http://www.flickr.com/photos/greentulips/sets/72157630003201811/) (outdated)
+  * [Pax Modern's photo documentation](http://www.flickr.com/photos/77171978@N02/sets/72157629442984600/) (outdated)
+  * [CW&T's photo documentation](http://www.flickr.com/photos/cwwang/sets/72157630319998790/) (outdated)
+* Downloads
+  * [LasaurApp](https://github.com/stefanix/LasaurApp)
+* Other Docs
+  * [Time-Lapse of the Build](https://vimeo.com/61359997)
+  * [Video Overview of the system](https://vimeo.com/80734927)
+* Please consider [supporting the project](http://labs.nortd.com/lasersaur/#feed)
 
-## other supplies
-* masking tape (to tape plywood to the bed of the machine when it's slightly warped)
-* 3M low-tack spray-mount adhesive (to temporarily glue cloth to
-a sheet of plywood when we're laser-cutting cloth or paper to avoid it
-getting sucked into the vent system or popping up and sticking to the
-cutting head)
 
-## Various links
-* Steve Baker speaking about his lasersaur:
-https://d2pq0u4uni88oo.cloudfront.net/assets/002/059/061/9ce0d37938ea5e621cb916338f60b4b2_webm.webm
+<br>
+<table>
+<tr><td><strong>DISCLAIMER:</strong></td></tr>
+<tr><td>
+Please be aware that operating a self-built laser cutter can be dangerous and requires full awareness of the risks involved. NORTD Labs does not warrant for any contents of the manual and does not assume any risks whatsoever with regard to the contents of this manual or the machine assembled by you. NORTD Labs further does not warrant for and does not assume any risks whatsoever with regard to any parts of the machine contained in this manual which are provided by third parties. You need to have the necessary experience in handling high-voltage electrical devices and class 4 laser beams to build the machine described in this manual. Otherwise you should seek professional advice for building the machine.
+</td></tr>
+</table>
