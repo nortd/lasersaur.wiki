@@ -1,29 +1,23 @@
 ![Lasersaur CAD Image](http://farm9.staticflickr.com/8156/7139609703_b8134916f2_z.jpg)
 
 Bill of Materials
-==========
+=================
 
 [Index](index) -- bom | [revisions](revisions)
 
-We provide material lists with suppliers for Europe and North America. This should make it very straight forward to order all the components needed. Since we designed the Lasersaur around mostly standard parts, building a system outside of these areas is still possible.
+The Lasersaur BOM is optimized for North America and Europe but can also be sourced outside these areas. The primary suppliers (Nortd Labs, Misumi, Mouser) ship to most countries in the world. NOTE: In some countries Misumi requires a company account.
 
-Please note the parts can be sorted (1) by subsystem and (2) by supplier. As you might have guessed (1) is best suited for ordering all the parts and (2) is good to understand the CAD model and the various subassemblies.
-
-Also see the [revisions/roadmap page](revisions) for upcoming upgrades.
-
-### Current BOMs:
-
-*  [BOM for North America v14.03](http://www.lasersaur.com/manual/boms/bom-1403-suppliers-usd)
-*  [BOM for Europe v14.03](http://www.lasersaur.com/manual/boms/bom-1403-suppliers-eur)
+The BOM is organized by supplier and each item is associated with a subsystem. You can figure out exactly where any item is used by refering to the respective subsytem section of the [build guide](http://www.lasersaur.com/manual/build/).
 
 
-Upgrade from v13.04 to v14.03 BOM:
-
-*  [Upgrade BOM for North America v14.03](http://labs.nortd.com/lasersaur/bom-1403upgrade-suppliers-usd)
-*  [Upgrade BOM for Europe v14.03](http://labs.nortd.com/lasersaur/bom-1403upgrade-suppliers-eur)
+* [Lasersaur BOM v14.04b](https://docs.google.com/spreadsheets/d/17DANL7AbyDTCFQ4kxFstTtBJa8IP78-lSPQlhtR_IVM)
 
 
 ### Older BOMs for reference:
+*  [BOM for North America v14.03](http://www.lasersaur.com/manual/boms/bom-1403-suppliers-usd)
+*  [BOM for Europe v14.03](http://www.lasersaur.com/manual/boms/bom-1403-suppliers-eur)
+*  [Upgrade BOM for North America v14.03](http://labs.nortd.com/lasersaur/bom-1403upgrade-suppliers-usd)
+*  [Upgrade BOM for Europe v14.03](http://labs.nortd.com/lasersaur/bom-1403upgrade-suppliers-eur)
 *  [BOM for North America v14.01](http://labs.nortd.com/lasersaur/bom-suppliers-usd)
 *  [BOM for Europe v14.01](http://labs.nortd.com/lasersaur/bom-suppliers-eur)
 *  [BOM for North America v13.04](http://labs.nortd.com/lasersaur/bom-1304-suppliers-usd)
