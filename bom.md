@@ -3,7 +3,7 @@
 Bill of Materials
 =================
 
-[Home](Home) | bom | [revisions](revisions)
+[home](Home) | bom | [revisions](revisions)
 
 The Lasersaur BOM is optimized for North America and Europe but can also be sourced outside these areas. The primary suppliers (Nortd Labs, Misumi, Mouser) ship to most countries in the world.
 

@@ -1,4 +1,4 @@
-[Home](Home) | 
+[home](Home) | 
 
 Lasersaur Reference Design
 --------------------------
