@@ -1,7 +1,7 @@
 Laser System
 ===========
 
-[home](Home) |
+[Home](Home) |
 
 ### Laser Tube S4 (previously W4)
 

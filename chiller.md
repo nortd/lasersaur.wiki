@@ -1,7 +1,7 @@
 Water Chiller
 ==============
 
-[home](Home) |
+[Home](Home) |
 
 We use an industrial water chiller from [ColeTech](http://www.cncoletech.cn). They typically come with no user manual. What follows is some extra info on chilling the laser tube.
 

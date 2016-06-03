@@ -2,7 +2,7 @@
 Lasersaur Software
 ==================
 
-[home](Home) | Lasersaur Software | [BeagleBone Setup](bbb_setup) | [LasaurApp Setup](lasaurapp_setup) | [Firmware Setup](firmware_setup)
+[Home](Home) | Lasersaur Software | [BeagleBone Setup](bbb_setup) | [LasaurApp Setup](lasaurapp_setup) | [Firmware Setup](firmware_setup)
 
 **A Lasersaur is fully controllable by web browser.** Simply go to: [http://lasersaur.local](http://lasersaur.local) and Lasersaur's user interface will show up. This is a local web connection to the Lasersaur on the same network, no cloud necessary. There is no software or driver installation required on the controlling computer which, btw, can be running pretty much any OS. Consequently there is no dedicated, often neglected, trojan-ridden, Windows workstation in the mix. Everybody just uses their laptop/desktop/tablet directly. Now go play ... or read on if you are interested in the multifaceted details.
 

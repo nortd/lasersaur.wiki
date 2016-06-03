@@ -1,4 +1,4 @@
-[home](Home) | [bom](bom) | revisions
+[Home](Home) | [bom](bom) | revisions
 
 This is the place to keep track of all the revisions and future plans to hardware, software, BOM, and documentation. Version numbers also mean the following: `v[year].[month]`. For further details also check out the [LasaurApp Commit Log](https://github.com/stefanix/LasaurApp/commits/master). For even more details strike up a conversation on the mailing list.
 

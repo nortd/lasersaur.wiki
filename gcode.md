@@ -1,7 +1,7 @@
 LasaurGrbl G-code Protocol
 ===========================
 
-[home](Home) | 
+[Home](Home) | 
 
 LasaurGrbl uses a small subset of G-code ([rs274/ngc](http://linuxcnc.org/docs/html/gcode.html), [ISO6983](https://en.wikipedia.org/wiki/G-code)) for operation (see [Mode of Operation page](operation) for details). This support is intentionally reduced to the essentials to allow for a very lightweight and agile code base. Usually generated and streamed by LasaurApp, G-code can also be sent directly and manually with the Arduino Serial Monitor. 
 

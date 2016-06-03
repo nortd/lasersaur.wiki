@@ -1,7 +1,7 @@
 BeagleBone Setup
 =================
 
-[home](Home) | [Lasersaur Software](software) | BeagleBone Setup | [LasaurApp Setup](lasaurapp_setup) | [Firmware Setup](firmware_setup)
+[Home](Home) | [Lasersaur Software](software) | BeagleBone Setup | [LasaurApp Setup](lasaurapp_setup) | [Firmware Setup](firmware_setup)
 
 
 To setup the BeagleBone Black (BBB) **install the following disk image on the EMMC**. If you know how to do this go ahead and skip the rest of this document. Otherwise find detailed instruction below.
