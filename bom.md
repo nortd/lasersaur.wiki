@@ -5,15 +5,31 @@ Bill of Materials
 
 [Index](index) -- bom | [revisions](revisions)
 
-The Lasersaur BOM is optimized for North America and Europe but can also be sourced outside these areas. The primary suppliers (Nortd Labs, Misumi, Mouser) ship to most countries in the world. NOTE: In some countries Misumi requires a company account.
+The Lasersaur BOM is optimized for North America and Europe but can also be sourced outside these areas. The primary suppliers (Nortd Labs, Misumi, Mouser) ship to most countries in the world.
 
 The BOM is organized by supplier and each item is associated with a subsystem. You can figure out exactly where any item is used by refering to the respective subsytem section of the [build guide](http://www.lasersaur.com/manual/build/).
 
+| Current BOM |
+| --- |
+| [Lasersaur BOM v14.04b](https://docs.google.com/spreadsheets/d/17DANL7AbyDTCFQ4kxFstTtBJa8IP78-lSPQlhtR_IVM) |
 
-* [Lasersaur BOM v14.04b](https://docs.google.com/spreadsheets/d/17DANL7AbyDTCFQ4kxFstTtBJa8IP78-lSPQlhtR_IVM)
+### Notes on the Suppliers
+
+#### Nortd Labs
+Some of the Lasersaur parts are sold in our store. These are typically assemblies or custom parts. You are encouraged to fabricatate these yourself. If you feel so inclined check out our [CAD files](https://github.com/nortd/lasersaur/wiki/model). Alternative suppliers for consumables (mirrors, lenses, etc) are listed on the [Operation page](https://github.com/nortd/lasersaur/wiki/operation). 
+
+#### Mouser
+Mouser ships internationally. Just make sure to choose the correct country and currency on their website. *TIP:** They support ordering by copypasting the spreadsheet.
+
+#### Misumi
+Misumi ships internationally. They have separate websites for most countries. If you order from outside US/EU simply use the matching Misumi web site. **TIP:** They support ordering by copypasting the spreadsheet. **NOTE:** In some countries Misumi requires a company account.
+
+#### ColeTech
+ColeTech is an affordable and reliable supplier of laser tubes and accessories from China. Apart from requesting a quote by email they also have an [ebay store](http://stores.ebay.com/CNCOLETECH) . Most of the time they also offer laser + power supply packages. Make sure you specify the correct AC voltage (220V or 110V) when ordering. CHILLER OPTION: If you plan on operating the Lasersaur above room temperature 74F (23C) we recommend getting a more performant water chiller. ColeTech will happily quote you for the "CW-5000 chiller". NOTE: Laser tubes are very fragile and do arrive broken occasionally. Before signing the package check for noises of broken parts, reject, and let Coletech know if this is the case. 
 
 
-### Older BOMs for reference:
+
+### Previous BOMs
 *  [BOM for North America v14.03](http://www.lasersaur.com/manual/boms/bom-1403-suppliers-usd)
 *  [BOM for Europe v14.03](http://www.lasersaur.com/manual/boms/bom-1403-suppliers-eur)
 *  [Upgrade BOM for North America v14.03](http://labs.nortd.com/lasersaur/bom-1403upgrade-suppliers-usd)
