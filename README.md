@@ -1,7 +1,7 @@
 Lasersaur Manual
 ===============
 
-[Table of Content](index)
+[Table of Content](Home)
 
 
 

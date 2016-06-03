@@ -1,7 +1,7 @@
 How to get a Lasersaur
 ===============
 
-[Index](index) -- Intro | [Build Guide](http://lasersaur.com/manual/build/) | [Software](software)
+[Index](Home) -- Intro | [Build Guide](http://lasersaur.com/manual/build/) | [Software](software)
 
 Welcome to the Lasersaur project!
 

@@ -1,7 +1,7 @@
 DriveBoard
 ==========
 
-[Index](index) -- Driveboard | [Wiring Guide](wiring)
+[Index](Home) -- Driveboard | [Wiring Guide](wiring)
 
 **NOTE**: We have detailed instructions and schematics on the [Wiring Guide](wiring) page.
 
