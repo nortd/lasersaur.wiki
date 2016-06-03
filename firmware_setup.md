@@ -1,7 +1,7 @@
 Lasersaur Firmware
 ==================
 
-[Index](Home) -- [Lasersaur Software](software) | [BeagleBone Setup](bbb_setup) | [LasaurApp Setup](lasaurapp_setup) | Firmware Setup
+[Home](Home) | [Lasersaur Software](software) | [BeagleBone Setup](bbb_setup) | [LasaurApp Setup](lasaurapp_setup) | Firmware Setup
 
 The firmware is a low-level software component on one of the DriveBoard's chips (Atmega328). It is responsible for all the real-time stepper pulsing. It communicates with the BBB by UART. Initially, when setting up the DriveBoard, the firmware needs to be flashed onto this chip. Some LasaurApp updates also comprise a change to the firmware. If this is the case the firmware needs to be flashed as well. This can easily be done from the web interface's menu:
 

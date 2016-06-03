@@ -1,7 +1,7 @@
 LasaurApp Setup
 ===============
 
-[Index](Home) -- [Lasersaur Software](software) | [BeagleBone Setup](bbb_setup) | LasaurApp Setup | [Firmware Setup](firmware_setup)
+[Home](Home) | [Lasersaur Software](software) | [BeagleBone Setup](bbb_setup) | LasaurApp Setup | [Firmware Setup](firmware_setup)
 
 **LasaurApp does not have to be installed separately.** After the [BeagleBone Setup](bbb_setup) you should have a working LasaurApp setup. The same applies for an *Assembled DriveBoard*. Nonetheless, to get the most out of this Software you should keep LasaurApp up to date.
 
