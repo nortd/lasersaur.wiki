@@ -29,3 +29,6 @@ Optics like [these](http://www.ebay.co.uk/itm/A-Set-of-CO2-10600nm-Laser-Head-w-
 * the included mirrors are of the K9 type (coated glass), which will not withstand laser power above 40W for very long. So make sure to replace them with molybdenum or copper mirrors.
 
 For laser and PSU, I used [this](http://www.aliexpress.com/store/group/CO2-laser-engrave-machine-parts/345179_252413534.html) supplier. The tube was packed very safely in rigid foam blocks inside a sturdy cardboard box, which was again enclosed in a plywood box.
+
+# Laser
+* http://www.sdzlaser.com/
