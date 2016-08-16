@@ -16,6 +16,12 @@ Nanotec Steppers
 * current (bipolar series) 0.85A
 * Vmax = 32 * sqrt(11.6) = 109V
 * Amax = 0.67 * 0.85 = 0.57A (required power supply)
+* Wiring
+  * A -> orange
+  * A' -> brown
+  * B -> red
+  * B' -> yellow
+  * all other disconnected
 
 
 ### y-drive
@@ -28,6 +34,13 @@ Nanotec Steppers
 * current (bipolar, series) 2.1A
 * Vmax = 32 * sqrt(4.4) = 67V
 * Amax = 0.67 * 2.1 = 1.4A (required power supply)
+* Wiring
+  * A -> green
+  * A' -> black
+  * B -> red
+  * B' -> blue
+  * red-white -> blue-white
+  * black-white -> green-white
 
 
 Oriental Motors Steppers (ALTERNATIVE SOURCE)
@@ -41,6 +54,12 @@ Oriental Motors Steppers (ALTERNATIVE SOURCE)
 * shaft length 20.0mm
 * body length 39mm
 * current (bipolar, series) 1.2A
+* Wiring
+  * A -> red
+  * A' -> blue
+  * B -> black
+  * B' -> green
+  * all other disconnected
 
 
 ### y-drive
@@ -52,6 +71,21 @@ http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/2phase_motors
 * weight 700g
 * shaft length 90.0mm (tip front to tip rear shaft)
 * current (bipolar, series) 2.1A
+* Wiring
+  * A -> red
+  * A' -> blue
+  * B -> black
+  * B' -> green
+  * all other disconnected
+
+
+Driveboard Stepper Connections
+------------------------------
+
+* A ... wgr,wor on patch cable, pin 1,3 on modular jack
+* A' ... gr,or on patch cable, pin 2,6 on modular jack
+* B ... bl,br on patch cable, pin 4,8 on modular jack
+* B' ... wbl,wbr on patch cable, pin 7,5 on modular jack
 
 
 

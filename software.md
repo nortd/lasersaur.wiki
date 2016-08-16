@@ -67,4 +67,4 @@ Run LasaurApp directly on your computer. For details see: [LasaurApp Dev Setup](
 Connecting via USB
 ------------------
 
-The Driveboard's Beaglebone can emulate a network adaper via USB. This probably works on all major operating systems but is especially simple on Linux (tested with Ubuntu). Simply plug in the Beaglebone with a mini-USB cord and then use as you would over Ethernet/Wifi. The zero-conf domain should work out of the box. If not you can discover all the local devices with `sudo arp-scan -l`.
+The Driveboard's Beaglebone can emulate a network adaper via USB. Simply plug in the BBB into your laptop with a mini-USB cable and follow the [Adafruit BBB ssh over USB guide](https://learn.adafruit.com/ssh-to-beaglebone-black-over-usb/overview). The zero-conf domain should work out of the box on OSX and Linux (for windows see notes above). If not you can discover all the local devices with `sudo arp-scan -l`.
