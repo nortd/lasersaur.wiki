@@ -3,7 +3,43 @@
 Note: We have been switching stepper motors quite a bit over the version number. Make sure to double-check the part numbers accordingly.
 
 
-Nanotec Steppers
+Oriental Motors Steppers
+----------------------------------------
+### x-drive
+
+* [PKE244A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/High_efficiency_2_phase_motors_pke/?&feld055=0.39+Nm&arid=4672&dwn=artnr)
+* Nema 17 (mounts with M3 screws, square with 31mm, shaft dia: 5mm dia)
+* holding torque 0.39 N-m
+* weight 300g
+* shaft length 20.0mm
+* body length 39mm
+* current (bipolar, series) 1.2A
+* Wiring
+  * A -> red
+  * A' -> blue
+  * B -> black
+  * B' -> green
+  * all others disconnected
+
+
+### y-drive
+
+* [PK266-03A](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/2phase_motors_pk/?&arid=4561&up=feld055)
+* Nema 23  (mounts with M5 screws, square with 47.2mm, shaft dia: 6.35mm dia)
+* holding torque 1.17 N-m
+* weight 700g
+* shaft length 90.0mm (tip front to tip rear shaft)
+* current (bipolar, series) 2.1A
+* Wiring
+  * A -> red
+  * A' -> blue
+  * B -> black
+  * B' -> green
+  * all others disconnected
+
+
+
+Nanotec Steppers (ALTERNATIVE SOURCE)
 ------------------------------------
 
 ### x-drive
@@ -21,7 +57,7 @@ Nanotec Steppers
   * A' -> brown
   * B -> red
   * B' -> yellow
-  * all other disconnected
+  * all others disconnected
 
 
 ### y-drive
@@ -42,41 +78,6 @@ Nanotec Steppers
   * red-white -> blue-white
   * black-white -> green-white
 
-
-Oriental Motors Steppers (ALTERNATIVE SOURCE)
-----------------------------------------
-### x-drive
-
-* [PKE244A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/High_efficiency_2_phase_motors_pke/?&feld055=0.39+Nm&arid=4672&dwn=artnr)
-* Nema 17 (mounts with M3 screws, square with 31mm, shaft dia: 5mm dia)
-* holding torque 0.39 N-m
-* weight 300g
-* shaft length 20.0mm
-* body length 39mm
-* current (bipolar, series) 1.2A
-* Wiring
-  * A -> red
-  * A' -> blue
-  * B -> black
-  * B' -> green
-  * all other disconnected
-
-
-### y-drive
-
-* [PK266-03A](
-http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/2phase_motors_pk/?&arid=4561&up=feld055)
-* Nema 23  (mounts with M5 screws, square with 47.2mm, shaft dia: 6.35mm dia)
-* holding torque 1.17 N-m
-* weight 700g
-* shaft length 90.0mm (tip front to tip rear shaft)
-* current (bipolar, series) 2.1A
-* Wiring
-  * A -> red
-  * A' -> blue
-  * B -> black
-  * B' -> green
-  * all other disconnected
 
 
 Driveboard Stepper Connections

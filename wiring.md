@@ -65,7 +65,13 @@ The z-axis limit switches need to be disabled (shorted) when not being used (sta
 ### X-Stepper Motor
 
 - cable length: 2m
-- connections:
+- connections - Vexta PKE244A-L:
+  - white-green and white-orange **connect to** red
+  - green and orange **connect to** blue
+  - blue and brown **connect to** black
+  - white-brown and white-blue **connect to** green
+  - all others disconnected
+- connections - Nanotec ST4118M1206:
   - white-green and white-orange **connect to** orange
   - green and orange **connect to** brown
   - blue and brown **connect to** red
@@ -80,7 +86,13 @@ The z-axis limit switches need to be disabled (shorted) when not being used (sta
 ### Y-Stepper Motor
 
 - cable length: 2m
-- connections:
+- connections - Vexta PK266-03A:
+  - white-green and white-orange **connect to** red
+  - green and orange **connect to** blue
+  - blue and brown **connect to** black
+  - white-brown and white-blue **connect to** green
+  - all others disconnected
+- connections - Nanotec ST5918M3008:
   - white-green and white-orange **connect to** green
   - green and orange **connect to** black
   - blue and brown **connect to** red
