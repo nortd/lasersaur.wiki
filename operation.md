@@ -44,12 +44,10 @@ Consumables
 Some parts have to be replaced at times. Apart from the BOM, here are some suppliers for these consumables. Please give us feedback about alternative suppliers and parts on the mailing list.
 
 ### Lens (ZnSe, 25mm diameter, 75mm focal length)
-- [eBay, brand name](http://www.ebay.com/itm/NEW-CO2-Laser-ZnSe-Lens-Optics-CNC-cutting-or-engraving-/390091829212?pt=LH_DefaultDomain_0&hash=item5ad348efdc) by [orcontechnology](http://stores.ebay.com/orcontechnology)
 - [eBay, Chinese no-name](http://www.ebay.at/itm/330781585826?var=540076484119&ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649) by [winwinmechatronic](http://stores.ebay.at/winwinmechatronic)
-- [AliExpress, Chinese, no-name](http://www.aliexpress.com/item/co2-laser-lens-znse-lens-focus-lens/335137236.html) by [SREMT](http://www.aliexpress.com/store/311556)
+- [AliExpress search](https://www.aliexpress.com/wholesale?SearchText=co2+laser+focus+lens+25mm)
 
 ### Mirror (25mm diameter)
 - [eBay, copper-gold](http://www.ebay.at/itm/330871253683?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649) by [winwinmechatronic](http://stores.ebay.at/winwinmechatronic)
 - [eBay, molybdenum-silver](http://www.ebay.com/itm/New-HQ-Mo-Reflection-Mirror-for-CO2-Laser-Cutting-Engraving-1006nm-diam-25mm-/330871254039?pt=LH_DefaultDomain_0&hash=item4d0976ac17) by [winwinmechatronic](http://stores.ebay.at/winwinmechatronic)
-- [eBay, copper-gold](http://www.ebay.com/itm/25mm-Copper-Cu-Reflective-Mirror-Total-Reflector-for-10600nm-CO2-Laser-Engraver-/110887316069?pt=LH_DefaultDomain_0&hash=item19d1662a65) by [laserlands](http://stores.ebay.com/laserlands)
-- [eBay, molybdenum-silver](http://www.ebay.com/itm/Dia-25mm-MO-Reflection-Mirror-for-10600nm-CO2-Laser-Engraver-Cutter-/120921416089?pt=LH_DefaultDomain_0&hash=item1c277a6199) by [laserlands](http://stores.ebay.com/laserlands)
+- [AliExpress search](https://www.aliexpress.com/wholesale?SearchText=co2+laser+mirror+25mm+copper)
