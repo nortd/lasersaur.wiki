@@ -24,3 +24,9 @@ Laser System
 ![lspu1](http://farm8.staticflickr.com/7044/6987014326_2eca395e36_z.jpg)
 
 ![lspu2](http://farm9.staticflickr.com/8141/6987014122_114eda90ba_z.jpg)
+
+
+Alternative Brands/Suppliers
+----------------------------
+- [SPT via AliExpress](https://www.aliexpress.com/store/1669616)
+- [SDZ Laser](http://www.sdzlaser.com/)
