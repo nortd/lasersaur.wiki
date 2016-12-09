@@ -5,7 +5,7 @@ This is the place to keep track of all the revisions and future plans to hardwar
 
 Roadmap
 --------
-  - DriveboardUSB, new pre-assembled Driveboard
+  - DriveboardUSB, new pre-assembled Driveboard, for availability see [store](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=74)
 
 Revisions
 ---------
