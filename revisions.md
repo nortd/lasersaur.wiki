@@ -12,6 +12,8 @@ Revisions
 ### driveboardapp (forked from LasaurApp)
   - 16.10-alpha (firmware 1608)
   - raster engraving support
+  - cleaned up source code, rewrites
+  - various  APIs
 
 ### Minor Model/Bom update
   - changed y-drive shaft coupling MCKSC20-6-6 to MCSSC20-6-6
