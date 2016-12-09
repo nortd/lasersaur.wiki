@@ -5,10 +5,13 @@ This is the place to keep track of all the revisions and future plans to hardwar
 
 Roadmap
 --------
-  - raster engraving
+  - DriveboardUSB, new pre-assembled Driveboard
 
 Revisions
 ---------
+### driveboardapp (forked from LasaurApp)
+  - 16.10-alpha (firmware 1608)
+  - raster engraving support
 ### Minor Model/Bom update
   - changed y-drive shaft coupling MCKSC20-6-6 to MCSSC20-6-6
   - readded a missing FWS-D19-V15.0-T1.0 to the BOM
