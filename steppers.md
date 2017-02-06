@@ -7,7 +7,42 @@ Oriental Motors Steppers
 ----------------------------------------
 ### x-drive
 
-* [PKP244U12A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/high_torque_2phase_motors_pkp/?&feld055=0.39+Nm&arid=8023&dwn=artnr)
+* [PKP244D15A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/high_torque_2phase_motors_pkp/?arid=7987)
+* Nema 17 (mounts with M3 screws, square with 31mm, shaft dia: 5mm dia)
+* holding torque 0.48 N-m
+* weight 300g
+* shaft length 20.0mm
+* body length 39mm
+* current (bipolar, series) 1.5A
+* Wiring
+  * A -> red
+  * A' -> blue
+  * B -> black
+  * B' -> green
+  * all others disconnected
+
+
+### y-drive
+
+* [PKP266D28A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/high_torque_2phase_motors_pkp/?&filter2=56.4+mm&arid=7995&dwn=artnr)
+* Nema 23  (mounts with M5 screws, square with 47.2mm, shaft dia: 6.35mm dia)
+* holding torque 1.4 N-m
+* weight 700g
+* shaft length 90.0mm (tip front to tip rear shaft)
+* current (bipolar, series) 2.8A
+* Wiring
+  * A -> red
+  * A' -> blue
+  * B -> black
+  * B' -> green
+  * all others disconnected
+
+
+Oriental Motors Steppers (OLD)
+----------------------------------------
+### x-drive
+
+* [PKE244A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/High_efficiency_2_phase_motors_pke/?&feld055=0.39+Nm&arid=4672&dwn=artnr)
 * Nema 17 (mounts with M3 screws, square with 31mm, shaft dia: 5mm dia)
 * holding torque 0.39 N-m
 * weight 300g
