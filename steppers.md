@@ -7,7 +7,8 @@ Oriental Motors Steppers
 ----------------------------------------
 ### x-drive
 
-* [PKP244D15A-L](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/high_torque_2phase_motors_pkp/?arid=7987)
+* [PKP244D15A](catalog.orientalmotor.com/keyword/?keyword=PKP244D15A) (Americas)
+* [PKP244D15A](www.orientalmotor.eu/Search/?keyword=PKP244D15A) (Europe)
 * Nema 17 (mounts with M3 screws, square with 31mm, shaft dia: 5mm dia)
 * holding torque 0.48 N-m
 * weight 300g
