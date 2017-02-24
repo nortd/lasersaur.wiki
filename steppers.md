@@ -7,8 +7,8 @@ Oriental Motors Steppers
 ----------------------------------------
 ### x-drive
 
-* [PKP244D15A-L](http://catalog.orientalmotor.com/keyword/?keyword=PKP244D15A) (Americas)
-* [PKP244D15A2](http://www.orientalmotor.eu/Search/?keyword=PKP244D15A) (Europe)
+* [PKP244D15A-L](http://catalog.orientalmotor.com/item/all-categories/pk-series-stepping-motors/pkp244d15a-l), [search link](http://catalog.orientalmotor.com/keyword/?keyword=PKP244D15A) (Americas)
+* [PKP244D15A2](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/high_torque_2phase_motors_pkp/?arid=23585), [search link](http://www.orientalmotor.eu/Search/?keyword=PKP244D15A) (Europe)
 * Nema 17 (mounts with M3 screws, square with 31mm, shaft dia: 5mm dia)
 * holding torque 0.48 N-m
 * weight 300g
@@ -24,8 +24,8 @@ Oriental Motors Steppers
 
 
 ### y-drive
-* [PKP266D28AA-L](http://catalog.orientalmotor.com/keyword/?keyword=PKP266D28A) (Americas)
-* [PKP266D28A2](http://www.orientalmotor.eu/Search/?keyword=PKP266D28A) (Europe)
+* [PKP266D28AA-L](catalog.orientalmotor.com/item/all-categories/pk-series-stepping-motors/pkp266d28aa-l), [search link](http://catalog.orientalmotor.com/keyword/?keyword=PKP266D28A) (Americas)
+* [PKP266D28A2](http://www.orientalmotor.eu/Products/Stepper_motors/Stepper_motors/high_torque_2phase_motors_pkp/?arid=23613), [search link](http://www.orientalmotor.eu/Search/?keyword=PKP266D28A) (Europe)
 * Nema 23  (mounts with M5 screws, square with 47.2mm, shaft dia: 6.35mm dia)
 * holding torque 1.4 N-m
 * weight 700g
