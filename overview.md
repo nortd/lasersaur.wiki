@@ -6,17 +6,17 @@ Lasersaur System Overview
 ![lasersaur dark](http://farm9.staticflickr.com/8233/8464050599_c02f553c27_m.jpg)
 ![lasersaur open](http://farm9.staticflickr.com/8510/8464041087_d23416e7dc_m.jpg)
 
-Laser cutters are systems for applying electromagnetic radiation to a work piece. When done like a boss this will cause the material to disintegrate in the area of application. The challenge is doing this in a controlled manner and gaining full control of the energy density at any point in time. So, apart from safety,  energy density over dt is our major concern here.
+Laser cutters are all about focuing the energy of a laser beam onto a small spot. When done like a boss this will cause the material to disintegrate in the area of application. The challenge is doing this in a controlled manner and gaining full control of the energy density at any point in time.
 
-To accomplish this control the Lasersaur uses a combination of robotic actuators and sensors, laser resonator, optical beam delivery, and control software. All of these subsystems need to work together to get good results. Additionally the project's nature requires a level of simplicity that allows for home building.
+To accomplish this control the Lasersaur uses a combination of robotic actuators and sensors, laser resonator, optical beam delivery, and control software. All of these subsystems need to work together to get good results. Lasersaur accomplishes this while being simple enough to allow for home building.
 
 ### Specs:
 - overall dimensions: 1700x1170x360mm (67x46x14.2")
 - work area: 1220x610mm (48x24")
 - resolution: 0.1-0.03mm (240-840dpi)
-- maximum seek rate: 12000mm/min
-- maximum feed rate: 8000mm/min
-
+- maximum feed/seekrate: 6000mm/min
+- laser power: 120W @ 10600nm (100W in long-life mode)
+- Modes: vector cutting, vector engraving, vector fill engraving, raster engraving
 
 Mechanics
 ---------

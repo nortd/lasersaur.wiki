@@ -1,14 +1,28 @@
 [Home](Home) | [bom](bom) | revisions
 
-This is the place to keep track of all the revisions and future plans to hardware, software, BOM, and documentation. Version numbers also mean the following: `v[year].[month]`. For further details also check out the [LasaurApp Commit Log](https://github.com/stefanix/LasaurApp/commits/master). For even more details strike up a conversation on the mailing list.
+This is the place to keep track of all the revisions and future plans to hardware, software, BOM, and documentation. For further details also check out the [Lasersaur Commit Log](https://github.com/nortd/lasersaur/commits/gh-pages), [DriveboardApp Commit Log](https://github.com/nortd/driveboardapp/commits/master), [Driveboard Commit Log](https://github.com/nortd/driveboard/commits/master), and [Lasersaur Wiki](https://github.com/nortd/lasersaur/wiki). For even more details strike up a conversation on the mailing list.
 
 
 Roadmap
 --------
-  - Driveboard Element, new pre-assembled CNC controller, for availability see [store](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&currency=USD)
+ - DriveboardApp Foo
 
 Revisions
 ---------
+### v17.03
+  - Driveboard Element
+    - Switched to our new pre-assembled CNC controller.
+    - Simplified electronics subsystem.
+  - Build guide improved.
+  - DriveboardApp v17.03 with many improvements:
+    - full raster support
+    - open file format specs
+    - open http api specs
+    - cross-platform binaries
+  - CAD model adjustments
+    - Changes to accommodate Driveboard Element.
+    - Small fixes to match BOM order nums.
+
 ### driveboardapp (forked from LasaurApp)
   - 16.10-alpha (firmware 1608)
   - raster engraving support

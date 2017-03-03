@@ -1,7 +1,7 @@
 Lasersaur Manual
 ===============
 
-This manual is the main resource for both **building and maintaining** a Lasersaur laser cutter. The basic idea is, when you build it you can easily maintain it. The other idea is that an open source design can improve over time through the collaboration of many people. (The [previous wiki index page](HomeOld) before moving the manual into the wiki.)
+This manual is the main resource for both **building and maintaining** a Lasersaur laser cutter. The basic idea is, when you build it you can maintain it. The other idea is our open source design can improve over time through the collaboration of many people.
 
 ![Lasersaur](http://farm9.staticflickr.com/8142/7139599325_1b7036b97e_n.jpg)![Lasersaur](http://farm9.staticflickr.com/8156/7139609703_b8134916f2_n.jpg)
 
@@ -11,38 +11,36 @@ This manual is the main resource for both **building and maintaining** a Lasersa
   * [CAD Model Files](model)
   * [DriveBoard Electronics](driveboard)
   * [Software Components](software)
-  * [G-code Communication](gcode)
   * [Revisions and Roadmap](revisions)
   * [Licensing Information](license)
 * Building Process
   * [Getting Started](start)
   * [Step-by-Step Build Instructions](http://lasersaur.com/manual/build/)
   * [Wiring Guide](wiring)
-  * [Troubleshooting](troubleshooting)
-  * [Accessories](accessories)
-* Operation
-  * [Maintenance Guide](operation)
   * [Adjusting the Optics](optics_setup)
   * [Laser Adjustments](laser_adjustments)
   * [Timing Belt Adjustments](timing_belts)
+  * [Troubleshooting](troubleshooting)
+  * [Accessories](accessories)
+* Operation
+  * [Material Cutting Settings](materials)
+  * [Maintenance Guide](operation)
   * [LaserTags](lasertags)
   * [Inkscape Template](inkscape)
 * Community
   * [Mailing List](https://groups.google.com/forum/#!forum/lasersaur) - join the discourse!
   * [IRC Chat](http://webchat.freenode.net/?channels=lasersaur) - irc.freenode.net #lasersaur
   * [Map of Builders](http://maps.google.com/maps/ms?msid=212793647571970047289.0004a1eb83351b9926511&msa=0) - add yourself!
-  * [Flickr Group](http://www.flickr.com/groups/lasersaur/) - add your images!
+  * [Instagram Images](https://www.instagram.com/explore/tags/lasersaur/) - add yours with #lasersaur
   * [Vimeo Videos](https://vimeo.com/search/sort:date/format:thumbnail?q=lasersaur) - tag your videos "lasersaur"
-  * [Materials List](https://sites.google.com/site/lasersaurmaterialswiki) - add your materials!
-  * +++
-  * [ITP's photo documentation](http://www.flickr.com/photos/greentulips/sets/72157630003201811/) (outdated)
-  * [Pax Modern's photo documentation](http://www.flickr.com/photos/77171978@N02/sets/72157629442984600/) (outdated)
-  * [CW&T's photo documentation](http://www.flickr.com/photos/cwwang/sets/72157630319998790/) (outdated)
 * Downloads
   * [LasaurApp](https://github.com/stefanix/LasaurApp)
 * Other Docs
   * [Time-Lapse of the Build](https://vimeo.com/61359997)
   * [Video Overview of the system](https://vimeo.com/80734927)
+  * [ITP's photo documentation](http://www.flickr.com/photos/greentulips/sets/72157630003201811/) (outdated)
+  * [Pax Modern's photo documentation](http://www.flickr.com/photos/77171978@N02/sets/72157629442984600/) (outdated)
+  * [CW&T's photo documentation](http://www.flickr.com/photos/cwwang/sets/72157630319998790/) (outdated)
 * Please consider [supporting the project](http://labs.nortd.com/lasersaur/#feed)
 
 
