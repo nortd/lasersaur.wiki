@@ -2,53 +2,33 @@
 Lasersaur Software
 ==================
 
-[Home](Home) | Lasersaur Software | [BeagleBone Setup](bbb_setup) | [LasaurApp Setup](lasaurapp_setup) | [Firmware Setup](firmware_setup)
+[Home](Home) | [Current Release](https://github.com/nortd/driveboardapp/releases) | [Github](https://github.com/nortd/driveboardapp) 
 
-**A Lasersaur is fully controllable by web browser.** Simply go to: [http://lasersaur.local](http://lasersaur.local) and Lasersaur's user interface will show up. This is a local web connection to the Lasersaur on the same network, no cloud necessary. There is no software or driver installation required on the controlling computer which, btw, can be running pretty much any OS. Consequently there is no dedicated, often neglected, trojan-ridden, Windows workstation in the mix. Everybody just uses their laptop/desktop/tablet directly. Now go play ... or read on if you are interested in the multifaceted details.
+Lasersaur's software stack is called [DriveboardApp](https://github.com/nortd/driveboardapp). It comprises 3 parts: *backend*, *frontend*, *firmware*. This allows for a variety of different setups but typically you just launch it on your computer and control the Lasersaur with its graphical user interface.
 
+| DriveboardApp Binaries |
+| --- |
+| [DriveboardApp for Linux v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp) |
+| [DriveboardApp for OSX v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/DriveboardApp.dmg) |
+| [DriveboardApp for Windows v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp.exe) |
 
-The Software Stack
-------------------
+If you have Python installed on your system you can also launch the app directly from the source files. In this case we recommend checking out the [DriveboardApp Github Repository](https://github.com/nortd/driveboardapp) as this allows easy updating.
 
-The entire software stack comprises GNU/Linux, LasaurApp, and firmware. Linux runs off the DriveBoard's BeagleBone (BBB). LasaurApp runs partly on this Linux platform and partly in the browser. The firmware runs on a dedicated real-time chip (Atmega328) on the DriveBoard. All in all this is a setup with great modularity and hackability yet runs out of the box with minimal setup (if there was a box).
-
-### GNU/Linux
-
-Lasersaur currently runs Ubuntu 14.04 LTS. This gives us great network connectivity and flexibility. For example, zeroconf (Avahi) allows us to bypass any IP configuration issues. Lasersaur makes itself known as *lasersaur.local* to devices in its vicinity.
-
-<a name="lasaurapp"></a>
-### LasaurApp
-
-This is the local web app serving the user interface. It's features include the following:
-
-- send vector files to the Lasersaur
-- import files and optimize
-- convert file formats (SVG, G-Code ([subset](gcode)), DXF ([subset](dxf_import))
-- GUI for moving/jogging the laser head
-- stopping/pausing/continuing jobs
-- firmware flashing
-- handy G-code programs for the optics calibration process
-
-![LasaurApp v13.04](http://farm9.staticflickr.com/8101/8645800331_8c4350fd2c_z.jpg)
+### Note on Firmware
+Whenever switching versions make sure to firmware-flash the controller. This can be done in one click from the UI.
 
 
-### Firmware
+Installation Beaglebone Black
+-----------------------------
 
-Lasersaur's firmware is a super-optimized Grbl-derivative. It is specifically adapted for the Lasersaur. It has great code simplicity compared to most other CNC frimware projects. Yet it is very performant with chip resources to spare.
-
-
-Software Setup
---------------
-
-The software stack on the Lasersaur's [DriveBoard](driveboard) needs to be installed once. You have the option to bypass these steps by getting the *Assembled DriveBoard* from the [Lasersaur Store](http://store.lasersaur.com/). To install the software yourself do the following:
+If you are running a Driveboard v14.03 (and earlier) then DriveboardApp is meant to be installed on the Beaglebone Black and accessed with a browser via [http://lasersaur.local](http://lasersaur.local). This requires the Lasersaur being connected to the same local network.
 
 - [Setup Linux on BeagleBone Black (BBB)](bbb_setup)
 - [Setup LasaurApp on BBB](lasaurapp_setup)
 - [Setup LasaurApp firmware](firmware_setup)
 
 
-Prerequisites
--------------
+#### Prerequisites
 
 - A modern web browser with HTML5 support
 - A local network connection between user and Lasersaur
@@ -58,13 +38,12 @@ Prerequisites
   - Windows does not have this out of the box but many popular apps (Skype, iTunes and Adobe Photoshop) install one. You can also install [Bonjour Print Services for Windows](http://support.apple.com/kb/DL999) to make the local domain names work.
 
 
-Developers
-----------
-
-Run LasaurApp directly on your computer. For details see: [LasaurApp Dev Setup](dev_setup)
-
-
-Connecting via USB
-------------------
+#### Connecting via USB
 
 The Driveboard's Beaglebone can emulate a network adaper via USB. Simply plug in the BBB into your laptop with a mini-USB cable and follow the [Adafruit BBB ssh over USB guide](https://learn.adafruit.com/ssh-to-beaglebone-black-over-usb/overview). The zero-conf domain should work out of the box on OSX and Linux (for windows see notes above). If not you can discover all the local devices with `sudo arp-scan -l`.
+
+
+Installation on Dedicated Computer
+----------------------------------
+
+You can install DriveboardApp on pretty much any computer and then control the Lasersaur from your laptop's browser over the network. This dedicated computer can be RaspberryPi, Beaglebone, Fanless Windows mincomputer, etc.
