@@ -24,6 +24,7 @@ This manual is the main resource for both **building and maintaining** a Lasersa
   * [Accessories](accessories)
 * Operation
   * [Material Cutting Settings](materials)
+  * [Vector and Raster Modes](modes)
   * [Maintenance Guide](operation)
   * [LaserTags](lasertags)
   * [Inkscape Template](inkscape)

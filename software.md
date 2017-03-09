@@ -2,7 +2,7 @@
 Lasersaur Software
 ==================
 
-[Home](Home) | [Current Release](https://github.com/nortd/driveboardapp/releases) | [Github](https://github.com/nortd/driveboardapp) 
+[Home](Home) | [Current Release](https://github.com/nortd/driveboardapp/releases) | [Github](https://github.com/nortd/driveboardapp)
 
 Lasersaur's software stack is called [DriveboardApp](https://github.com/nortd/driveboardapp). It comprises 3 parts: *backend*, *frontend*, *firmware*. This allows for a variety of different setups but typically you just launch it on your computer and control the Lasersaur with its graphical user interface.
 
@@ -12,7 +12,7 @@ Lasersaur's software stack is called [DriveboardApp](https://github.com/nortd/dr
 | [DriveboardApp for OSX v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/DriveboardApp.dmg) |
 | [DriveboardApp for Windows v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp.exe) |
 
-If you have Python installed on your system you can also launch the app directly from the source files. In this case we recommend checking out the [DriveboardApp Github Repository](https://github.com/nortd/driveboardapp) as this allows easy updating.
+If you have Python installed on your system you can also launch the app directly from the source files. In this case we recommend checking out the [DriveboardApp Github Repository](https://github.com/nortd/driveboardapp) as this allows for easy updating.
 
 ### Note on Firmware
 Whenever switching versions make sure to firmware-flash the controller. This can be done in one click from the UI.
@@ -21,7 +21,7 @@ Whenever switching versions make sure to firmware-flash the controller. This can
 Installation Beaglebone Black
 -----------------------------
 
-If you are running a Driveboard v14.03 (and earlier) then DriveboardApp is meant to be installed on the Beaglebone Black and accessed with a browser via [http://lasersaur.local](http://lasersaur.local). This requires the Lasersaur being connected to the same local network.
+If you are running a Driveboard v14.03 (or earlier) then DriveboardApp is meant to be installed on the Beaglebone Black and accessed with a browser via [http://lasersaur.local](http://lasersaur.local). This requires the Lasersaur being connected to the same local network.
 
 - [Setup Linux on BeagleBone Black (BBB)](bbb_setup)
 - [Setup LasaurApp on BBB](lasaurapp_setup)
