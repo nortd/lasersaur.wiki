@@ -4,6 +4,8 @@ Lasersaur Software
 
 [Home](Home) | [Current Release](https://github.com/nortd/driveboardapp/releases) | [Github](https://github.com/nortd/driveboardapp)
 
+![software view](img/software-heliflies.jpg)
+
 Lasersaur's software stack is called [DriveboardApp](https://github.com/nortd/driveboardapp). It comprises 3 parts: *backend*, *frontend*, *firmware*. This allows for a variety of different setups but typically you just launch it on your computer and control the Lasersaur with its graphical user interface.
 
 | DriveboardApp Binaries |
@@ -11,8 +13,6 @@ Lasersaur's software stack is called [DriveboardApp](https://github.com/nortd/dr
 | [DriveboardApp for Linux v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp) |
 | [DriveboardApp for OSX v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/DriveboardApp.dmg) |
 | [DriveboardApp for Windows v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp.exe) |
-
-![software view](img/software-heliflies.jpg)
 
 If you have Python installed on your system you can also launch the app directly from the source files. In this case we recommend checking out the [DriveboardApp Github Repository](https://github.com/nortd/driveboardapp) as this allows for easy updating.
 
