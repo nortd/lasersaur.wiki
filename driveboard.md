@@ -4,8 +4,7 @@ Driveboard Element
 [Home](Home) | Driveboard | [Wiring Guide](wiring) | [Buy](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25)
 
 
-![top](img/driveboard_element_top.jpg)
-![top](img/driveboard_element_persp1.jpg)![top](img/driveboard_element_persp2.jpg)
+![top](img/driveboard_element_top.jpg)![top](img/driveboard_element_persp1.jpg)![top](img/driveboard_element_persp2.jpg)
 
 DriveBoard Element is the main electronics board of the Lasersaur. It's a highly capable yet simple device for precise and robust control of the Lasersaur. It is automatically recognized by [DriveboardApp](software) on all major platforms and interfaces via USB. Since DriveboardApp also runs on Arm it can easily be network-enabled with a RaspberryPi, Beaglebone, or similar.
 
@@ -29,7 +28,7 @@ Driveboard Element is the successor of the [Driveboard v14.03](driveboard_1403) 
 Ports
 -----
 
-The board has 1x USB type-B, 3x barrel 2.1mm, 15x RJ45, 3x 12-pin headers.
+The board has 1x USB type-B, 3x barrel 5.5/2.1mm, 15x RJ45, 3x 12-pin headers.
 
 ![DriveboardUSB Ports](img/DriveboardElement_ports.png)
 
@@ -46,14 +45,14 @@ The default configuration requires the board to be powered by one external PSU f
 
 Alternative power setups require certain jumper default traces to be cut. This allows for a different voltage between steppers and valves. And also allows for an external 5V PSU instead of using the 5Vs from the laser PSU.
 
-- Stepper power - 24V - barrel 2.1mm, 3A (or 75% of summed stepper motor setting)
-- Sensor power - 5V - barrel 2.1mm, 100mA (optional, do not connect without cutting trace)
-- Valve power - barrel 2.1mm, 100mA (optional, do not connect without cutting trace)
+- Stepper power - 24V - barrel 5.5/2.1mm, 3A (or 75% of summed stepper motor setting)
+- Sensor power - 5V - barrel 5.5/2.1mm, 100mA (optional, do not connect without cutting trace)
+- Valve power - barrel 5.5/2.1mm, 100mA (optional, do not connect without cutting trace)
 
 
 ### Stepper Drivers
 
-The board comes with three M542H stepper drivers (z-axis ready). These are usually preconfigured for the stepper motors used in the Lasersaur. Since stepper motors have been changing quite a bit make sure to double-check the correct current setting via the dip switches.
+The board comes with three M542H stepper drivers (z-axis ready). These are usually preconfigured for the stepper motors used in the Lasersaur. Since stepper motors have been changing quite a bit make sure to double-check the correct current setting (dip switches between terminals).
 
 - DRIVER_X, 12-pin header (top)
 - DRIVER_Y, 12-pin header (middle)
