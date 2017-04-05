@@ -4,11 +4,13 @@ Driveboard Element
 [Home](Home) | Driveboard | [Wiring Guide](wiring) | [Buy](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25)
 
 
-![top](img/driveboard_element_top.jpg)![top](img/driveboard_element_persp1.jpg)![top](img/driveboard_element_persp2.jpg)
+![top](img/driveboard_element_top.jpg)
 
 DriveBoard Element is the main electronics board of the Lasersaur. It's a highly capable yet simple device for precise and robust control of the Lasersaur. It is automatically recognized by [DriveboardApp](software) on all major platforms and interfaces via USB. Since DriveboardApp also runs on Arm it can easily be network-enabled with a RaspberryPi, Beaglebone, or similar.
 
 Feel free to use it with other CNC machines like mills and plasma cutters.
+
+![top](img/driveboard_element_persp1.jpg)![top](img/driveboard_element_persp2.jpg)
 
 
 
