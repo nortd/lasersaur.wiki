@@ -15,7 +15,7 @@ Please use this schematic for wiring your Lasersaur (see [wiring v14.04](wiring_
 
 [svg](img/wiring-drivboard-element.svg) | [high-res bitmap](img/wiring-driveboard-element.png)
 
-<img src="img/wiring-driveboard-element.png" style="width:100%">
+<img src="img/wiring-driveboard-element-700.png" style="width:100%">
 
 
 
