@@ -1,4 +1,4 @@
-DriveBoard v14.03 (and earlier)
+Driveboard v14.03 (and earlier)
 ===============================
 
 [Home](Home) | Driveboard | [Wiring Guide](wiring_v1403)
@@ -7,7 +7,7 @@ DriveBoard v14.03 (and earlier)
 
 **NOTE**: We have detailed instructions and schematics on the [Wiring Guide](wiring_v1403) page.
 
-The DriveBoard is the main electronics board of the Lasersaur (successor of [LasaurShield](LasaurShield)). It interfaces all the electronics components and runs the [Lasersaur software](software). This makes the Lasersaur fully controllable from any modern web browser over the local network (ethernet, wifi). The software is modular (firmware, backend, frontend) and allows for simple hacking and modding. The board is z-axis ready but is typically only operated with the x- and y-axis stepper drivers and motors.
+The Driveboard is the main electronics board of the Lasersaur (successor of [LasaurShield](LasaurShield)). It interfaces all the electronics components and runs the [Lasersaur software](software). This makes the Lasersaur fully controllable from any modern web browser over the local network (ethernet, wifi). The software is modular (firmware, backend, frontend) and allows for simple hacking and modding. The board is z-axis ready but is typically only operated with the x- and y-axis stepper drivers and motors.
 
 Features
 --------
@@ -31,7 +31,7 @@ Features
 
 Required Parts
 ---------------
-The following parts are required to get the DriveBoard working. All of these items are in the Lasersaur BOM:
+The following parts are required to get the Driveboard working. All of these items are in the Lasersaur BOM:
 
 - Two GeckoDrive G201X stepper drivers
   - GeckoDrive G203V are also fully compatible.
@@ -59,13 +59,13 @@ The following parts are required to get the DriveBoard working. All of these ite
 
 Power Wiring
 -------------
-The power wiring involves AC input, 24V PSU, 5V PSU, laser PSU, and frame. This is all about the screw terminals on the left side of the DriveBoard. The recommended wire gauge is 18AWG (standard power cord gauge). All three PSUs are powered through the board.
+The power wiring involves AC input, 24V PSU, 5V PSU, laser PSU, and frame. This is all about the screw terminals on the left side of the Driveboard. The recommended wire gauge is 18AWG (standard power cord gauge). All three PSUs are powered through the board.
 
 1. AC input connects to `AC_in_1`, `AC_in_2`, and `GND_in`
 2. The laser PSU connects to `AC_laser_psu_1`, `AC_laser_psu_2`, and `GND_laser_psu`
 3. The 24V PSU connects to `AC_24V_psu_1`, `AC_24V_psu_2`, and `GND_24V_psu`. The 24V output connects to `DC_in_24V+`, and `DC_in_24V-`.
 4. The 5V PSU connects to `AC_5V_psu_1`, `AC_5V_psu_2`, and `GND_5V_psu`. The 5V output connects to `DC_in_5V+`, and `DC_in_5V-`.
-5. The Lasersaur frame connects to `GND_frame`. Be aware that the aluminum extrusions have a non-conductive coating. Either sand or connect to an angle bracket. Alternatively if the laser PSU casing has connectivity to the frame (sanding may be required), the DriveBoard will be grounded too.
+5. The Lasersaur frame connects to `GND_frame`. Be aware that the aluminum extrusions have a non-conductive coating. Either sand or connect to an angle bracket. Alternatively if the laser PSU casing has connectivity to the frame (sanding may be required), the Driveboard will be grounded too.
 
 The screw terminals labeled `air_assist+`, `air_assist-`, `aux1_assist+`, `aux1_assist-` are optional and redundant to the `assists` jack. Typically the assists are wired with a Cat5 patch cable.
 
@@ -140,7 +140,7 @@ Most of the sensor and control wiring is done with shielded [Cat5 patch cables](
 
 Current Set Resistors
 ---------------------
-The DriveBoard (assembled version) comes with current set resistors that match the stepper motors of the current BOM. If you are upgrading an older build or using alternative stepper motors for some other reasons make sure to adapt these resistors. The resistors are located right to the stepper drivers. Their value is calculated as follows, "I" being the current rating of the motor in Ampere:
+The Driveboard (assembled version) comes with current set resistors that match the stepper motors of the current BOM. If you are upgrading an older build or using alternative stepper motors for some other reasons make sure to adapt these resistors. The resistors are located right to the stepper drivers. Their value is calculated as follows, "I" being the current rating of the motor in Ampere:
 
 - `R (kOhm) = 47*I/(7-I)`
 
@@ -158,7 +158,7 @@ Safety Systems
 
 During operation the Lasersaur hardware (hard-logic safety) and firmware monitor various sensor events and make sure safe operation is maintained.
 
-- hardware safety functions (DriveBoard logic):
+- hardware safety functions (Driveboard logic):
   - the laser is disabled via the "laser:dis" pin when any of the following happens
     - any limit interlock is open
     - chiller interlock is open
@@ -174,7 +174,7 @@ During operation the Lasersaur hardware (hard-logic safety) and firmware monitor
    - Laser PSU AC line (via SSR)
    - 24V PSU AC line (via SSR)
 
-#### DriveBoard Safety Logic in Detail
+#### Driveboard Safety Logic in Detail
 
 ![driveboard logic](https://farm3.staticflickr.com/2950/15308168197_d60ccdbb5e_z.jpg)
 
@@ -184,9 +184,9 @@ Various Mods (optionally)
 
 ### Using an Arduino instead of a BeagleBone
 
-Usually the BeagleBone runs LasaurApp and sends G-code to the DriveBoard's Atmega chip. If no BeagleBone is available you can also run LasaurApp on your computer. An Arduino's USB-to-Serial converter can then be used for connectivity (in fact pretty much any USB-to-serial converter can be used).
+Usually the BeagleBone runs LasaurApp and sends G-code to the Driveboard's Atmega chip. If no BeagleBone is available you can also run LasaurApp on your computer. An Arduino's USB-to-Serial converter can then be used for connectivity (in fact pretty much any USB-to-serial converter can be used).
 
-For this to work you need to remove the Atmega chip from the Arduino and connect three pins to the DriveBoard: TX, RX, and GND. You can find these pins on the DriveBoard's "serial" header (v13.03 and newer). Connect as such: Arduino:TX -> DriveBoard:RX, Arduino:RX -> DriveBoard:TX, Arduino:GND -> DriveBoard:GND. (If you want to power through the Arduino, also connect 5V pins)
+For this to work you need to remove the Atmega chip from the Arduino and connect three pins to the Driveoard: TX, RX, and GND. You can find these pins on the Driveboard's "serial" header (v13.03 and newer). Connect as such: Arduino:TX -> Driveboard:RX, Arduino:RX -> Driveboard:TX, Arduino:GND -> Driveboard:GND. (If you want to power through the Arduino, also connect 5V pins)
 
 Then start LasaurApp on your computer by running `python backend/app.py`. The browser-based GUI should then open automatically.
 
@@ -203,4 +203,4 @@ Troubleshooting
 - Motion commands move the gantry but no lasing.
   - Make sure the chiller interlock and door interlocks are closed.
 - Cutting jobs get randomly interrupted and continue with somewhat erradic movement.
-  - This can be caused by electrical interference with the DriveBoard. Specifically a laser tube cable that is wired in close proximity can cause this. Also make sure all the DriveBoard's patch cables are shielded (SFTP).
+  - This can be caused by electrical interference with the Driveboard. Specifically a laser tube cable that is wired in close proximity can cause this. Also make sure all the Driveboard's patch cables are shielded (SFTP).

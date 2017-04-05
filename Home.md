@@ -9,7 +9,7 @@ This manual is the main resource for both **building and maintaining** a Lasersa
   * [System Overview](overview)
   * [Bill of Materials](bom)
   * [CAD Model Files](model)
-  * [DriveBoard Electronics](driveboard)
+  * [Driveboard Element](driveboard)
   * [Software Components](software)
   * [Revisions and Roadmap](revisions)
   * [Licensing Information](license)

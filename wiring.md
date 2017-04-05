@@ -1,9 +1,9 @@
 Lasersaur Wiring Guide
 ======================
 
-[Home](Home) | [DriveBoard](driveboard) | Wiring Guide
+[Home](Home) | [Driveboard](driveboard) | Wiring Guide
 
-The electronics subsystem consists of the [DriveBoard Element](driveboard) and its sensing and control peripherials: **laser** system, **gantry** steppers, **limit** switches, **door** switches, **chiller**, **valve** control.
+The electronics subsystem consists of the [Driveboard Element](driveboard) and its sensing and control peripherials: **laser** system, **gantry** steppers, **limit** switches, **door** switches, **chiller**, **valve** control.
 
 **WARNING**: The laser PSU supplies the laser tube with roughtly 25kV. This poses a **lethal risk**. Take special care when dealing with the red power cable (rear side of the laser tube) and make sure **proper insulation** is in place before flipping on the switch. Also be informed that the capacitors inside the PSU may possibly stay charged after disconnecting from grid power.
 
