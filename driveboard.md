@@ -1,204 +1,152 @@
-DriveBoard
-==========
+Driveboard Element
+==================
 
-[Home](Home) | Driveboard | [Wiring Guide](wiring)
-
-**NOTE**: We have detailed instructions and schematics on the [Wiring Guide](wiring) page.
-
-The DriveBoard is the main electronics board of the Lasersaur (successor of [LasaurShield](LasaurShield)). It interfaces all the electronics components and runs the [Lasersaur software](software). This makes the Lasersaur fully controllable from any modern web browser over the local network (ethernet, wifi). The software is modular (firmware, backend, frontend) and allows for simple hacking and modding. The board is z-axis ready but is typically only operated with the x- and y-axis stepper drivers and motors.
-
-Features
---------
-- three stepper drivers (x,y,z)
-- two limit sensors per axis
-- two door sensors (one redundant)
-- one chiller sensor
-- emergency interlock (e-stop) via solid state relay
-- e-stop doubles as system on/off
-- two 24V, 1A, opto-isolated outputs (e-valve, solenoid actuators)
-- all sensor and control wiring with shielded Cat5 patch cables
-- hard-logic laser safety system (laser is switched off reliably by the following events: door open, chiller failure, limits hit)
-- zero software install solution, full control with any modern browser (embedded web app)
-- build for easy hacking and modding in mind (minimal real-time firmware, powerful Linux-based UI programing, future expandability like camera, wifi, etc ...)
+[Home](Home) | Driveboard | [Wiring Guide](wiring) | [Buy](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25)
 
 
-![driveboard assembled](http://farm9.staticflickr.com/8072/8271614212_43813ff101_z.jpg)
+![top](img/driveboard_element_top.jpg)
+![top](img/driveboard_element_persp1.jpg)![top](img/driveboard_element_persp2.jpg)
 
-![driveboard](http://farm6.staticflickr.com/5473/9455690694_955cb9333e_z.jpg)
+DriveBoard Element is the main electronics board of the Lasersaur. It's a highly capable yet simple device for precise and robust control of the Lasersaur. It is automatically recognized by [DriveboardApp](software) on all major platforms and interfaces via USB. Since DriveboardApp also runs on Arm it can easily be network-enabled with a RaspberryPi, Beaglebone, or similar.
 
-
-Required Parts
----------------
-The following parts are required to get the DriveBoard working. All of these items are in the Lasersaur BOM:
-
-- Two GeckoDrive G201X stepper drivers
-  - GeckoDrive G203V are also fully compatible.
-- A BeagleBone Black (BBB)
-  - loaded with LasaurApp
-  - Experimental headers for the RaspberryPi are also provided.
-- Two PSUs
-  - 24V, 3A
-  - 5V, 3A
-- Standard shielded Cat5 Patch cables for wiring (SFTP, 26-24AWG, TIA/EIA-568-A or B)
-  - 4x 1m (1x limit, 1x laser, 1x e-stop, 1x e-valve)
-  - 5x 2m (2x limit, 1x door, 2x stepper)
-  - 3x 3m (1x limit, 1x door, 1x chiller)
-- Power chords with C-14 plug (same cable what most desktop computers use)
-  - 1x main power
-  - 2x internal wiring (cut as necessary)
-  - both interlocks can also be connected with a jumper
-- E-Stop
-- (optionally) E-Valve
-- (optionally) acrylic mount/cover sheets
-
-![driveboard case](http://farm9.staticflickr.com/8349/8270542701_dfae76ef4f_z.jpg)
+Feel free to use it with other CNC machines like mills and plasma cutters.
 
 
 
-Power Wiring
--------------
-The power wiring involves AC input, 24V PSU, 5V PSU, laser PSU, and frame. This is all about the screw terminals on the left side of the DriveBoard. The recommended wire gauge is 18AWG (standard power cord gauge). All three PSUs are powered through the board.
+#### Changes from Driveboard v14.03
 
-1. AC input connects to `AC_in_1`, `AC_in_2`, and `GND_in`
-2. The laser PSU connects to `AC_laser_psu_1`, `AC_laser_psu_2`, and `GND_laser_psu`
-3. The 24V PSU connects to `AC_24V_psu_1`, `AC_24V_psu_2`, and `GND_24V_psu`. The 24V output connects to `DC_in_24V+`, and `DC_in_24V-`.
-4. The 5V PSU connects to `AC_5V_psu_1`, `AC_5V_psu_2`, and `GND_5V_psu`. The 5V output connects to `DC_in_5V+`, and `DC_in_5V-`.
-5. The Lasersaur frame connects to `GND_frame`. Be aware that the aluminum extrusions have a non-conductive coating. Either sand or connect to an angle bracket. Alternatively if the laser PSU casing has connectivity to the frame (sanding may be required), the DriveBoard will be grounded too.
+Driveboard Element is the successor of the [Driveboard v14.03](driveboard_1403)  and earlier boards. It replaces the Driveboard, the LasaurBBB, and the GeckoDrive G201X stepper drivers. Typically it also does not need an external 5V PSU (but can).
 
-The screw terminals labeled `air_assist+`, `air_assist-`, `aux1_assist+`, `aux1_assist-` are optional and redundant to the `assists` jack. Typically the assists are wired with a Cat5 patch cable.
-
-
-Sensor and Control Wiring
--------------------------
-Most of the sensor and control wiring is done with shielded [Cat5 patch cables](http://en.wikipedia.org/wiki/Category_5_cable) (ethernet cables). This has the advantage of not having to assemble plugs while still being affordable and highly available. The following  shorthands are the colors of the patch cable leads: `wgr,wor,gr,or,bl,br,wbr,wbl`
-
-- x1 limit (left)
-  - cable length: 3m
-  - wgr,wor  -> either side of the sensor (=vcc 1,3)
-  - gr,or    -> either side of the sensor (=sig 2,6)
-  - (wbr,br must not connect to wbl,bl) (=gnd 7,8 =sig 4,5)
-- x2 limit (right)
-  - cable length: 2m
-  - (connect same as x1)
-- stepper_x (Nanotec)
-  - cable length: 2m
-  - wgr, wor  ->  orange (=A 1,3)
-  - gr,or     ->  brown  (=A' 2,6)
-  - bl,br     ->  red    (=B 4,8)
-  - wbr,wbl   ->  yellow (=B' 7,5)
-- y1 limit (rear)
-  - cable length: 1m
-  - (connect same as x1)
-- y2 limit (front)
-  - cable length: 2m
-  - (connect same as x1)
-- stepper_y (Nanotec)
-  - cable length: 2m
-  - wgr, wor  ->  green (=A 1,3)
-  - gr,or     ->  black (=A' 2,6)
-  - bl,br     ->  red   (=B 4,8)
-  - wbr,wbl   ->  blue  (=B' 7,5)
-  - red-white -> blue-white
-  - black-white -> green-white
-- door1
-  - cable length: 3m
-  - wgr,wor  -> either side of the sensor (=vcc 1,3)
-  - gr,or    -> either side of the sensor (=sig 2,6)
-  - (wbr,br must not connect to wbl,bl) (=gnd 7,8 =sig 4,5)
-- door2
-  - cable length: 2m
-  - (connect same as door1)
-- laser
-  - cable length: 1m
-  - gr,or   -> P or WP         (=dis 2,6)
-  - bl      -> H or TH         (=pwm 4)
-  - wbr,br  -> G or GND        (=gnd 7,8)
-  - wgr,wor -> not used (=vcc 1,3)
-  - wbl     -> not used (=aux2 5)
-  - Also on the laser PSU connector: 5V(pin1) -> IN(pin6)
-  - See [Laser Adjustment](laser_adjustments) page for output calibration.
-- chiller
-  - cable length: 3m
-  - wgr,wor -> H3 (=vcc 1,3)
-  - gr,or -> H1 (=sig 2,6)
-  - (wbr,br must not connect to wbl,bl) (=gnd 7,8 =sig 4,5)
-- e-stop interlock
-  - cable length: 1m
-  - wgr, wor -> e-stop_1 (=1,3)
-  - gr,or -> e-stop_2 (=2,6)
-- e-valve
-  - cable length: 1m
-  - wgr,wor -> air_assist+ (=1,3)
-  - gr,or -> gnd (=2,6)
-  - bl,br -> gnd (=4,8)
-  - wbr,wbl -> aux1_assist+ (=7,5)
-- z1, z2, stepper_z (optional)
-  - (analogous to x- and -y-axis)
+- Designed to be mass-produceable and therefore [available preassembled](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25).
+- Simpler yet more powerful by moving some complexities into the DriveboardApp.
+- Support for both direct (USB) and network-enabled operation. Pretty much plug-and-play with prepackaged DriveboardApp binaries.
+- Enhanced shielding and opto-isolation for additional resistance to electrical interference. Aluminum enclosure and wire shields are now tied to the frame ground of the Lasersaur. All control and sensor wiring are opto-isolated.
+- The valve supply voltage can now be different from the stepper voltage. This makes it possible to run the steppers with 48V and the valves with 12V, for example (requires cutting a trace).
+- Prevents excessive beeping on new RECI laser PSUs.
+- No pig tails required on Z1 and Z2 limit imputs when 3rd axis not in use.
 
 
-Current Set Resistors
----------------------
-The DriveBoard (assembled version) comes with current set resistors that match the stepper motors of the current BOM. If you are upgrading an older build or using alternative stepper motors for some other reasons make sure to adapt these resistors. The resistors are located right to the stepper drivers. Their value is calculated as follows, "I" being the current rating of the motor in Ampere:
+Ports
+-----
 
-- `R (kOhm) = 47*I/(7-I)`
+The board has 1x USB type-B, 3x barrel 2.1mm, 15x RJ45, 3x 12-pin headers.
 
-Alternatively you can also remove these resistors and use the dip switches of the stepper driver to set the current. See the driver's manual on how to do this.
+![DriveboardUSB Ports](img/DriveboardElement_ports.png)
 
+### USB
 
-Software Installation
----------------------
+Port for connecting to the computer running DriveboardApp.
 
-See [Lasersaur Software](software).
-
-
-Safety Systems
---------------
-
-During operation the Lasersaur hardware (hard-logic safety) and firmware monitor various sensor events and make sure safe operation is maintained.
-
-- hardware safety functions (DriveBoard logic):
-  - the laser is disabled via the "laser:dis" pin when any of the following happens
-    - any limit interlock is open
-    - chiller interlock is open
-    - any door interlock is open
-- firmware safety functions:
-  - the controller is put into "stop mode" when any of the following happens:
-    - any of the limit interlocks opens
-    - serial data contains a '!' character
-  - the controller resumes from "stop mode" when serial data contains a '~' character. LasaurApp sends this character when pressing 'Cancel' or  'Homing Cycle'.
-- e-stop
- - when open the following subsystems are turned off:
-   - 5V board power
-   - Laser PSU AC line (via SSR)
-   - 24V PSU AC line (via SSR)
-
-#### DriveBoard Safety Logic in Detail
-
-![driveboard logic](https://farm3.staticflickr.com/2950/15308168197_d60ccdbb5e_z.jpg)
+- USB, type-B
 
 
-Various Mods (optionally)
--------------------------
+### Power
 
-### Using an Arduino instead of a BeagleBone
+The default configuration requires the board to be powered by one external PSU for the stepper drivers. In addition the board draws 5V from the USB line, and 5V from the laser PSU. Former is for the MCU and core logic, and latter for the opto-isolated wiring.
 
-Usually the BeagleBone runs LasaurApp and sends G-code to the DriveBoard's Atmega chip. If no BeagleBone is available you can also run LasaurApp on your computer. An Arduino's USB-to-Serial converter can then be used for connectivity (in fact pretty much any USB-to-serial converter can be used).
+Alternative power setups require certain jumper default traces to be cut. This allows for a different voltage between steppers and valves. And also allows for an external 5V PSU instead of using the 5Vs from the laser PSU.
 
-For this to work you need to remove the Atmega chip from the Arduino and connect three pins to the DriveBoard: TX, RX, and GND. You can find these pins on the DriveBoard's "serial" header (v13.03 and newer). Connect as such: Arduino:TX -> DriveBoard:RX, Arduino:RX -> DriveBoard:TX, Arduino:GND -> DriveBoard:GND. (If you want to power through the Arduino, also connect 5V pins)
+- Stepper power - 24V - barrel 2.1mm, 3A (or 75% of summed stepper motor setting)
+- Sensor power - 5V - barrel 2.1mm, 100mA (optional, do not connect without cutting trace)
+- Valve power - barrel 2.1mm, 100mA (optional, do not connect without cutting trace)
 
-Then start LasaurApp on your computer by running `python backend/app.py`. The browser-based GUI should then open automatically.
+
+### Stepper Drivers
+
+The board comes with three M542H stepper drivers (z-axis ready). These are usually preconfigured for the stepper motors used in the Lasersaur. Since stepper motors have been changing quite a bit make sure to double-check the correct current setting via the dip switches.
+
+- DRIVER_X, 12-pin header (top)
+- DRIVER_Y, 12-pin header (middle)
+- DRIVER_Z, 12-pin header (bottom)
 
 
-Troubleshooting
-----------------
+### Interlocks
 
-- BeagleBone/BBB does not boot up (no blinking blue LEDs)
-  - Make sure the BBB is aligned with the Driveboard pins correctly. It must align on the left. Read the notes on the Driveboard.
-  - Make sure the Driveboard power is 5V (+/- 0.2V). Higher deviations may prevent the BBB from booting up. If necessary adjust the voltage on the PSU via the trimpot ("VR1").
-- Homing works but any other motion commands do not move the gantry.
-  - One of the limit interlocks is not closed. (1) Make sure the z1, z2 pigtail connectors are plugged in. (2) No limit error shows up in the LasaurApp log. If yes, check all the limit switches. They must be closed.
-  - Take note of the fact that limit sensors and door sensors are not the same part. Make sure not to have swapped them.
-- Motion commands move the gantry but no lasing.
-  - Make sure the chiller interlock and door interlocks are closed.
-- Cutting jobs get randomly interrupted and continue with somewhat erradic movement.
-  - This can be caused by electrical interference with the DriveBoard. Specifically a laser tube cable that is wired in close proximity can cause this. Also make sure all the DriveBoard's patch cables are shielded (SFTP).
+These are the imputs for the limit, door, and chiller switches. Switches are expected to be normally closed (NC). When triggered they should disconnect the loop. The point of the RJ45 jacks is to use ethernet patch cables for external wiring: Flexible Cat5 or Cat6 shielded (FTP, STP, or SFTP) patch cables with 26 AWG. Polarity does not matter.
+
+- CHILLER - RJ45
+- DOOR1 - RJ45
+- DOOR2 - RJ45
+- X1 - RJ45
+- X2 - RJ45
+- Y1 - RJ45
+- Y2 - RJ45
+- Z1 - RJ45
+- Z2 - RJ45
+
+![cat5 wiring](img/cat5-wiring-inter.png)
+
+| pin# | color | interlock  |
+| :----: | :----: | :----:|
+| pin-1 | orange-white | pin-1 |
+| pin-2 | orange | pin-2 |
+| pin-3 | green-white | pin-1 |
+| pin-4 | blue | - |
+| pin-5 | blue-white | - |
+| pin-6 | green | pin-2 |
+| pin-7 | brown-white | - |
+| pin-8 | brown | - |
+
+**Chiller Note:**  Pin-1 and pin-2 are usually designated as H1 and H3 (polarity is irelevant).
+
+### Laser Control
+
+The control wire connects to the control port of the laser PSU. The typical pins are `| 5V | TH | TL | WP | GND | IN |` and all but TH need to connected as follows. **NOTE:** This is different from previous boards!!!
+
+ - LASER, RJ45
+
+![cat5 wiring](img/cat5-wiring-laser.png)
+
+| pin# | color | laser PSU  |
+| :----: | :----: | :----:|
+| pin-1 | orange-white | 5V |
+| pin-2 | orange | WP |
+| pin-3 | green-white | 5V |
+| pin-4 | blue | TL |
+| pin-5 | blue-white | IN |
+| pin-6 | green | WP |
+| pin-7 | brown-white | GND |
+| pin-8 | brown | GND |
+
+
+### Stepper Motors
+
+Stepper motors are all driven by energizing two sets of coils. A and A' is one set and B and B' is the other set. This board assumes 2x 26 AWG for wiring and results in a maximum supported nominal current of about 3.5A. Make sure to configure the stepper drivers to match the motors.
+
+- X, RJ45
+- Y, RJ45
+- Z, RJ45
+
+![cat5 wiring](img/cat5-wiring-stepper.png)
+
+| pin# | color | motor  |
+| :----: | :----: | :----:|
+| pin-1 | orange-white | A |
+| pin-2 | orange | A' |
+| pin-3 | green-white | A |
+| pin-4 | blue | B |
+| pin-5 | blue-white | B' |
+| pin-6 | green | A' |
+| pin-7 | brown-white | B' |
+| pin-8 | brown | B |
+
+
+### Valve Control
+
+Electronically speaking the e-valves are solenoids. Polarity does not matter. While Lasersaur typically uses these to switch compressed air and gas assist either of them can also be used to switch various other peripherials up to 48V and 1A.
+
+- AIR, RJ45
+- AUX, RJ45
+
+![cat5 wiring](img/cat5-wiring-air.png)
+
+| pin# | color | valve  |
+| :----: | :----: | :----:|
+| pin-1 | orange-white | pin-1 |
+| pin-2 | orange | pin-2 |
+| pin-3 | green-white | pin-1 |
+| pin-4 | blue | - |
+| pin-5 | blue-white | - |
+| pin-6 | green | pin-2 |
+| pin-7 | brown-white | - |
+| pin-8 | brown | - |
