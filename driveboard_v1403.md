@@ -3,7 +3,7 @@ Driveboard v14.03 (and earlier)
 
 [Home](Home) | Driveboard | [Wiring Guide](wiring_v1403)
 
-**NOTE:** For the latest Driveboard see: [Driveboard Element](drivebaord)
+**NOTE:** For the latest Driveboard see: [Driveboard Element](driveboard)
 
 **NOTE**: We have detailed instructions and schematics on the [Wiring Guide](wiring_v1403) page.
 

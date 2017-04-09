@@ -16,7 +16,7 @@ Feel free to use it with other CNC machines like mills and plasma cutters.
 
 #### Changes from Driveboard v14.03
 
-Driveboard Element is the successor of the [Driveboard v14.03](driveboard_1403)  and earlier boards. It replaces the Driveboard, the LasaurBBB, and the GeckoDrive G201X stepper drivers. Typically it also does not need an external 5V PSU (but can).
+Driveboard Element is the successor of the [Driveboard v14.03](driveboard_v1403)  and earlier boards. It replaces the Driveboard, the LasaurBBB, and the GeckoDrive G201X stepper drivers. Typically it also does not need an external 5V PSU (but can).
 
 - Designed to be mass-produceable and therefore [available preassembled](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25).
 - Simpler yet more powerful by moving some complexities into the DriveboardApp.
