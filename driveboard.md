@@ -6,7 +6,7 @@ Driveboard Element
 
 ![top](img/driveboard_element_top.jpg)
 
-DriveBoard Element is the main electronics board of the Lasersaur. It's a highly capable yet simple device for precise and robust control of the Lasersaur. It is automatically recognized by [DriveboardApp](software) on all major platforms and interfaces via USB. Since DriveboardApp also runs on Arm it can easily be network-enabled with a RaspberryPi, Beaglebone, or similar.
+Driveboard Element is the main electronics board for the Lasersaur. It's a highly capable yet simple device for precise and robust control of the Lasersaur. It is automatically recognized by [DriveboardApp](software) on all major platforms and interfaces via USB. Since DriveboardApp also runs on ARM it can easily be network-enabled with a RaspberryPi, Beaglebone, or similar.
 
 Feel free to use it with other CNC machines like mills and plasma cutters.
 
@@ -24,7 +24,7 @@ Driveboard Element is the successor of the [Driveboard v14.03](driveboard_v1403)
 - Enhanced shielding and opto-isolation for additional resistance to electrical interference. Aluminum enclosure and wire shields are now tied to the frame ground of the Lasersaur. All control and sensor wiring are opto-isolated.
 - The valve supply voltage can now be different from the stepper voltage. This makes it possible to run the steppers with 48V and the valves with 12V, for example (requires cutting a trace).
 - Prevents excessive beeping on new RECI laser PSUs.
-- No pig tails required on Z1 and Z2 limit imputs when 3rd axis not in use.
+- No pig tails required on Z1 and Z2 limit inputs when 3rd axis not in use.
 
 
 Ports
