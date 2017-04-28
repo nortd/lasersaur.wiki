@@ -10,9 +10,9 @@ Lasersaur's software stack is called [DriveboardApp](https://github.com/nortd/dr
 
 | DriveboardApp Binaries |
 | --- |
-| [DriveboardApp for Linux v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp) |
-| [DriveboardApp for OSX v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/DriveboardApp.dmg) |
-| [DriveboardApp for Windows v17.03](https://github.com/nortd/driveboardapp/releases/download/v17.02-beta/driveboardapp.exe) |
+| [DriveboardApp for Linux v17.04](https://github.com/nortd/driveboardapp/releases/download/v17.04-beta/driveboardapp) |
+| [DriveboardApp for OSX v17.04](https://github.com/nortd/driveboardapp/releases/download/v17.04-beta/DriveboardApp.dmg) |
+| [DriveboardApp for Windows v17.04](https://github.com/nortd/driveboardapp/releases/download/v17.04-beta/driveboardapp.exe) |
 
 If you have Python installed on your system you can also launch the app directly from the source files. In this case we recommend checking out the [DriveboardApp Github Repository](https://github.com/nortd/driveboardapp) as this allows for easy updating.
 
