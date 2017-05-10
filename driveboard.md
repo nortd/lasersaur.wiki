@@ -151,3 +151,10 @@ Electronically speaking the e-valves are solenoids. Polarity does not matter. Wh
 | pin-6 | green | pin-2 |
 | pin-7 | brown-white | - |
 | pin-8 | brown | - |
+
+
+Troubleshooting
+---------------
+- After launching the DriveboardApp and connecting to the board all the interlocks trigger.
+  - Firstly, the sensor wiring needs to be powered with 5V to operate (opto-isolators need it). By default the board gets this from the laser PSU. If the laser PSU is disconnected or off the sensor wiring will not work. Alternatively (e.g. for testing) you can power the 5V input of the board with an external 5V power supply.
+  - Secondly, this is normal behavior when the sensors are not wired properly/missing.
