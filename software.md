@@ -26,7 +26,8 @@ Installation Beaglebone Black
 If you are running a Driveboard v14.03 (or earlier) then DriveboardApp is meant to be installed on the Beaglebone Black and accessed with a browser via [http://lasersaur.local](http://lasersaur.local). This requires the Lasersaur being connected to the same local network.
 
 - [Setup Linux on BeagleBone Black (BBB)](bbb_setup)
-- [Setup LasaurApp on BBB](lasaurapp_setup)
+- [Setup DriveboardApp on BBB](driveboardapp_setup)
+- [Setup LasaurApp on BBB](lasaurapp_setup)(legacy)
 - [Setup LasaurApp firmware](firmware_setup)
 
 
