@@ -28,7 +28,7 @@ Still excited? This is how you go after building your own Lasersaur:
 Understand Prerequisites
 ------------------------
 
-You need some simple tools and some basic understanding of mechanical and electrical systems as well as some understanding of basic software development. We tried our best not to require any advanced tools or advanced craftsmanship to complete the build. For the most part the system is assembled by mounting and connecting parts with socket cap screws and angle brackets. The control board requires some through-hole soldering and running wires to sensors, motors, and the laser.
+You need some simple tools and some basic understanding of mechanical and electrical systems as well as some understanding of basic software development. We tried our best not to require any advanced tools or advanced craftsmanship to complete the build. For the most part the system is assembled by mounting and connecting parts with socket cap screws and angle brackets. The control board is preassembled and preconfigured. Running wires to sensors, motors, and the laser requires a bit of soldering/cable splicing.
 
 
 
