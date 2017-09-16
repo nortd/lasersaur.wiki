@@ -28,7 +28,9 @@ Misumi ships internationally. They have separate websites for most countries. If
 #### ColeTech
 ColeTech is an affordable and reliable supplier of laser tubes and accessories from China. Apart from requesting a quote by email they also have an [ebay store](http://stores.ebay.com/CNCOLETECH) . Most of the time they also offer laser + power supply packages. Make sure you specify the correct AC voltage (220V or 110V) when ordering. **CHILLER OPTION:** If you plan on operating the Lasersaur above room temperature 74F (23C) we recommend getting a more performant water chiller. ColeTech will happily quote you for the "CW-5000 chiller". **NOTE:** Laser tubes are very fragile and do arrive broken occasionally. Before signing the package check for noises of broken parts, reject, and let Coletech know if this is the case.
 
+**Alternative Supplier in Germany**: [Laser Tubes](http://www.systeme.allplast.de/CO2-Laser/2/warenkorb_kat/38/), [Laser PSUs](http://www.systeme.allplast.de/CO2-Laser-Netzteile/2/warenkorb_kat/45/), [Chillers](http://www.systeme.allplast.de/Laser-Zubehoer/2/warenkorb_kat/30/)
 
+**Alternative Supplier in USA**: [Laser Tubes](http://www.lightobject.com/Laser-Tubes-C14.aspx), [Laser PSUs](http://www.lightobject.com/Laser-Power-Supply-C15.aspx), [Chillers](http://www.lightobject.com/Water-Chillers-C66.aspx)
 
 Previous BOMs
 -------------
