@@ -81,9 +81,11 @@ Looking for older files:
 
 
 
-DriveBoard PCB
--------------------------
+DriveBoard
+----------
+The current version of Lasersaur uses the [Driveboard Element](https://github.com/nortd/lasersaur/wiki/driveboard) for control. It is based on this [github project](https://github.com/nortd/driveboard) and can be purchases preassembled.
 
+### Driveboard (classic, deprecated)
 The DriveBoard is designed in Fritzing, a cross-platform, opensource PCB design app. You are welcome to make chances to the board, add features, and generate your own job files. In the download you will also find prepared job files (gerbers) which you can send to most PCB manufacturing shops for production.
 
 <table>
