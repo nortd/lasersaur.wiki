@@ -1,7 +1,7 @@
 CAD Model Files
 =====================
 
-[Home](Home) | 
+[Home](Home) |
 
 
 Lasersaur CAD Models
@@ -28,12 +28,12 @@ Looking for older files:
 <a href="http://file.lasersaur.com/model/model-lasersaur-v14.03-rc1.3dm">Model v14.03-rc (Rhino)</a>
 <a href="http://file.lasersaur.com/model/model-lasersaur-v14.03-rc1.FCStd">Model v14.03-rc1 (FreeCAD)</a>
 <a href="http://file.lasersaur.com/model/model-lasersaur-v14.03-rc1-step.zip">Model v14.03-rc1 (STEP)</a>
-<a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b.3dm">Model v14.01b (Rhino)</a>, 
-<a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b.FCStd">Model v14.01b (FreeCAD)</a>, 
-<a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b-step.zip">Model v14.01b (STEP)</a>, 
-<a href="http://file.lasersaur.com/model/model-lasersaur-v13.04.zip">Lasersaur v13.04 CAD models</a>, 
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v1208f.zip">Lasersaur v12.08f CAD models</a>, 
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v12.08e.zip">Lasersaur v12.08e CAD models</a>, 
+<a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b.3dm">Model v14.01b (Rhino)</a>,
+<a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b.FCStd">Model v14.01b (FreeCAD)</a>,
+<a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b-step.zip">Model v14.01b (STEP)</a>,
+<a href="http://file.lasersaur.com/model/model-lasersaur-v13.04.zip">Lasersaur v13.04 CAD models</a>,
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v1208f.zip">Lasersaur v12.08f CAD models</a>,
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v12.08e.zip">Lasersaur v12.08e CAD models</a>,
 <a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v12.02.zip">Lasersaur v12.02 CAD files</a>
 
 
@@ -52,11 +52,11 @@ The following job files can be used to manufacture the MechParts. The same geome
 </tr>
 </table>
 
-Looking for older files: 
-<a href="http://file.lasersaur.com/job-files/MechParts-v14.01.dxf">MechParts v14.01b job files</a>, 
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-MechParts-v13.04.zip">MechParts v13.04 job files</a>, 
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-MechParts-v12.11b.zip">MechParts v12.11b job files</a>, 
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-lasersaur-parts-v12.08c.zip">Lasersaur v12.08c</a>, 
+Looking for older files:
+<a href="http://file.lasersaur.com/job-files/MechParts-v14.01.dxf">MechParts v14.01b job files</a>,
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-MechParts-v13.04.zip">MechParts v13.04 job files</a>,
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-MechParts-v12.11b.zip">MechParts v12.11b job files</a>,
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-lasersaur-parts-v12.08c.zip">Lasersaur v12.08c</a>,
 <a href="http://dl.dropbox.com/u/9430160/lasersaur/job-lasersaur-parts-v12.02c.zip">Lasersaur v12.02c</a>
 
 
@@ -69,12 +69,15 @@ Material is 3mm acrylic. NOTE: Double-check for inadvertent scaling in your SVG 
 
 <table>
 <tr><td>
-<img src="http://farm8.staticflickr.com/7397/13187502993_3b75dce6af_m.jpg">
+<img src="img/job-mount-panels-v17.03b.png">
 </td><td>
-<a href="http://file.lasersaur.com/job-files/job-mount-panels-v14.03.zip">Mount Panels v14.03</a>
+<a href="http://file.lasersaur.com/job-files/job-mount-panels-v17.03b.svg">Mount Panels v17.03b</a>
 </td>
 </tr>
 </table>
+
+Looking for older files:
+<a href="http://file.lasersaur.com/job-files/job-mount-panels-v14.03.zip">Mount Panels v14.03</a>
 
 
 
@@ -93,9 +96,9 @@ The DriveBoard is designed in Fritzing, a cross-platform, opensource PCB design 
 </table>
 
 Looking for older files:
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v13.06b.zip" class="il">DriveBoard PCB v13.06b</a>, 
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v13.06b.zip" class="il">DriveBoard PCB v13.06b</a>,
 <a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v13.03.zip" class="il">DriveBoard PCB v13.03</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v12.11.zip" class="il">DriveBoard PCB v12.11</a>, 
+<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v12.11.zip" class="il">DriveBoard PCB v12.11</a>,
 <a href="http://file.lasersaur.com/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>
 
 
@@ -144,4 +147,3 @@ Third-Party Manuals
   - [Fastener Design Manual by NASA](http://file.lasersaur.com/docs-thirdparty/Fastener_Design_Manual.pdf)
   - [The World of Timing Belts](http://file.lasersaur.com/docs-thirdparty/The_World_of_Timing_Belts.pdf)
   - [Airtec MS-20-310-412 Solenoid Valve](http://dl.dropbox.com/u/9430160/lasersaur/airtec-MS-20.pdf)
-
