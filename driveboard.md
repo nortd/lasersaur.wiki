@@ -54,7 +54,7 @@ Alternative power setups require certain jumper default traces to be cut. This a
 
 ### Stepper Drivers
 
-The board comes with three stepper drivers (M542H or DM542). These are usually preconfigured for the stepper motors used in the Lasersaur. Since drivers/motors have been changing quite a bit make sure to double-check the correct current setting. For BOM 17.03, the setting dip switches are to set the x-axis to 1.5A and the y-axis to 2.0A, half-current ON, and microsteps to 10 (or 2000 puls/rev).
+The board comes with three stepper drivers ([M542H manual](other/M542H.pdf), [DM542 manual](other/DM542.pdf)). These are usually preconfigured for the stepper motors used in the Lasersaur. Since drivers/motors have been changing quite a bit make sure to double-check the correct current setting. For BOM 17.03, the setting dip switches are to set the x-axis to 1.5A and the y-axis to 2.0A, half-current ON, and microsteps to 10 (or 2000 puls/rev).
 
 - DRIVER_X, 12-pin header (top)
 - DRIVER_Y, 12-pin header (middle)
