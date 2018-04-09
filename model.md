@@ -94,11 +94,7 @@ The DriveBoard is designed in Fritzing, a cross-platform, opensource PCB design 
 </tr>
 </table>
 
-Looking for older files:
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v13.06b.zip" class="il">DriveBoard PCB v13.06b</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v13.03.zip" class="il">DriveBoard PCB v13.03</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/DriveBoard-v12.11.zip" class="il">DriveBoard PCB v12.11</a>,
-<a href="http://file.lasersaur.com/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>
+Looking for older files: <a href="http://file.lasersaur.com/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>
 
 
 
