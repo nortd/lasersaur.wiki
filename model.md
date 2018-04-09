@@ -32,10 +32,7 @@ Looking for older files:
 <a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b.FCStd">Model v14.01b (FreeCAD)</a>,
 <a href="http://file.lasersaur.com/model/model-lasersaur-v14.01b-step.zip">Model v14.01b (STEP)</a>,
 <a href="http://file.lasersaur.com/model/model-lasersaur-v13.04.zip">Lasersaur v13.04 CAD models</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v1208f.zip">Lasersaur v12.08f CAD models</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v12.08e.zip">Lasersaur v12.08e CAD models</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/model-lasersaur-v12.02.zip">Lasersaur v12.02 CAD files</a>
-
+<a href="https://github.com/nortd/lasersaur/raw/master/docs/model/model-lasersaur-v1208f.FCStd">Lasersaur v12.08f CAD models</a>
 
 
 MechParts
