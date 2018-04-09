@@ -51,11 +51,7 @@ The following job files can be used to manufacture the MechParts. The same geome
 
 Looking for older files:
 <a href="http://file.lasersaur.com/job-files/MechParts-v14.01.dxf">MechParts v14.01b job files</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-MechParts-v13.04.zip">MechParts v13.04 job files</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-MechParts-v12.11b.zip">MechParts v12.11b job files</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-lasersaur-parts-v12.08c.zip">Lasersaur v12.08c</a>,
-<a href="http://dl.dropbox.com/u/9430160/lasersaur/job-lasersaur-parts-v12.02c.zip">Lasersaur v12.02c</a>
-
+<a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/MechParts-v13.04.dxf">MechParts v13.04 job files</a>
 
 
 Mount Panels
