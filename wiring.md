@@ -13,7 +13,7 @@ Schematic
 
 Please use this schematic for wiring your Lasersaur (see [wiring v14.04](wiring_v1403) for previous board). Many details are in the small print and may require you to zoom in and/or download the hi-res version. Soldering/assembly instructions follow below.
 
-[svg](img/wiring-drivboard-element.svg) | [high-res bitmap](img/wiring-driveboard-element.png)
+[svg](img/wiring-drivboard-element.svg) | [high-res bitmap](img/wiring-driveboard-element.jpg)
 
 <img src="img/wiring-driveboard-element-700.png" style="width:100%">
 
