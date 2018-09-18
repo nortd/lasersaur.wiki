@@ -16,4 +16,4 @@ M542H with Oriental Motors
 DM542 with Oriental Motors
 --------------------------
 ![dips1](img/DM542-dips-1.jpg)
-![dips2](img/DM542-dips-1.jpg)
+![dips2](img/DM542-dips-2.jpg)
