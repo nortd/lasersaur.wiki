@@ -32,7 +32,7 @@ Ports
 
 The board has 1x USB type-B, 3x barrel 5.5/2.1mm, 15x RJ45, 3x 12-pin headers.
 
-![DriveboardUSB Ports](img/DriveboardElement_ports.png)
+![DriveboardUSB Ports](img/DriveboardElement_ports.jpg)
 
 ### USB
 
@@ -54,7 +54,7 @@ Alternative power setups require certain jumper default traces to be cut. This a
 
 ### Stepper Drivers
 
-The board comes with three stepper drivers. These are usually preconfigured for the stepper motors used in the Lasersaur. Nonetheless, double-check for the correct [dip-switch settings on the drivers](drivers).
+The board comes with three stepper drivers. For assmebly instructions and the **correct dip-switch settings** see the [stepper drivers page](drivers).
 
 - DRIVER_X, 12-pin header (top)
 - DRIVER_Y, 12-pin header (middle)
