@@ -76,21 +76,27 @@ Looking for older files:
 
 DriveBoard
 ----------
-The current version of Lasersaur uses the [Driveboard Element](driveboard) for control. It is based on this [github project](https://github.com/nortd/driveboard) and can be purchases preassembled.
+Lasersaur uses the [Driveboard Element](driveboard) for control. The [design files](https://github.com/nortd/driveboard/tree/master/DriveboardUSB) are located in their own Github project.
 
-### Driveboard (classic, deprecated)
-The DriveBoard is designed in Fritzing, a cross-platform, opensource PCB design app. You are welcome to make chances to the board, add features, and generate your own job files. In the download you will also find prepared job files (gerbers) which you can send to most PCB manufacturing shops for production.
+To build one of these you need to order the board by sending the gerber files to a PCB factory, order the components in the BOM from Mouser, and hand-solder it. The SMD components take a bit of experience get onto the board. In case you have never done this you can probably pull it off by watching some "smd soldering tutorial" videos on youtube.
 
 <table>
 <tr><td>
-<img src="https://farm4.staticflickr.com/3842/14659091918_394f927860_n.jpg">
+<img src="img/DriveboardUSB_3D_small.jpg" width="320px">
 </td><td>
-<a href="http://file.lasersaur.com/driveboard/DriveBoard-v14.03.zip" class="il">DriveBoard PCB v14.03</a>
+<a href="https://github.com/nortd/driveboard/raw/master/DriveboardUSB/gerber/DriveboardUSB-v17.03.zip">Gerber for Driveboard PCB v17.03</a>
+</td>
+</tr>
+<tr><td>
+<img src="img/xls_logo.png">
+</td><td>
+<a https://github.com/nortd/driveboard/raw/master/DriveboardUSB/DriveboardUSB_BOM.xls">BOM for Driveboard v17.03</a>
 </td>
 </tr>
 </table>
 
-Looking for older files: <a href="http://file.lasersaur.com/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>
+
+Looking for older files: <a href="http://file.lasersaur.com/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>, <a href="http://file.lasersaur.com/driveboard/DriveBoard-v14.03.zip" class="il">DriveBoard PCB v14.03</a>
 
 
 
