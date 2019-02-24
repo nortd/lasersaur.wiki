@@ -78,7 +78,9 @@ DriveBoard
 ----------
 Lasersaur uses the [Driveboard Element](driveboard) for control. The [design files](https://github.com/nortd/driveboard/tree/master/DriveboardUSB) are located in their own Github project.
 
-To build one of these you need to order the board by sending the gerber files to a PCB factory, order the components in the BOM from Mouser, and hand-solder it. The SMD components take a bit of experience get onto the board. In case you have never done this you can probably pull it off by watching some "smd soldering tutorial" videos on youtube.
+To build one of these you need to order the board by sending the gerber files to a PCB factory, order the components in the BOM from Mouser, and hand-solder it. You also need an Arduino Uno (also available from Mouser). The SMD component soldering takes a bit of experience but is quite easy due to the usage of fairly big parts. In case you have never done this you can probably pull it off by watching some "smd soldering tutorial" videos on youtube.
+
+The case can be ordered from [protocase.com](https://www.protocase.com/) or otherwise manufactured from sheet aluminum.
 
 <table>
 <tr><td>
@@ -90,7 +92,13 @@ To build one of these you need to order the board by sending the gerber files to
 <tr><td>
 <img src="img/xls_logo.png" width="160px">
 </td><td>
-<a https://github.com/nortd/driveboard/raw/master/DriveboardUSB/DriveboardUSB_BOM.xls">BOM for Driveboard v17.03</a>
+<a href="https://github.com/nortd/driveboard/raw/master/DriveboardUSB/DriveboardUSB_BOM.xls">BOM for Driveboard v17.03</a>
+</td>
+</tr>
+<tr><td>
+<img src="img/protocase.png" width="320px">
+</td><td>
+<a href="https://github.com/nortd/driveboard/raw/master/DriveboardUSB/case_protocase/approved_files/driveboardUSB_case_final%20Rev1%20(.051%20Aluminum%20-%20No%20finish%20-%20No%20Silkscreen)%20-%20DIMENSIONED.pdf">Case for Driveboard v17.03</a>
 </td>
 </tr>
 </table>
