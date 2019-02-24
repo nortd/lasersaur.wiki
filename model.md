@@ -82,9 +82,9 @@ To build one of these you need to order the board by sending the [gerber files](
 
 <table>
 <tr><td>
-<img src="img/DriveboardUSB_3D_small">
+<img src="img/DriveboardUSB_3D_small.jpg">
 </td><td>
-<a href="https://github.com/nortd/driveboard/raw/master/DriveboardUSB/gerber/DriveboardUSB-v17.03.zip">Gerber v17.03</a>
+<a href="https://github.com/nortd/driveboard/raw/master/DriveboardUSB/gerber/DriveboardUSB-v17.03.zip">Gerber for Driveboard PCB v17.03</a>
 </td>
 </tr>
 </table>
