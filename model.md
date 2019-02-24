@@ -88,7 +88,7 @@ To build one of these you need to order the board by sending the gerber files to
 </td>
 </tr>
 <tr><td>
-<img src="img/xls_logo.png">
+<img src="img/xls_logo.png" width="160px">
 </td><td>
 <a https://github.com/nortd/driveboard/raw/master/DriveboardUSB/DriveboardUSB_BOM.xls">BOM for Driveboard v17.03</a>
 </td>
