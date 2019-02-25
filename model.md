@@ -106,13 +106,22 @@ Looking for older files: <a href="http://file.lasersaur.com/job-files/LasaurShie
 Nozzle
 -------
 
-The nozzle of the nozzle assembly is a custom aluminum part. The entire assembly can be <a href="http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=59">purchased</a> in the Lasersaur Store. For scratch builders we provide the following CAD file. The part is made from aluminum on a lathe and has a tapped M5 hole on the side. The nozzle tip is then friction-fit with the Thorlabs lens tube. We use a strong vise for the mating process.
+The nozzle of the nozzle assembly is a custom aluminum part. The part can be machined on a lathe based on the following dxf or ordered from [emachineshop.com](https://www.emachineshop.com/) with the following .ems file. This file loads into their free CAD app and can be quoted and order with it.
+
+
+For scratch builders we provide the following CAD file. The part is made from aluminum on a lathe and has a tapped M5 hole on the side. The nozzle tip is then friction-fit with the Thorlabs lens tube. We use a strong vise for the mating process.
 
 <table>
 <tr><td>
 <img src="https://farm4.staticflickr.com/3896/14842337551_772c50b6ea_m.jpg">
 </td><td>
-<a href="http://file.lasersaur.com/job-files/job-nozzle-14.03.dxf" class="il">Nozzle v14.03</a>
+<a href="http://file.lasersaur.com/job-files/job-nozzle-14.03.dxf" class="il">Nozzle v14.03 (dxf)</a>
+</td>
+</tr>
+<tr><td>
+<img src="https://farm4.staticflickr.com/3896/14842337551_772c50b6ea_m.jpg">
+</td><td>
+<a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/job-nozzle-14.03.ems" class="il">Nozzle v14.03 (ems)</a>
 </td>
 </tr>
 </table>
