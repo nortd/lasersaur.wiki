@@ -78,7 +78,7 @@ DriveBoard
 ----------
 Lasersaur uses the [Driveboard Element](driveboard) for control. The [design files](https://github.com/nortd/driveboard/tree/master/DriveboardUSB) are located in their own Github project.
 
-To build one of these you need to order the board by sending the gerber files to a PCB factory and hand-solder it. All the components are on the v17.03b BOM designated as "electronics/driveboard". The SMD component soldering takes a bit of experience but is quite easy due to the usage of fairly big packages. In case you have never done this you can probably pull it off by watching some "smd soldering tutorial" videos on youtube.
+To build one of these you need to order the board by sending the gerber files to a PCB factory and hand-solder it. All the components are on the v17.03 BOM designated as "electronics/driveboard". The SMD component soldering takes a bit of experience but is quite easy due to the usage of fairly big packages. In case you have never done this you can probably pull it off by watching some "smd soldering tutorial" videos on youtube.
 
 The case can be ordered from [protocase.com](https://www.protocase.com/) or otherwise manufactured from sheet aluminum.
 
