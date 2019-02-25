@@ -38,13 +38,19 @@ Looking for older files:
 MechParts
 -------------------------------
 
-The following job files can be used to manufacture the MechParts. The same geometry is contained in the CAD model files but for convenience we also provide them in a nested, ready-to-cut format. Material is 6mm aluminum (6mm acrylic has been reported to work too). Units are millimeters (mm).
+The following job files can be used to manufacture the MechParts. We also provide a .ems file that can be used directly with [emachineshop.com](https://www.emachineshop.com/). You open this with their free CAD app, quote, and order directly with it. Material is 6mm aluminum (6mm acrylic has been reported to work too). Units are millimeters (mm).
 
 <table>
 <tr><td>
 <img src="http://farm4.staticflickr.com/3677/12558566005_2402debb95_m.jpg">
 </td><td>
 <a href="http://file.lasersaur.com/job-files/MechParts-v14.03.dxf">MechParts v14.03 (dxf)</a>
+</td>
+</tr>
+<tr><td>
+<img src="http://farm4.staticflickr.com/3677/12558566005_2402debb95_m.jpg">
+</td><td>
+<a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/MechParts-v14.03.ems">MechParts v14.03 (ems)</a>
 </td>
 </tr>
 </table>
@@ -108,8 +114,7 @@ Nozzle
 
 The nozzle of the nozzle assembly is a custom aluminum part. The part can be machined on a lathe based on the following dxf or ordered from [emachineshop.com](https://www.emachineshop.com/) with the following .ems file. This file loads into their free CAD app and can be quoted and order with it.
 
-
-For scratch builders we provide the following CAD file. The part is made from aluminum on a lathe and has a tapped M5 hole on the side. The nozzle tip is then friction-fit with the Thorlabs lens tube. We use a strong vise for the mating process.
+The part is made from aluminum on a lathe and has a tapped M5 hole on the side. The nozzle tip is then friction-fit with the Thorlabs lens tube. We use a strong vise for the mating process.
 
 <table>
 <tr><td>
