@@ -45,11 +45,7 @@ The following job files can be used to manufacture the MechParts. We also provid
 <img src="http://farm4.staticflickr.com/3677/12558566005_2402debb95_m.jpg">
 </td><td>
 <a href="http://file.lasersaur.com/job-files/MechParts-v14.03.dxf">MechParts v14.03 (dxf)</a>
-</td>
-</tr>
-<tr><td>
-<img src="http://farm4.staticflickr.com/3677/12558566005_2402debb95_m.jpg">
-</td><td>
+<br>
 <a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/MechParts-v14.03.ems">MechParts v14.03 (ems)</a>
 </td>
 </tr>
@@ -121,11 +117,7 @@ The part is made from aluminum on a lathe and has a tapped M5 hole on the side. 
 <img src="https://farm4.staticflickr.com/3896/14842337551_772c50b6ea_m.jpg">
 </td><td>
 <a href="http://file.lasersaur.com/job-files/job-nozzle-14.03.dxf" class="il">Nozzle v14.03 (dxf)</a>
-</td>
-</tr>
-<tr><td>
-<img src="https://farm4.staticflickr.com/3896/14842337551_772c50b6ea_m.jpg">
-</td><td>
+<br>
 <a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/job-nozzle-14.03.ems" class="il">Nozzle v14.03 (ems)</a>
 </td>
 </tr>
