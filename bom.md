@@ -5,9 +5,11 @@ Bill of Materials
 
 [Home](Home) | bom | [revisions](revisions)
 
-The Lasersaur BOM is optimized for North America and Europe but can also be sourced outside these areas. The primary suppliers (Nortd Labs, Misumi, Mouser) ship to most countries in the world.
+The Lasersaur BOM is optimized for North America and Europe but can also be sourced outside these areas. The primary suppliers (Misumi, Mouser) ship to most countries in the world.
 
 The BOM is organized by supplier and each item is associated with a subsystem. You can figure out exactly where any item is used by refering to the respective subsytem section of the [build guide](http://www.lasersaur.com/manual/build/).
+
+The first section list all the custom parts. These have to be manufactured either by the builder or by sending the CAD files to a shop. Instruction how to do this can be found on the [CAD model page](https://github.com/nortd/lasersaur/wiki/model).
 
 | Current BOM |
 | --- |
@@ -15,9 +17,6 @@ The BOM is organized by supplier and each item is associated with a subsystem. Y
 
 Notes on the Suppliers
 ----------------------
-
-#### Nortd Labs
-Some of the Lasersaur parts are sold in our store. These are typically assemblies or custom parts. You are encouraged to fabricatate these yourself. If you feel so inclined check out our [CAD files](https://github.com/nortd/lasersaur/wiki/model). Alternative suppliers for consumables (mirrors, lenses, etc) are listed on the [Operation page](https://github.com/nortd/lasersaur/wiki/operation).
 
 #### Mouser
 Mouser ships internationally. Just make sure to choose the correct country and currency on their website. **TIP:** They support ordering by copypasting the spreadsheet.
