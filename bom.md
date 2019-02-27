@@ -13,7 +13,7 @@ The first section list all the custom parts. These have to be manufactured eithe
 
 | Current BOM |
 | --- |
-| [Lasersaur BOM v17.03](https://docs.google.com/spreadsheets/d/1eU_76EaB256B_k3UIFOs3czkD7NZIeQG7Arkk8Dl7SY) |
+| [Lasersaur BOM v17.03b](https://docs.google.com/spreadsheets/d/1eU_76EaB256B_k3UIFOs3czkD7NZIeQG7Arkk8Dl7SY) |
 
 Notes on the Suppliers
 ----------------------
