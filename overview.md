@@ -6,7 +6,7 @@ Lasersaur System Overview
 ![lasersaur dark](http://farm9.staticflickr.com/8233/8464050599_c02f553c27_m.jpg)
 ![lasersaur open](http://farm9.staticflickr.com/8510/8464041087_d23416e7dc_m.jpg)
 
-Laser cutters are all about focuing the energy of a laser beam onto a small spot. When done like a boss this will cause the material to disintegrate in the area of application. The challenge is doing this in a controlled manner and gaining full control of the energy density at any point in time.
+Laser cutters are all about focusing the energy of a laser beam onto a small spot. When done like a boss this will cause the material to disintegrate in the area of application. The challenge is doing this in a controlled manner and gaining full control of the energy density at any point in time.
 
 To accomplish this control the Lasersaur uses a combination of robotic actuators and sensors, laser resonator, optical beam delivery, and control software. All of these subsystems need to work together to get good results. Lasersaur accomplishes this while being simple enough to allow for home building.
 
