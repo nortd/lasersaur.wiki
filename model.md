@@ -23,7 +23,7 @@ If you need the model in other formats, FreeCAD can import/export IGES, STEP, VR
 </td></tr>
 </table>
 
-<b>NOTE:</b> Some modern browser won't download from old-school http file links. Simply copy the link into a new browser window to make by-pass the mix content block.
+<b>DOES NOT DOWNLOAD?</b> Some modern browser won't download from old-school http file links. Simply copy the link into a new browser window to by-pass the mix content block.
 
 Looking for older files:
 <a href="http://file.lasersaur.com/model/model-lasersaur-v14.03-rc1.3dm">Model v14.03-rc (Rhino)</a>
