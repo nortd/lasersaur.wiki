@@ -12,7 +12,7 @@ Alternatively you can [configure a stock Ubuntu/Debian image from scratch](beagl
 Before you start be informed that some command line skills are helpful. If you need to brush up, here is a great [command line tutorial](http://www.linuxcommand.org), well worth the time.
 
 ### Setup Steps
-1. Download [lasersaur-beaglebone-image-v13.06.img.gz](http://file.lasersaur.com/driveboard/lasersaur-beaglebone-image-v13.06.img.gz)
+1. Download [lasersaur-beaglebone-image-v13.06.img.gz](http://file.lasersaur.cc/driveboard/lasersaur-beaglebone-image-v13.06.img.gz)
   - md5sum: 0f17bedc61421bb3fbd98f7d6583c6ad
 2. Clone image to BeagleBone SD-card
 3. Configure Wifi (optionally)
