@@ -2,8 +2,8 @@ RaspberryPi Setup
 ==================
 **DEPRECATED**
 
-- http://blog.makezine.com/2012/12/25/ten-raspberry-pi-tips/
-- http://interlockroc.org/2012/12/06/raspberry-pi-macgyver/
+- https://blog.makezine.com/2012/12/25/ten-raspberry-pi-tips/
+- https://interlockroc.org/2012/12/06/raspberry-pi-macgyver/
 
 
 HowTo
@@ -60,7 +60,7 @@ Serial Port
 
 By default the serial port runs a terminal. This first needs to 
 be deactivated before the serial port can be used from user space.
-- http://www.irrational.net/2012/04/19/using-the-raspberry-pis-serial-port/
+- https://www.irrational.net/2012/04/19/using-the-raspberry-pis-serial-port/
 
 sudo vi /boot/cmdline.txt
 and remove the following parameters:

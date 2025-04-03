@@ -1,7 +1,7 @@
 ## Using a red dot laser pointer
 ### cheap 3d printed solution 
-http://tvslasercutter.blogspot.com/2015/01/aligning-laser-beam-in-order-to-to.html
-http://www.thingiverse.com/thing:639069
+https://tvslasercutter.blogspot.com/2015/01/aligning-laser-beam-in-order-to-to.html
+https://www.thingiverse.com/thing:639069
 ### CO2 & red laser beam combiner
 https://groups.google.com/forum/#!msg/lasersaur/e3qxp0fGYKQ/ODp2jYuSlUkJ
 
@@ -142,7 +142,7 @@ are two or more holes(!) then you're not done yet.  An oval hole or
 multiple holes means that the laser is actually hitting the side of the
 nozzle and bouncing off the side!
 
-![Beam exiting the nozzle perfectly?](http://imgur.com/85SKYbB)
+![Beam exiting the nozzle perfectly?](https://imgur.com/85SKYbB)
 
 When the beam exits the center of the nozzle in all four corners of the
 bed, you now have to focus the beam.  First measure the height of the

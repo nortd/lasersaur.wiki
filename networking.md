@@ -15,7 +15,7 @@ For this to work your computer and the BeagleBone need to be on the same network
 
 ### Ethernet
 - Simply plug the BeagleBone into the same access point as your computer.
-- Open  [http://lasersaur.local](http://lasersaur.local)
+- Open  [https://lasersaur.local](https://lasersaur.local)
 - Done!
 
 On most access points this will work without complications. The most common reasons it may fail are: (1) AP does not route between ethernet and wifi. Try plugging computer also into ethernet. (2) AP does not run a DHCP server or the DHCP server fails to provide a lease to the BeagleBone. If you have access to the AP control panel take a look at the settings. Maybe the leases are limited and they are all handed out already.
@@ -23,7 +23,7 @@ On most access points this will work without complications. The most common reas
 ### Wifi
 - ssh to the BeagleBone and edit the `/etc/network/interfaces` file to match your wifi access point name and password (replace "the internets" and "itpinthehouse").
 - Reboot and connect your computer to the same wifi AP
-- Open  [http://lasersaur.local](http://lasersaur.local)
+- Open  [https://lasersaur.local](https://lasersaur.local)
 - Done!
 
 You may have a few question at this point.

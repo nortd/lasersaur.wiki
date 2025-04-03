@@ -24,9 +24,9 @@ Features
 - build for easy hacking and modding in mind (minimal real-time firmware, powerful Linux-based UI programing, future expandability like camera, wifi, etc ...)
 
 
-![driveboard assembled](http://farm9.staticflickr.com/8072/8271614212_43813ff101_z.jpg)
+![driveboard assembled](https://farm9.staticflickr.com/8072/8271614212_43813ff101_z.jpg)
 
-![driveboard](http://farm6.staticflickr.com/5473/9455690694_955cb9333e_z.jpg)
+![driveboard](https://farm6.staticflickr.com/5473/9455690694_955cb9333e_z.jpg)
 
 
 Required Parts
@@ -53,7 +53,7 @@ The following parts are required to get the Driveboard working. All of these ite
 - (optionally) E-Valve
 - (optionally) acrylic mount/cover sheets
 
-![driveboard case](http://farm9.staticflickr.com/8349/8270542701_dfae76ef4f_z.jpg)
+![driveboard case](https://farm9.staticflickr.com/8349/8270542701_dfae76ef4f_z.jpg)
 
 
 
@@ -72,7 +72,7 @@ The screw terminals labeled `air_assist+`, `air_assist-`, `aux1_assist+`, `aux1_
 
 Sensor and Control Wiring
 -------------------------
-Most of the sensor and control wiring is done with shielded [Cat5 patch cables](http://en.wikipedia.org/wiki/Category_5_cable) (ethernet cables). This has the advantage of not having to assemble plugs while still being affordable and highly available. The following  shorthands are the colors of the patch cable leads: `wgr,wor,gr,or,bl,br,wbr,wbl`
+Most of the sensor and control wiring is done with shielded [Cat5 patch cables](https://en.wikipedia.org/wiki/Category_5_cable) (ethernet cables). This has the advantage of not having to assemble plugs while still being affordable and highly available. The following  shorthands are the colors of the patch cable leads: `wgr,wor,gr,or,bl,br,wbr,wbl`
 
 - x1 limit (left)
   - cable length: 3m

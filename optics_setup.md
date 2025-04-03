@@ -18,7 +18,7 @@ The laser beam has a wave length of 10600nm and is therefore invisible. A cheap 
 
 `S40` sets the laser intensity (0-256), `G91` switches to relative motion, `G1` does a short cut at feed rate `F500` and `G0` moves the head back without cutting. `G90` switches back to absolute mode.
 
-![optics all](http://farm6.static.flickr.com/5062/5894689085_12bd15dc4d_z.jpg)
+![optics all](https://farm6.static.flickr.com/5062/5894689085_12bd15dc4d_z.jpg)
 
 
 Laser Tube
@@ -36,7 +36,7 @@ You have now a laser beam that hits mirror 1 slightly above the center. From the
 
 Before moving on to the next mirror make sure to check different position of the y-cart and verify the beam does not wander as the cart moves.
 
-![mirror1](http://farm7.static.flickr.com/6029/5894689245_59ce4c79e2_z.jpg)
+![mirror1](https://farm7.static.flickr.com/6029/5894689245_59ce4c79e2_z.jpg)
 
 
 Mirror 2
@@ -44,7 +44,7 @@ Mirror 2
 
 Repeat the same procedure for mirror two. This time the beam has to go dead center through the opening of the mount component of mirror 3. Again, make sure the beam is in the center for both extreme positions of the x-cart.
 
-![mirror2](http://farm6.static.flickr.com/5263/5894689487_9437940391_z.jpg)
+![mirror2](https://farm6.static.flickr.com/5263/5894689487_9437940391_z.jpg)
 
 
 Mirror 3
@@ -52,7 +52,7 @@ Mirror 3
 
 This is the easiest one. Without the lens mounted, make sure the beam exits the vertical pipe in a concentric manner.
 
-![mirror2](http://farm6.static.flickr.com/5318/5894689583_7c4fc2afe3_z.jpg)
+![mirror2](https://farm6.static.flickr.com/5318/5894689583_7c4fc2afe3_z.jpg)
 
 
 The Lens

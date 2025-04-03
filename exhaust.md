@@ -11,7 +11,7 @@ Ideas for Building an Exhaust system
   - "20x20 filter"
 - air ducting, search for:
   - "air ducting"
-  - "PULPUR" absaugschlauch from [maschinengrosshandel.de](http://www.maschinengrosshandel.de)
+  - "PULPUR" absaugschlauch from [maschinengrosshandel.de](https://www.maschinengrosshandel.de)
 - blower, search for:
   - "centrifugal fan"
   - "radialventilator"

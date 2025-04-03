@@ -7,7 +7,7 @@ The firmware is a low-level software component on one of the DriveBoard's chips 
 
 - `Admin/Flash Firmware`
 
-**NOTE:** This works as long as the Atmega328 has an [Arduino bootloader](http://arduino.cc/en/Hacking/Bootloader) on it. The chips from the Lasersaur Store always have one. If you source this chip elsewhere you will have to upload this bootloader with a programmer.
+**NOTE:** This works as long as the Atmega328 has an [Arduino bootloader](https://arduino.cc/en/Hacking/Bootloader) on it. The chips from the Lasersaur Store always have one. If you source this chip elsewhere you will have to upload this bootloader with a programmer.
 
 
 ### Compiling Custom Firmwares

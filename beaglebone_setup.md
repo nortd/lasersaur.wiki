@@ -5,14 +5,14 @@ BeagleBone Setup
 
 Note: There are two different kinds of BeagleBones on the market now: Please see [BeagleBone Black setup](bbb_setup) for the latest board.
 
-While the [BeagleBone](http://beagleboard.org/bone) comes with [Angstrom Linux](http://www.angstrom-distribution.org/) pre-installed we use [Ubuntu](http://elinux.org/BeagleBoardUbuntu) for the Lasersaur. It plays better with usb peripherals like wifi dongles.  The following shows how to get the fully pre-configured *lasersaur-beaglebone-image* onto the BeagleBone. 
+While the [BeagleBone](https://beagleboard.org/bone) comes with [Angstrom Linux](https://www.angstrom-distribution.org/) pre-installed we use [Ubuntu](https://elinux.org/BeagleBoardUbuntu) for the Lasersaur. It plays better with usb peripherals like wifi dongles.  The following shows how to get the fully pre-configured *lasersaur-beaglebone-image* onto the BeagleBone. 
 
 Alternatively you can [configure a stock Ubuntu/Debian image from scratch](beaglbone_ubuntu). Or use the pre-installed Angstrom Linux (see [old setup instruction](beaglebone_angstrom)).
 
-Before you start be informed that some command line skills are helpful. If you need to brush up, here is a great [command line tutorial](http://www.linuxcommand.org), well worth the time.
+Before you start be informed that some command line skills are helpful. If you need to brush up, here is a great [command line tutorial](https://www.linuxcommand.org), well worth the time.
 
 ### Setup Steps
-1. Download [lasersaur-beaglebone-image-v13.06.img.gz](http://file.lasersaur.cc/driveboard/lasersaur-beaglebone-image-v13.06.img.gz)
+1. Download [lasersaur-beaglebone-image-v13.06.img.gz](https://file.lasersaur.cc/driveboard/lasersaur-beaglebone-image-v13.06.img.gz)
   - md5sum: 0f17bedc61421bb3fbd98f7d6583c6ad
 2. Clone image to BeagleBone SD-card
 3. Configure Wifi (optionally)
@@ -32,7 +32,7 @@ On Linux
 3. Configure Wifi (optionally)
   - edit `/etc/network/interfaces` on the sd-card
     - replace "your access point name" and "your passphrase" with your wireless credentials (this assumes wpa or wpa2 encryption)
-  - Add a usb wifi dongle to BeagleBone. Make sure it uses the rtl8192cu chipset like the Edimax EW-7811Un or the [OurLink](http://www.adafruit.com/products/814)
+  - Add a usb wifi dongle to BeagleBone. Make sure it uses the rtl8192cu chipset like the Edimax EW-7811Un or the [OurLink](https://www.adafruit.com/products/814)
   - Boot BeagleBone with newly created sd-card
   - If the wifi is spotty use a short usb extension cable. [More info here.](https://groups.google.com/forum/?fromgroups=#!topic/beaglebone/UPERscSdoEk)
 4. Set new root password
@@ -62,7 +62,7 @@ On OSX
 3. Configure Wifi (optionally)
   - edit `/etc/network/interfaces` on the sd-card
     - replace "your access point name" and "your passphrase" with your wireless credentials (this assumes wpa or wpa2 encryption)
-  - Add a usb wifi dongle to BeagleBone. Make sure it uses the rtl8192cu chipset like the Edimax EW-7811Un or the [OurLink](http://www.adafruit.com/products/814)
+  - Add a usb wifi dongle to BeagleBone. Make sure it uses the rtl8192cu chipset like the Edimax EW-7811Un or the [OurLink](https://www.adafruit.com/products/814)
   - Boot BeagleBone with newly created sd-card
   - If the wifi is spotty use a short usb extension cable. [More info here.](https://groups.google.com/forum/?fromgroups=#!topic/beaglebone/UPERscSdoEk)
 4. Set new root password
@@ -83,13 +83,13 @@ On Windows
 -----------
 1. Download lasersaur-beaglebone-image
 2. Clone image to BeagleBone SD-card
-  - Extract image with [7-zip](http://www.7-zip.org/download.html)
-  - Block-copy image to sd-card with [Image Writer for Windows](http://sourceforge.net/projects/win32diskimager/?source=dlp)
-  - more info about this on [BeagleBone page](http://beagleboard.org/static/beaglebone/latest/README.htm) under *Program an SD Card with Latest Software*
+  - Extract image with [7-zip](https://www.7-zip.org/download.html)
+  - Block-copy image to sd-card with [Image Writer for Windows](https://sourceforge.net/projects/win32diskimager/?source=dlp)
+  - more info about this on [BeagleBone page](https://beagleboard.org/static/beaglebone/latest/README.htm) under *Program an SD Card with Latest Software*
 3. Configure Wifi (optionally)
   - edit `/etc/network/interfaces` on the sd-card
     - replace "your access point name" and "your passphrase" with your wireless credentials (this assumes wpa or wpa2 encryption)
-  - Add a usb wifi dongle to BeagleBone. Make sure it uses the rtl8192cu chipset like the Edimax EW-7811Un or the [OurLink](http://www.adafruit.com/products/814)
+  - Add a usb wifi dongle to BeagleBone. Make sure it uses the rtl8192cu chipset like the Edimax EW-7811Un or the [OurLink](https://www.adafruit.com/products/814)
   - Boot BeagleBone with newly created sd-card
   - If the wifi is spotty use a short usb extension cable. [More info here.](https://groups.google.com/forum/?fromgroups=#!topic/beaglebone/UPERscSdoEk)
 4. Set new root password

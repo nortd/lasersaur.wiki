@@ -5,14 +5,14 @@ Configure Ubuntu for Lasersaur
 
 The following guide is to be used on a Linux computer (may also work on OSX). These instruction were partially extracted from the following resources:
 
-- http://www.elinux.org/BeagleBoardUbuntu
-- http://embeddedprogrammer.blogspot.co.at/2012/10/beaglebone-installing-ubuntu-1210.html
+- https://www.elinux.org/BeagleBoardUbuntu
+- https://embeddedprogrammer.blogspot.co.at/2012/10/beaglebone-installing-ubuntu-1210.html
 
 
 Preparation of the BeagleBone SD-Card
 -----------------------------------
 - download Ubuntu 12.04 (arm, minimal) image
-  - `wget http://rcn-ee.net/deb/rootfs/precise/ubuntu-12.04-r9-minimal-armhf-2012-11-29.tar.xz`
+  - `wget https://rcn-ee.net/deb/rootfs/precise/ubuntu-12.04-r9-minimal-armhf-2012-11-29.tar.xz`
   - `tar xJf ubuntu-12.04-r9-minimal-armhf-2012-11-29.tar.xz`
   - `cd ubuntu-12.04-r9-minimal-armhf-2012-11-29`
 - clone image to sd-card (must be 4gb)
@@ -60,7 +60,7 @@ Configuration on BeagleBone
 
 Wifi Configuration
 --------------------
-You can Wifi-enable the system by adding a usb wifi dongle and doing the following. This works with dongles that use the rtl8192cu chipset, for example the Edimax EW-7811Un or the [OurLink](http://www.adafruit.com/products/814).
+You can Wifi-enable the system by adding a usb wifi dongle and doing the following. This works with dongles that use the rtl8192cu chipset, for example the Edimax EW-7811Un or the [OurLink](https://www.adafruit.com/products/814).
 
 - edit /etc/network/interfaces
   - for wpa-ssid and wpa-psk, enter you access point name and passphrase

@@ -3,8 +3,8 @@ Lasersaur System Overview
 
 [Home](Home) |
 
-![lasersaur dark](http://farm9.staticflickr.com/8233/8464050599_c02f553c27_m.jpg)
-![lasersaur open](http://farm9.staticflickr.com/8510/8464041087_d23416e7dc_m.jpg)
+![lasersaur dark](https://farm9.staticflickr.com/8233/8464050599_c02f553c27_m.jpg)
+![lasersaur open](https://farm9.staticflickr.com/8510/8464041087_d23416e7dc_m.jpg)
 
 Laser cutters are all about focusing the energy of a laser beam onto a small spot. When done like a boss this will cause the material to disintegrate in the area of application. The challenge is doing this in a controlled manner and gaining full control of the energy density at any point in time.
 
@@ -21,8 +21,8 @@ To accomplish this control the Lasersaur uses a combination of robotic actuators
 Mechanics
 ---------
 
-![mechimage](http://farm9.staticflickr.com/8528/8464053217_fac4bf454e_m.jpg)
-![mechclose](http://farm9.staticflickr.com/8074/8414185536_c9090070b1_m.jpg)
+![mechimage](https://farm9.staticflickr.com/8528/8464053217_fac4bf454e_m.jpg)
+![mechclose](https://farm9.staticflickr.com/8074/8414185536_c9090070b1_m.jpg)
 
 The mechanics comprise both stationary and dynamic parts. The primary building blocks of both the frame and the gantry are T-slot aluminum extrusions. They are widely used in the automation industry and many suppliers offer them. The Lasersaur is designed around extrusions with 20mm side lengths. All the mount assemblies are built from angle brackets and custom-cut alumiunm pieces.
 
@@ -34,8 +34,8 @@ The drive mechanisms are based on timing belts and stepper motors. We use 12-too
 Electronics
 -----------
 
-![stepper](http://farm9.staticflickr.com/8090/8414187450_ef48c676c7_m.jpg)
-![electroimage](http://farm9.staticflickr.com/8081/8414619512_190b059209_m.jpg)
+![stepper](https://farm9.staticflickr.com/8090/8414187450_ef48c676c7_m.jpg)
+![electroimage](https://farm9.staticflickr.com/8081/8414619512_190b059209_m.jpg)
 
 The system is controlled by the Lasersaur DriveBoard in conjunction with two GeckoDrive G203Vs. Each of the Geckos drive a Nanotec (EU BOM) or LinEngineering (US BOM) stepper motor. For the x-axis we use a lightweight Nema 17 and for the y-axis a Nema 23 with rear shaft. For network connectivity the DriveBoard supports one of two embedded Linux computers: BeagleBone and RaspberryPi. They plug right into the board and serve the control interface via http.
 
@@ -51,8 +51,8 @@ Looking for deprecated [LasaurShield](LasaurShield)?
 Optics and Laser
 ----------------
 
-![closeoptics](http://farm8.staticflickr.com/7185/7119387815_761fce44db_m.jpg)
-![opticsimage](http://farm8.staticflickr.com/7054/6973307346_0674b570aa_m.jpg)
+![closeoptics](https://farm8.staticflickr.com/7185/7119387815_761fce44db_m.jpg)
+![opticsimage](https://farm8.staticflickr.com/7054/6973307346_0674b570aa_m.jpg)
 
 The Lasersaur uses a stationary laser resonator and flying optics for beam delivery. Three mirrors and one lens plus the various mounts make up the optics subsystem. The optics components are from a modular system (Thorlabs). This makes it easy to experiment with further improvements like different laser sources and beam expanders. Mirrors and lenses have a 1" diameter and can adapt well to stronger lasers.
 
@@ -67,7 +67,7 @@ A typical low-budget CO2 laser system (like the one listed in the BOM) consists 
 Control Software
 ----------------
 
-The Lasersaur is generally controlled through the [LasaurApp](software) web application that runs on the Lasersaur (it can also run locally on the user's computer). It's typically accessible via LAN at at http://lasersaur.local. The main interface can be used with any modern web browser. LasaurApp then streams G-code to the controller's low-level firmware which then does all the time sensitive motor control. [The subset of G-code](gcode) which is understood by the firmware is a fairly simple control language which can also be used directly.
+The Lasersaur is generally controlled through the [LasaurApp](software) web application that runs on the Lasersaur (it can also run locally on the user's computer). It's typically accessible via LAN at at https://lasersaur.local. The main interface can be used with any modern web browser. LasaurApp then streams G-code to the controller's low-level firmware which then does all the time sensitive motor control. [The subset of G-code](gcode) which is understood by the firmware is a fairly simple control language which can also be used directly.
 
 While it can be useful to understand some G-code this is not necessary when using LasaurApp. For most usage scenarios knowing how to save an .svg file in Illustrator or Inkscape and importing it in LasaurApp is all that is necessary to start cutting.
 

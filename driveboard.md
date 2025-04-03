@@ -1,7 +1,7 @@
 Driveboard Element
 ==================
 
-[Home](Home) | Driveboard | [Wiring Guide](wiring) | [Buy](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25)
+[Home](Home) | Driveboard | [Wiring Guide](wiring) | [Buy](https://store.lasersaur.cc/index.php?route=product/product&path=59&product_id=75&limit=25)
 
 
 ![top](img/driveboard_element_top.jpg)
@@ -18,7 +18,7 @@ Feel free to use it with other CNC machines like mills and plasma cutters.
 
 Driveboard Element is the successor of the [Driveboard v14.03](driveboard_v1403)  and earlier boards. It replaces the Driveboard, the LasaurBBB, and the GeckoDrive G201X stepper drivers. Typically it also does not need an external 5V PSU (but can).
 
-- Designed to be mass-produceable and therefore [available preassembled](http://store.lasersaur.com/index.php?route=product/product&path=59&product_id=75&limit=25).
+- Designed to be mass-produceable and therefore [available preassembled](https://store.lasersaur.cc/index.php?route=product/product&path=59&product_id=75&limit=25).
 - Simpler yet more powerful by moving some complexities into the DriveboardApp.
 - Support for both direct (USB) and network-enabled operation. Pretty much plug-and-play with prepackaged DriveboardApp binaries.
 - Enhanced shielding and opto-isolation for additional resistance to electrical interference. Aluminum enclosure and wire shields are now tied to the frame ground of the Lasersaur. All control and sensor wiring are opto-isolated.

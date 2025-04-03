@@ -29,11 +29,11 @@ For this test, pluck the belt (the side running free, not attached to cart) and 
 
 Here is an easy way to measure the dominant frequency. You will need the following:
 
-- [Audacity](http://audacity.sourceforge.net/) (cross-platform, open source)
+- [Audacity](https://audacity.sourceforge.net/) (cross-platform, open source)
 - microphone (iPod headphones work fine)
 
 Then hold the mic close to the belt, pluck it (so it swings free), and record this in Audacity. Select about one second of the sound wave at about 0.5 seconds after the attack. Click "Analyze/Plot Spectrum" and look for the tallest peak. This is your dominant frequency.
  
-![pluck wave](http://farm9.staticflickr.com/8233/8471494065_44e036ea0d_z.jpg)
-![spectrum](http://farm9.staticflickr.com/8104/8471493931_618d57bff2_z.jpg) 
+![pluck wave](https://farm9.staticflickr.com/8233/8471494065_44e036ea0d_z.jpg)
+![spectrum](https://farm9.staticflickr.com/8104/8471493931_618d57bff2_z.jpg) 
 

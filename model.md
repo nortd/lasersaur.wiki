@@ -7,32 +7,32 @@ CAD Model Files
 Lasersaur CAD Models
 -------------------
 
-The Lasersaur CAD model is published here in 3DM (Rhino version 4), FCStd (FreeCAD v0.14+) and STEP (open standard). We use Rhino 5 for all modelling but [FreeCAD](http://freecadweb.org/) works fine as a viewer during the assembly process. Since the UI of FreeCAD is still in its early development check out this [Survival Guide](freecad_guide) to get through some initial roughness.
+The Lasersaur CAD model is published here in 3DM (Rhino version 4), FCStd (FreeCAD v0.14+) and STEP (open standard). We use Rhino 5 for all modelling but [FreeCAD](https://freecadweb.org/) works fine as a viewer during the assembly process. Since the UI of FreeCAD is still in its early development check out this [Survival Guide](freecad_guide) to get through some initial roughness.
 
 If you need the model in other formats, FreeCAD can import/export IGES, STEP, VRML, and STL. Especially IGES and STEP is reported to work well due to the proven OpenCascade kernel. It takes about 15min to download FreeCAD and export to any of these formats.
 
 <table>
 <tr><td>
-<img src="http://farm9.staticflickr.com/8142/7139599325_1b7036b97e_m.jpg">
+<img src="https://farm9.staticflickr.com/8142/7139599325_1b7036b97e_m.jpg">
 </td><td>
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.03.3dm">Model v14.03 (Rhino)</a>
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.03.3dm">Model v14.03 (Rhino)</a>
 </td><td>
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.03.FCStd">Model v14.03 (FreeCAD)</a>
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.03.FCStd">Model v14.03 (FreeCAD)</a>
 </td><td>
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.03-step.zip">Model v14.03 (STEP)</a>
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.03-step.zip">Model v14.03 (STEP)</a>
 </td></tr>
 </table>
 
 <b>DOES NOT DOWNLOAD?</b> Some modern browser won't download from old-school http file links. Simply copy the link into a new browser window to by-pass the mix content block.
 
 Looking for older files:
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.03-rc1.3dm">Model v14.03-rc (Rhino)</a>
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.03-rc1.FCStd">Model v14.03-rc1 (FreeCAD)</a>
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.03-rc1-step.zip">Model v14.03-rc1 (STEP)</a>
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.01b.3dm">Model v14.01b (Rhino)</a>,
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.01b.FCStd">Model v14.01b (FreeCAD)</a>,
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v14.01b-step.zip">Model v14.01b (STEP)</a>,
-<a href="http://file.lasersaur.cc/model/model-lasersaur-v13.04.zip">Lasersaur v13.04 CAD models</a>,
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.03-rc1.3dm">Model v14.03-rc (Rhino)</a>
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.03-rc1.FCStd">Model v14.03-rc1 (FreeCAD)</a>
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.03-rc1-step.zip">Model v14.03-rc1 (STEP)</a>
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.01b.3dm">Model v14.01b (Rhino)</a>,
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.01b.FCStd">Model v14.01b (FreeCAD)</a>,
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v14.01b-step.zip">Model v14.01b (STEP)</a>,
+<a href="https://file.lasersaur.cc/model/model-lasersaur-v13.04.zip">Lasersaur v13.04 CAD models</a>,
 <a href="https://github.com/nortd/lasersaur/raw/master/docs/model/model-lasersaur-v1208f.FCStd">Lasersaur v12.08f CAD (FreeCAD)</a>
 
 
@@ -43,9 +43,9 @@ The following job files can be used to manufacture the MechParts. We also provid
 
 <table>
 <tr><td>
-<img src="http://farm4.staticflickr.com/3677/12558566005_2402debb95_m.jpg">
+<img src="https://farm4.staticflickr.com/3677/12558566005_2402debb95_m.jpg">
 </td><td>
-<a href="http://file.lasersaur.cc/job-files/MechParts-v14.03.dxf">MechParts v14.03 (dxf)</a>
+<a href="https://file.lasersaur.cc/job-files/MechParts-v14.03.dxf">MechParts v14.03 (dxf)</a>
 <br>
 <a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/MechParts-v14.03.ems">MechParts v14.03 (ems)</a>
 </td>
@@ -53,7 +53,7 @@ The following job files can be used to manufacture the MechParts. We also provid
 </table>
 
 Looking for older files:
-<a href="http://file.lasersaur.cc/job-files/MechParts-v14.01.dxf">MechParts v14.01b job files</a>,
+<a href="https://file.lasersaur.cc/job-files/MechParts-v14.01.dxf">MechParts v14.01b job files</a>,
 <a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/MechParts-v13.04.dxf">MechParts v13.04 job files</a>
 
 
@@ -67,13 +67,13 @@ Material is 3mm acrylic. NOTE: Double-check for inadvertent scaling in your SVG 
 <tr><td>
 <img src="img/job-mount-panels-v17.03b.png">
 </td><td>
-<a href="http://file.lasersaur.cc/job-files/job-mount-panels-v17.03b.svg">Mount Panels v17.03b</a>
+<a href="https://file.lasersaur.cc/job-files/job-mount-panels-v17.03b.svg">Mount Panels v17.03b</a>
 </td>
 </tr>
 </table>
 
 Looking for older files:
-<a href="http://file.lasersaur.cc/job-files/job-mount-panels-v14.03.zip">Mount Panels v14.03</a>
+<a href="https://file.lasersaur.cc/job-files/job-mount-panels-v14.03.zip">Mount Panels v14.03</a>
 
 
 
@@ -102,7 +102,7 @@ The case can be ordered from [protocase.com](https://www.protocase.com/) or othe
 
 BOM for mass assembly: <a href="https://github.com/nortd/driveboard/raw/master/DriveboardUSB/DriveboardUSB_BOM.xls">BOM for Driveboard v17.03</a>
 
-Looking for older files: <a href="http://file.lasersaur.cc/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>, <a href="http://file.lasersaur.cc/driveboard/DriveBoard-v14.03.zip" class="il">DriveBoard PCB v14.03</a>
+Looking for older files: <a href="https://file.lasersaur.cc/job-files/LasaurShield_12_02c.zip" class="il">LasaurShield v12.02c</a>, <a href="https://file.lasersaur.cc/driveboard/DriveBoard-v14.03.zip" class="il">DriveBoard PCB v14.03</a>
 
 
 
@@ -117,7 +117,7 @@ The part is made from aluminum on a lathe and has a tapped M5 hole on the side. 
 <tr><td>
 <img src="https://farm4.staticflickr.com/3896/14842337551_772c50b6ea_m.jpg">
 </td><td>
-<a href="http://file.lasersaur.cc/job-files/job-nozzle-14.03.dxf" class="il">Nozzle v14.03 (dxf)</a>
+<a href="https://file.lasersaur.cc/job-files/job-nozzle-14.03.dxf" class="il">Nozzle v14.03 (dxf)</a>
 <br>
 <a href="https://github.com/nortd/lasersaur/raw/master/docs/jobfiles/job-nozzle-14.03.ems" class="il">Nozzle v14.03 (ems)</a>
 </td>
@@ -133,7 +133,7 @@ These mounts work with laser tubes of 50mm diameter. Most Chinese 40W tubes can 
 
 <table>
 <tr><td>
-<a href="http://file.lasersaur.cc/job-files/laser-mounts-40W.dxf">laser-mounts-40W.dxf</a>
+<a href="https://file.lasersaur.cc/job-files/laser-mounts-40W.dxf">laser-mounts-40W.dxf</a>
 </td>
 </tr>
 </table>
@@ -144,13 +144,13 @@ Third-Party Manuals
 -------------------
 
 - Coletech
-  - [Power Supplies, standard series](http://dl.dropbox.com/u/9430160/lasersaur/coletech-power-supplies.pdf)
-  - [Power Supply 100W, long-life series](http://dl.dropbox.com/u/9430160/lasersaur/coletech-power-supply-100W.pdf)
-  - [Laser Tube 100W, long-life series](http://dl.dropbox.com/u/9430160/lasersaur/coletech-laser-100W.pdf)
-  - [Laser Tube 100W schematics, long-life series](http://dl.dropbox.com/u/9430160/lasersaur/coletech-laser-schematic-100W.pdf)
-  - [CW-3000 Water Chiller](http://dl.dropbox.com/u/9430160/lasersaur/cw-3000.pdf)
+  - [Power Supplies, standard series](https://dl.dropbox.com/u/9430160/lasersaur/coletech-power-supplies.pdf)
+  - [Power Supply 100W, long-life series](https://dl.dropbox.com/u/9430160/lasersaur/coletech-power-supply-100W.pdf)
+  - [Laser Tube 100W, long-life series](https://dl.dropbox.com/u/9430160/lasersaur/coletech-laser-100W.pdf)
+  - [Laser Tube 100W schematics, long-life series](https://dl.dropbox.com/u/9430160/lasersaur/coletech-laser-schematic-100W.pdf)
+  - [CW-3000 Water Chiller](https://dl.dropbox.com/u/9430160/lasersaur/cw-3000.pdf)
 - Other
-  - [Lasers](http://file.lasersaur.cc/docs-thirdparty/Lasers.pdf)
-  - [Fastener Design Manual by NASA](http://file.lasersaur.cc/docs-thirdparty/Fastener_Design_Manual.pdf)
-  - [The World of Timing Belts](http://file.lasersaur.cc/docs-thirdparty/The_World_of_Timing_Belts.pdf)
-  - [Airtec MS-20-310-412 Solenoid Valve](http://dl.dropbox.com/u/9430160/lasersaur/airtec-MS-20.pdf)
+  - [Lasers](https://file.lasersaur.cc/docs-thirdparty/Lasers.pdf)
+  - [Fastener Design Manual by NASA](https://file.lasersaur.cc/docs-thirdparty/Fastener_Design_Manual.pdf)
+  - [The World of Timing Belts](https://file.lasersaur.cc/docs-thirdparty/The_World_of_Timing_Belts.pdf)
+  - [Airtec MS-20-310-412 Solenoid Valve](https://dl.dropbox.com/u/9430160/lasersaur/airtec-MS-20.pdf)

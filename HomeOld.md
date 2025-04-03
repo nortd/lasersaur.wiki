@@ -15,12 +15,12 @@ bit for the hole in the equipment bay wall).
 
 ## parts not included in the BOM that should really be
 * aluminium honeycomb
-  * specifications? I've seen http://www.plascore.com/aluminum-honeycomb-pcga-xr-3003.php and http://www.plascore.com/aluminum-honeycomb-pamg-xr-5052.php
+  * specifications? I've seen https://www.plascore.com/aluminum-honeycomb-pcga-xr-3003.php and https://www.plascore.com/aluminum-honeycomb-pamg-xr-5052.php
 * extraction fan(s).
 * (optionally) filtering system.
 * 6" or 8" ducting, elbow connectors, panel connectors.
 * air-assist pump (suggest Airbrush compressor)
-  * Steve Baker uses http://www.harborfreight.com/16-hp-58-psi-oilless-airbrush-compressor-60329.html
+  * Steve Baker uses https://www.harborfreight.com/16-hp-58-psi-oilless-airbrush-compressor-60329.html
   * EU alternative:
     * Thomas Vakuumpumpe/Kompressor Typ 2660
     * with a muffler on the vacuum side: https://www.landefeld.de/gruppe/de/schalldaempfer-mit-stecknippel-/IQSSD40

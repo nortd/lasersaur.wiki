@@ -18,7 +18,7 @@ For the 100W Reci W4 tube the output current of the DY13 laser PSU needs to be a
     1. Locate the trim-pot at the side of the laser PSU
     2. Adjust (with insulated screw driver) until you get the desired output current.
 
-![trim-pot](http://farm8.staticflickr.com/7044/6987014326_2eca395e36_z.jpg)
+![trim-pot](https://farm8.staticflickr.com/7044/6987014326_2eca395e36_z.jpg)
 
 
 ### Output Power Control

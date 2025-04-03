@@ -26,22 +26,22 @@ Work Surface
 
 The table surface has the function to support the sheet material both before and after cutting (potentially many small parts). At the same time the contact should be as small as possible to prevent flashback and burning on the underside of the work piece. Typical surfaces are:
 
-![honeycomb](http://farm8.staticflickr.com/7041/6950047235_2843464f3b_o.jpg)
-![eggcrate](http://farm8.staticflickr.com/7054/6803943766_34dce803c4_o.jpg)
-![drywall](http://farm8.staticflickr.com/7209/6950047291_73a7abe53e_o.jpg)
+![honeycomb](https://farm8.staticflickr.com/7041/6950047235_2843464f3b_o.jpg)
+![eggcrate](https://farm8.staticflickr.com/7054/6803943766_34dce803c4_o.jpg)
+![drywall](https://farm8.staticflickr.com/7209/6950047291_73a7abe53e_o.jpg)
 
-- Aluminum Honeycomb - EasyComposites [Aluminium Honeycomb, 19.1mm (3/4), 20 or 30mm thickness, 1250x625mm](http://www.easycomposites.co.uk/products/core-materials/19mm-aluminium-honeycomb.aspx) (ships worldwide, cost-effective in compressed form). Alternatively from Plascore ([PCGA-XR1-2.5-1/2-P-3003](http://www.plascore.com/aluminum-honeycomb-pcga-xr-3003.php)) or McMaster ([9635K37](http://www.mcmaster.com/#9635K37))
-- Aluminum Eggcrate - e.g. from [this ebay sale](http://www.ebay.com/itm/MILL-SILVER-Aluminum-Eggcrate-1-2-Cells-2-X-4-NEW-/260798102979#vi-content) or [ebay search](http://www.ebay.com/sch/i.html?_nkw=Aluminum+Eggcrate&_sacat=0&_odkw=Aluminum+Eggcrate&_osacat=0&_from=R40)
+- Aluminum Honeycomb - EasyComposites [Aluminium Honeycomb, 19.1mm (3/4), 20 or 30mm thickness, 1250x625mm](https://www.easycomposites.co.uk/products/core-materials/19mm-aluminium-honeycomb.aspx) (ships worldwide, cost-effective in compressed form). Alternatively from Plascore ([PCGA-XR1-2.5-1/2-P-3003](https://www.plascore.com/aluminum-honeycomb-pcga-xr-3003.php)) or McMaster ([9635K37](https://www.mcmaster.com/#9635K37))
+- Aluminum Eggcrate - e.g. from [this ebay sale](https://www.ebay.com/itm/MILL-SILVER-Aluminum-Eggcrate-1-2-Cells-2-X-4-NEW-/260798102979#vi-content) or [ebay search](https://www.ebay.com/sch/i.html?_nkw=Aluminum+Eggcrate&_sacat=0&_odkw=Aluminum+Eggcrate&_osacat=0&_from=R40)
 - Array of Drywall Angles - These are very common lightweight 90 degree angles used for drywall construction. They can be found in most hardware stores.
 
 
 
 Air Assist
 ----------
-The air assist is typically compressed air run to a coaxial nozzle (see [Thingiverse](http://www.thingiverse.com/search?q=lasersaur&sa=Search)) in front of the lens. Alternatively nitrogen can be used when fire hazard or charring is of concern. Starting with v12.08 the air assist is fully integrated in the reference design.
+The air assist is typically compressed air run to a coaxial nozzle (see [Thingiverse](https://www.thingiverse.com/search?q=lasersaur&sa=Search)) in front of the lens. Alternatively nitrogen can be used when fire hazard or charring is of concern. Starting with v12.08 the air assist is fully integrated in the reference design.
 
-![air assist](http://farm8.staticflickr.com/7054/6857621606_fa6354dca8_m.jpg)
-![air assist](http://farm8.staticflickr.com/7054/6973307346_0674b570aa_m.jpg)
+![air assist](https://farm8.staticflickr.com/7054/6857621606_fa6354dca8_m.jpg)
+![air assist](https://farm8.staticflickr.com/7054/6973307346_0674b570aa_m.jpg)
 
 
 
@@ -72,7 +72,7 @@ Please see the [list archive](https://groups.google.com/forum/#!forum/lasersaur)
 
 ### Suppliers
 
-- [Grainger (US)](http://www.grainger.com)
-- [McMaster (US)](http://www.mcmaster.com/)
+- [Grainger (US)](https://www.grainger.com)
+- [McMaster (US)](https://www.mcmaster.com/)
 - Ebay, search for "hydroponics centrifugal fan"
-- [Maschinengrosshandel.de (EU)](http://www.maschinengrosshandel.de) ("Radialventilator")
+- [Maschinengrosshandel.de (EU)](https://www.maschinengrosshandel.de) ("Radialventilator")

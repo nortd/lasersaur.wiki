@@ -44,10 +44,10 @@ Consumables
 Some parts have to be replaced at times. Apart from the BOM, here are some suppliers for these consumables. Please give us feedback about alternative suppliers and parts on the mailing list.
 
 ### Lens (ZnSe, 25mm diameter, 75mm focal length)
-- [eBay, Chinese no-name](http://www.ebay.at/itm/330781585826?var=540076484119&ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649) by [winwinmechatronic](http://stores.ebay.at/winwinmechatronic)
+- [eBay, Chinese no-name](https://www.ebay.at/itm/330781585826?var=540076484119&ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1497.l2649) by [winwinmechatronic](https://stores.ebay.at/winwinmechatronic)
 - [AliExpress search](https://www.aliexpress.com/wholesale?SearchText=co2+laser+focus+lens+25mm)
 
 ### Mirror (25mm diameter)
-- [eBay, copper-gold](http://www.ebay.at/itm/330871253683?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649) by [winwinmechatronic](http://stores.ebay.at/winwinmechatronic)
-- [eBay, molybdenum-silver](http://www.ebay.com/itm/New-HQ-Mo-Reflection-Mirror-for-CO2-Laser-Cutting-Engraving-1006nm-diam-25mm-/330871254039?pt=LH_DefaultDomain_0&hash=item4d0976ac17) by [winwinmechatronic](http://stores.ebay.at/winwinmechatronic)
+- [eBay, copper-gold](https://www.ebay.at/itm/330871253683?ssPageName=STRK:MEWNX:IT&_trksid=p3984.m1439.l2649) by [winwinmechatronic](https://stores.ebay.at/winwinmechatronic)
+- [eBay, molybdenum-silver](https://www.ebay.com/itm/New-HQ-Mo-Reflection-Mirror-for-CO2-Laser-Cutting-Engraving-1006nm-diam-25mm-/330871254039?pt=LH_DefaultDomain_0&hash=item4d0976ac17) by [winwinmechatronic](https://stores.ebay.at/winwinmechatronic)
 - [AliExpress search](https://www.aliexpress.com/wholesale?SearchText=co2+laser+mirror+25mm+copper)

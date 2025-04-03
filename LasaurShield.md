@@ -80,16 +80,16 @@ The LasaurShield has a couple of IO-pins to control air and nitrogen valves. The
 
 NOTE: Unfortunately some of the v12.02 boards have incorrect or missing labels for the air assist pins. The following are the correct pin outs. When unsure about this drop us a line on the mailing list.
 
-![air assist](http://farm8.staticflickr.com/7117/7504187678_40c852ffc9_z.jpg)
+![air assist](https://farm8.staticflickr.com/7117/7504187678_40c852ffc9_z.jpg)
 
 
 
 ### Images
 
-![wired lasaurshield](http://farm8.staticflickr.com/7066/6840859946_d5a5db514a_z.jpg)
+![wired lasaurshield](https://farm8.staticflickr.com/7066/6840859946_d5a5db514a_z.jpg)
 
-<iframe src="http://player.vimeo.com/video/38388132" width="640" height="360" frameborder="0">video</iframe>
+<iframe src="https://player.vimeo.com/video/38388132" width="640" height="360" frameborder="0">video</iframe>
 
-![laa-shld schematic](http://farm8.staticflickr.com/7065/6977189781_5cf08461ff_z.jpg)
+![laa-shld schematic](https://farm8.staticflickr.com/7065/6977189781_5cf08461ff_z.jpg)
 
-![laa-shld schematic](http://farm8.staticflickr.com/7159/6831326821_7dd01a9b88_z.jpg)
+![laa-shld schematic](https://farm8.staticflickr.com/7159/6831326821_7dd01a9b88_z.jpg)

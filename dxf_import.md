@@ -9,6 +9,6 @@ Since DXF is a nasty proprietary format with a gazillion versions and bad standa
 
 In most pro 3D apps this is easy to do. Here is how this looks in Rhino:
 
-![rhino dxf](http://farm8.staticflickr.com/7199/6960279403_0caea51a58_z.jpg)
+![rhino dxf](https://farm8.staticflickr.com/7199/6960279403_0caea51a58_z.jpg)
 
 The tessellation parameters are not crucial as LasaurApp optimizes curves for the Lasersaur hardware. Although if the tessellation resolution is very high the import may take longer. A tolerance of 0.05mm is usually more than enough.

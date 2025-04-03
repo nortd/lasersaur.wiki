@@ -14,5 +14,5 @@ Next ssh into the BBB and with "ssh lasersaur.local" and password "bone" and the
 - sync
 - reboot
 
-You now have a fully configured BBB with the UI at [http://lasersaur.local](http://lasersaur.local). Note that you may also have to flash the firmware to the Driveboard. This can be done from the UI's main menu.
+You now have a fully configured BBB with the UI at [https://lasersaur.local](https://lasersaur.local). Note that you may also have to flash the firmware to the Driveboard. This can be done from the UI's main menu.
 

@@ -1,1 +1,1 @@
-http://www.parallax-tech.com/faq.htm
+https://www.parallax-tech.com/faq.htm

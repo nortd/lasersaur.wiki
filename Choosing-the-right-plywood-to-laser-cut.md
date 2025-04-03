@@ -36,6 +36,6 @@
 * Thicker layers, all of good quality are better (unlike for most other plywood applications!). There is less glue to cut through, and less probability of a bad spot in one of the layers.
 
 ## See also
-* http://n-e-r-v-o-u-s.com/blog/?p=6042
+* https://n-e-r-v-o-u-s.com/blog/?p=6042
 * https://en.wikipedia.org/wiki/Wood_glue
 * https://groups.google.com/d/msgid/lasersaur/2fbfdcc8-db03-4684-a423-27d6b34a3338%40googlegroups.com?utm_medium=email&utm_source=footer

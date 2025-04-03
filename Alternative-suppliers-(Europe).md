@@ -6,7 +6,7 @@ Beware that if you use these suppliers, you must be careful to ensure that the p
 
 # Extrusions
 
-[Motedis](http://www.motedis.com/shop) offers extrusions cut to length, and have excellent service. Use the _I-type slot 5_ version.
+[Motedis](https://www.motedis.com/shop) offers extrusions cut to length, and have excellent service. Use the _I-type slot 5_ version.
 
 Caveats:
 * Motedis only does straight cuts. You will have to make a few 45 degree cuts yourself (but those do not need to be very accurate).
@@ -23,11 +23,11 @@ When ordering limit switches from alternate suppliers (e.g. AliExpress), note th
 
 # Optics
 
-Optics like [these](http://www.ebay.co.uk/itm/A-Set-of-CO2-10600nm-Laser-Head-w-Mirrors-Focus-Focal-Lens-Integrative-Mounts-/190993297331?var=&hash=item0) are good value, but note that
+Optics like [these](https://www.ebay.co.uk/itm/A-Set-of-CO2-10600nm-Laser-Head-w-Mirrors-Focus-Focal-Lens-Integrative-Mounts-/190993297331?var=&hash=item0) are good value, but note that
 * you need to be a bit creative to mount them properly in the Lasersaur
 * the included mirrors are of the K9 type (coated glass), which will not withstand laser power above 40W for very long. So make sure to replace them with molybdenum or copper mirrors.
 
-For laser and PSU, I used [this](http://www.aliexpress.com/store/group/CO2-laser-engrave-machine-parts/345179_252413534.html) supplier. The tube was packed very safely in rigid foam blocks inside a sturdy cardboard box, which was again enclosed in a plywood box.
+For laser and PSU, I used [this](https://www.aliexpress.com/store/group/CO2-laser-engrave-machine-parts/345179_252413534.html) supplier. The tube was packed very safely in rigid foam blocks inside a sturdy cardboard box, which was again enclosed in a plywood box.
 
 # Laser
-* http://www.sdzlaser.com/
+* https://www.sdzlaser.com/

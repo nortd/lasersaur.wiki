@@ -8,24 +8,24 @@ To setup the BeagleBone Black (BBB) **install the following disk image on the EM
 
 <table>
 <tr><td>
-<a href="http://file.lasersaur.cc/driveboard/lasersaur-BBB-image-v15.01.img.xz">Lasersaur BBB Image v15.01</a>
+<a href="https://file.lasersaur.cc/driveboard/lasersaur-BBB-image-v15.01.img.xz">Lasersaur BBB Image v15.01</a>
 <br> (md5sum: 65203a255b38fa7abe50913be698253e)
 </td>
 </tr>
 </table>
 
 Looking for older files:
-[lasersaur-BBB-image-v13.06.img.xz](http://file.lasersaur.cc/driveboard/lasersaur-BBB-image-v13.06.img.xz)
+[lasersaur-BBB-image-v13.06.img.xz](https://file.lasersaur.cc/driveboard/lasersaur-BBB-image-v13.06.img.xz)
 
-This image is a modified <a href="http://elinux.org/Beagleboard:Ubuntu_On_BeagleBone_Black">elinux.com image</a> based on Ubuntu 14.04 LTS. It has UART1, WiFi, and GPIOs enabled as needed. For details how to roll one from scratch see [Howto Create LasaurBBB Image](bbb_ubuntu).
+This image is a modified <a href="https://elinux.org/Beagleboard:Ubuntu_On_BeagleBone_Black">elinux.com image</a> based on Ubuntu 14.04 LTS. It has UART1, WiFi, and GPIOs enabled as needed. For details how to roll one from scratch see [Howto Create LasaurBBB Image](bbb_ubuntu).
 
 
 Detailed Setup Instructions
 ---------------------------
 
-The following steps are quite Linux-specific but should work on OSX too. In either way some [command line skills](http://www.linuxcommand.org/) do help. To get this working on Windows some decent amount of web-searching may be required.
+The following steps are quite Linux-specific but should work on OSX too. In either way some [command line skills](https://www.linuxcommand.org/) do help. To get this working on Windows some decent amount of web-searching may be required.
 
-- Get [lasersaur-BBB-image-v15.01.img.xz](http://file.lasersaur.cc/driveboard/lasersaur-BBB-image-v15.01.img.xz)
+- Get [lasersaur-BBB-image-v15.01.img.xz](https://file.lasersaur.cc/driveboard/lasersaur-BBB-image-v15.01.img.xz)
 - Clone to a micro sd-card.
   - This sd-card must be 2gb or bigger.
   - `xz -dc lasersaur-BBB-flasher-v15.01.img.xz | pv -s 2G -peta | sudo dd of=/dev/mmcblk0 bs=1M`
@@ -46,7 +46,7 @@ The following steps are quite Linux-specific but should work on OSX too. In eith
   - call `sync`
   - Depower, remove sd-card, and boot up again.
   - **Done!**
-  - Open [http://lasersaur.local](http://lasersaur.local)
+  - Open [https://lasersaur.local](https://lasersaur.local)
 
 
 

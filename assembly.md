@@ -1,2 +1,2 @@
 
-[new build instructions](http://lasersaur.com/manual/build/)
+[new build instructions](https://lasersaur.cc/manual/build/)

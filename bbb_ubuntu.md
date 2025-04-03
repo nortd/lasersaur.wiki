@@ -6,7 +6,7 @@ Howto Create the LasaurBBB Image
 
 ### Create SD Card
 - Get BBB ubuntu Image from elinux.org and follow instructions.
-  - http://elinux.org/BeagleBoardUbuntu#BeagleBone_Black
+  - https://elinux.org/BeagleBoardUbuntu#BeagleBone_Black
 - Before booting it on the BBB edit the network settings files and configure the name. We will be using 'lasersaur' in the host files so the zeroconf will use lasersaur.local as its domain name.
   - `/etc/network/interfaces`
   - `/etc/host`

@@ -49,7 +49,7 @@
 * lower nozzle as low as possible
 * burn at (1200,600)
 * adjust M3 angle
-![The beam can hit the M3 mirror perfectly, but it may not exit the nozzle perfectly in the middle!](http://i.imgur.com/gwdWCp9.png)
+![The beam can hit the M3 mirror perfectly, but it may not exit the nozzle perfectly in the middle!](https://i.imgur.com/gwdWCp9.png)
 
 ## First comparison run: compare burns at compare cutting area corners
 The idea is to compare corners of the cutting area: first by side (x0, xmax, y0, ymax), then all four: 

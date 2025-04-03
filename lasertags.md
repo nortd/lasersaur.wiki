@@ -5,7 +5,7 @@ LaserTag Presets
 
 LasaurApp looks for special tags in an SVG file and uses these to preset cutting parameters (feedrate, intensity, pass-color-assignments). This way cutting parameters can easily be saved with the SVG file. These tags can be added to the file by simply adding graphical text of a specific format to the file.
 
-![lasertags](http://farm9.staticflickr.com/8378/8423980589_436253c688.jpg)
+![lasertags](https://farm9.staticflickr.com/8378/8423980589_436253c688.jpg)
 
 LaserTag Format
 ---------------

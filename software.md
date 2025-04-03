@@ -1,4 +1,3 @@
-
 Lasersaur Software
 ==================
 
@@ -23,7 +22,7 @@ Whenever switching versions make sure to firmware-flash the controller. This can
 Installation Beaglebone Black
 -----------------------------
 
-If you are running a Driveboard v14.03 (or earlier) then DriveboardApp is meant to be installed on the Beaglebone Black and accessed with a browser via [http://lasersaur.local](http://lasersaur.local). This requires the Lasersaur being connected to the same local network.
+If you are running a Driveboard v14.03 (or earlier) then DriveboardApp is meant to be installed on the Beaglebone Black and accessed with a browser via [https://lasersaur.local](https://lasersaur.local). This requires the Lasersaur being connected to the same local network.
 
 - [Setup Linux on BeagleBone Black (BBB)](bbb_setup)
 - [Setup DriveboardApp on BBB](driveboardapp_setup)
@@ -38,7 +37,7 @@ If you are running a Driveboard v14.03 (or earlier) then DriveboardApp is meant 
 - A [zeroconf](https://en.wikipedia.org/wiki/Zero-configuration_networking) client to resolve `lasersaur.local`.
   - On OSX this is called Bonjour and part of the OS.
   - On Linux this is typically part of the OS and named Avahi.
-  - Windows does not have this out of the box but many popular apps (Skype, iTunes and Adobe Photoshop) install one. You can also install [Bonjour Print Services for Windows](http://support.apple.com/kb/DL999) to make the local domain names work.
+  - Windows does not have this out of the box but many popular apps (Skype, iTunes and Adobe Photoshop) install one. Windows users need to install [Bonjour Print Services for Windows](https://support.apple.com/kb/DL999) to make the local domain names work.
 
 
 #### Connecting via USB
