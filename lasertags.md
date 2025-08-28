@@ -24,3 +24,6 @@ The `hexcolor` field is optional. So are the units for feedrate and intensity. U
 - `=pass4:1200mm/min:80%=`
 - `=pass5:4000mm/min:100%=`
 - `=pass6:4000:100=`
+
+
+⚠️ The maximum pass number in Lasersaur is 16. Values above this will not be processed correctly, so plan your layers accordingly.
